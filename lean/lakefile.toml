@@ -1,0 +1,6308 @@
+name = "sharp"
+defaultTargets = ["SharpResult"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "56a005855ea17e0b0958f73ec801ae140b0a1679"
+
+[[input_file]]
+name = "input0"
+path = "Eighteen/cover-data/strip-220.txt"
+text = true
+
+[[input_file]]
+name = "input1"
+path = "Eighteen/cover-data/strip-221.txt"
+text = true
+
+[[input_file]]
+name = "input2"
+path = "Eighteen/cover-data/strip-222.txt"
+text = true
+
+[[input_file]]
+name = "input3"
+path = "Eighteen/cover-data/strip-223.txt"
+text = true
+
+[[input_file]]
+name = "input4"
+path = "Eighteen/cover-data/strip-224.txt"
+text = true
+
+[[input_file]]
+name = "input5"
+path = "Eighteen/cover-data/strip-225.txt"
+text = true
+
+[[input_file]]
+name = "input6"
+path = "Eighteen/cover-data/strip-226.txt"
+text = true
+
+[[input_file]]
+name = "input7"
+path = "Eighteen/cover-data/strip-227.txt"
+text = true
+
+[[input_file]]
+name = "input8"
+path = "Eighteen/cover-data/strip-228.txt"
+text = true
+
+[[input_file]]
+name = "input9"
+path = "Eighteen/cover-data/strip-229.txt"
+text = true
+
+[[input_file]]
+name = "input10"
+path = "Eighteen/cover-data/strip-230.txt"
+text = true
+
+[[input_file]]
+name = "input11"
+path = "Eighteen/cover-data/strip-231.txt"
+text = true
+
+[[input_file]]
+name = "input12"
+path = "Eighteen/cover-data/strip-232.txt"
+text = true
+
+[[input_file]]
+name = "input13"
+path = "Eighteen/cover-data/strip-233.txt"
+text = true
+
+[[input_file]]
+name = "input14"
+path = "Eighteen/cover-data/strip-234.txt"
+text = true
+
+[[input_file]]
+name = "input15"
+path = "Eighteen/cover-data/strip-235.txt"
+text = true
+
+[[input_file]]
+name = "input16"
+path = "Eighteen/cover-data/strip-236.txt"
+text = true
+
+[[input_file]]
+name = "input17"
+path = "Eighteen/cover-data/strip-237.txt"
+text = true
+
+[[input_file]]
+name = "input18"
+path = "Eighteen/cover-data/strip-238.txt"
+text = true
+
+[[input_file]]
+name = "input19"
+path = "Eighteen/cover-data/strip-239.txt"
+text = true
+
+[[input_file]]
+name = "input20"
+path = "Eighteen/cover-data/strip-240.txt"
+text = true
+
+[[input_file]]
+name = "input21"
+path = "Eighteen/cover-data/strip-241.txt"
+text = true
+
+[[input_file]]
+name = "input22"
+path = "Eighteen/cover-data/strip-242.txt"
+text = true
+
+[[input_file]]
+name = "input23"
+path = "Eighteen/cover-data/strip-243.txt"
+text = true
+
+[[input_file]]
+name = "input24"
+path = "Eighteen/cover-data/strip-244.txt"
+text = true
+
+[[input_file]]
+name = "input25"
+path = "Eighteen/cover-data/strip-245.txt"
+text = true
+
+[[input_file]]
+name = "input26"
+path = "Eighteen/cover-data/strip-246.txt"
+text = true
+
+[[input_file]]
+name = "input27"
+path = "Eighteen/cover-data/strip-247.txt"
+text = true
+
+[[input_file]]
+name = "input28"
+path = "Eighteen/cover-data/strip-248.txt"
+text = true
+
+[[input_file]]
+name = "input29"
+path = "Eighteen/cover-data/strip-249.txt"
+text = true
+
+[[input_file]]
+name = "input30"
+path = "Eighteen/cover-data/strip-250.txt"
+text = true
+
+[[input_file]]
+name = "input31"
+path = "Eighteen/cover-data/strip-251.txt"
+text = true
+
+[[input_file]]
+name = "input32"
+path = "Eighteen/cover-data/strip-252.txt"
+text = true
+
+[[input_file]]
+name = "input33"
+path = "Eighteen/cover-data/strip-253.txt"
+text = true
+
+[[input_file]]
+name = "input34"
+path = "Eighteen/cover-data/strip-254.txt"
+text = true
+
+[[input_file]]
+name = "input35"
+path = "Eighteen/cover-data/strip-255.txt"
+text = true
+
+[[input_file]]
+name = "input36"
+path = "Eighteen/cover-data/strip-256.txt"
+text = true
+
+[[input_file]]
+name = "input37"
+path = "Eighteen/cover-data/strip-257.txt"
+text = true
+
+[[input_file]]
+name = "input38"
+path = "Eighteen/cover-data/strip-258.txt"
+text = true
+
+[[input_file]]
+name = "input39"
+path = "Eighteen/cover-data/strip-259.txt"
+text = true
+
+[[input_file]]
+name = "input40"
+path = "Eighteen/cover-data/strip-260.txt"
+text = true
+
+[[input_file]]
+name = "input41"
+path = "Eighteen/cover-data/strip-261.txt"
+text = true
+
+[[input_file]]
+name = "input42"
+path = "Eighteen/cover-data/strip-262.txt"
+text = true
+
+[[input_file]]
+name = "input43"
+path = "Eighteen/cover-data/strip-263.txt"
+text = true
+
+[[input_file]]
+name = "input44"
+path = "Eighteen/cover-data/strip-264.txt"
+text = true
+
+[[input_file]]
+name = "input45"
+path = "Eighteen/cover-data/strip-265.txt"
+text = true
+
+[[input_file]]
+name = "input46"
+path = "Eighteen/cover-data/strip-266.txt"
+text = true
+
+[[input_file]]
+name = "input47"
+path = "Eighteen/cover-data/strip-267.txt"
+text = true
+
+[[input_file]]
+name = "input48"
+path = "Eighteen/cover-data/strip-268.txt"
+text = true
+
+[[input_file]]
+name = "input49"
+path = "Eighteen/cover-data/strip-269.txt"
+text = true
+
+[[input_file]]
+name = "input50"
+path = "Eighteen/cover-data/strip-270.txt"
+text = true
+
+[[input_file]]
+name = "input51"
+path = "Eighteen/cover-data/strip-271.txt"
+text = true
+
+[[input_file]]
+name = "input52"
+path = "Eighteen/cover-data/strip-272.txt"
+text = true
+
+[[input_file]]
+name = "input53"
+path = "Eighteen/cover-data/strip-273.txt"
+text = true
+
+[[input_file]]
+name = "input54"
+path = "Eighteen/cover-data/strip-274.txt"
+text = true
+
+[[input_file]]
+name = "input55"
+path = "Eighteen/cover-data/strip-275.txt"
+text = true
+
+[[input_file]]
+name = "input56"
+path = "Eighteen/cover-data/strip-276.txt"
+text = true
+
+[[input_file]]
+name = "input57"
+path = "Eighteen/cover-data/strip-277.txt"
+text = true
+
+[[input_file]]
+name = "input58"
+path = "Eighteen/cover-data/strip-278.txt"
+text = true
+
+[[input_file]]
+name = "input59"
+path = "Eighteen/cover-data/strip-279.txt"
+text = true
+
+[[input_file]]
+name = "input60"
+path = "Eighteen/cover-data/strip-280.txt"
+text = true
+
+[[input_file]]
+name = "input61"
+path = "Eighteen/cover-data/strip-281.txt"
+text = true
+
+[[input_file]]
+name = "input62"
+path = "Eighteen/cover-data/strip-282.txt"
+text = true
+
+[[input_file]]
+name = "input63"
+path = "Eighteen/cover-data/strip-283.txt"
+text = true
+
+[[input_file]]
+name = "input64"
+path = "Eighteen/cover-data/strip-284.txt"
+text = true
+
+[[input_file]]
+name = "input65"
+path = "Eighteen/cover-data/strip-285.txt"
+text = true
+
+[[input_file]]
+name = "input66"
+path = "Eighteen/cover-data/strip-286.txt"
+text = true
+
+[[input_file]]
+name = "input67"
+path = "Eighteen/cover-data/strip-287.txt"
+text = true
+
+[[input_file]]
+name = "input68"
+path = "Eighteen/cover-data/strip-288.txt"
+text = true
+
+[[input_file]]
+name = "input69"
+path = "Eighteen/cover-data/strip-289.txt"
+text = true
+
+[[input_file]]
+name = "input70"
+path = "Eighteen/cover-data/strip-290.txt"
+text = true
+
+[[input_file]]
+name = "input71"
+path = "Eighteen/cover-data/strip-291.txt"
+text = true
+
+[[input_file]]
+name = "input72"
+path = "Eighteen/cover-data/strip-292.txt"
+text = true
+
+[[input_file]]
+name = "input73"
+path = "Eighteen/cover-data/strip-293.txt"
+text = true
+
+[[input_file]]
+name = "input74"
+path = "Eighteen/cover-data/strip-294.txt"
+text = true
+
+[[input_file]]
+name = "input75"
+path = "Eighteen/cover-data/strip-295.txt"
+text = true
+
+[[input_file]]
+name = "input76"
+path = "Eighteen/cover-data/strip-296.txt"
+text = true
+
+[[input_file]]
+name = "input77"
+path = "Eighteen/cover-data/strip-297.txt"
+text = true
+
+[[input_file]]
+name = "input78"
+path = "Eighteen/cover-data/strip-298.txt"
+text = true
+
+[[input_file]]
+name = "input79"
+path = "Eighteen/cover-data/strip-299.txt"
+text = true
+
+[[input_file]]
+name = "input80"
+path = "Eighteen/cover-data/strip-300.txt"
+text = true
+
+[[input_file]]
+name = "input81"
+path = "Eighteen/cover-data/strip-301.txt"
+text = true
+
+[[input_file]]
+name = "input82"
+path = "Eighteen/cover-data/strip-302.txt"
+text = true
+
+[[input_file]]
+name = "input83"
+path = "Eighteen/cover-data/strip-303.txt"
+text = true
+
+[[input_file]]
+name = "input84"
+path = "Eighteen/cover-data/strip-304.txt"
+text = true
+
+[[input_file]]
+name = "input85"
+path = "Eighteen/cover-data/strip-305.txt"
+text = true
+
+[[input_file]]
+name = "input86"
+path = "Eighteen/cover-data/strip-306.txt"
+text = true
+
+[[input_file]]
+name = "input87"
+path = "Eighteen/cover-data/strip-307.txt"
+text = true
+
+[[input_file]]
+name = "input88"
+path = "Eighteen/cover-data/strip-308.txt"
+text = true
+
+[[input_file]]
+name = "input89"
+path = "Eighteen/cover-data/strip-309.txt"
+text = true
+
+[[input_file]]
+name = "input90"
+path = "Eighteen/cover-data/strip-310.txt"
+text = true
+
+[[input_file]]
+name = "input91"
+path = "Eighteen/cover-data/strip-311.txt"
+text = true
+
+[[input_file]]
+name = "input92"
+path = "Eighteen/cover-data/strip-312.txt"
+text = true
+
+[[input_file]]
+name = "input93"
+path = "Eighteen/cover-data/strip-313.txt"
+text = true
+
+[[input_file]]
+name = "input94"
+path = "Eighteen/cover-data/strip-314.txt"
+text = true
+
+[[input_file]]
+name = "input95"
+path = "Eighteen/cover-data/strip-315.txt"
+text = true
+
+[[input_file]]
+name = "input96"
+path = "Eighteen/cover-data/strip-316.txt"
+text = true
+
+[[input_file]]
+name = "input97"
+path = "Eighteen/cover-data/strip-317.txt"
+text = true
+
+[[input_file]]
+name = "input98"
+path = "Eighteen/cover-data/strip-318.txt"
+text = true
+
+[[input_file]]
+name = "input99"
+path = "Eighteen/cover-data/strip-319.txt"
+text = true
+
+[[input_file]]
+name = "input100"
+path = "Eighteen/cover-data/strip-320.txt"
+text = true
+
+[[input_file]]
+name = "input101"
+path = "Eighteen/cover-data/strip-321.txt"
+text = true
+
+[[input_file]]
+name = "input102"
+path = "Eighteen/cover-data/strip-322.txt"
+text = true
+
+[[input_file]]
+name = "input103"
+path = "Eighteen/cover-data/strip-323.txt"
+text = true
+
+[[input_file]]
+name = "input104"
+path = "Eighteen/cover-data/strip-324.txt"
+text = true
+
+[[input_file]]
+name = "input105"
+path = "Eighteen/cover-data/strip-325.txt"
+text = true
+
+[[input_file]]
+name = "input106"
+path = "Eighteen/cover-data/strip-326.txt"
+text = true
+
+[[input_file]]
+name = "input107"
+path = "Eighteen/cover-data/strip-327.txt"
+text = true
+
+[[input_file]]
+name = "input108"
+path = "Eighteen/cover-data/strip-328.txt"
+text = true
+
+[[input_file]]
+name = "input109"
+path = "Eighteen/cover-data/strip-329.txt"
+text = true
+
+[[input_file]]
+name = "input110"
+path = "Eighteen/cover-data/strip-330.txt"
+text = true
+
+[[input_file]]
+name = "input111"
+path = "Eighteen/cover-data/strip-331.txt"
+text = true
+
+[[input_file]]
+name = "input112"
+path = "Eighteen/cover-data/strip-332.txt"
+text = true
+
+[[input_file]]
+name = "input113"
+path = "Eighteen/cover-data/strip-333.txt"
+text = true
+
+[[input_file]]
+name = "input114"
+path = "Eighteen/cover-data/strip-334.txt"
+text = true
+
+[[input_file]]
+name = "input115"
+path = "Eighteen/cover-data/strip-335.txt"
+text = true
+
+[[input_file]]
+name = "input116"
+path = "Eighteen/cover-data/strip-336.txt"
+text = true
+
+[[input_file]]
+name = "input117"
+path = "Eighteen/cover-data/strip-337.txt"
+text = true
+
+[[input_file]]
+name = "input118"
+path = "Eighteen/cover-data/strip-338.txt"
+text = true
+
+[[input_file]]
+name = "input119"
+path = "Eighteen/cover-data/strip-339.txt"
+text = true
+
+[[input_file]]
+name = "input120"
+path = "Eighteen/cover-data/strip-340.txt"
+text = true
+
+[[input_file]]
+name = "input121"
+path = "Eighteen/cover-data/strip-341.txt"
+text = true
+
+[[input_file]]
+name = "input122"
+path = "Eighteen/cover-data/strip-342.txt"
+text = true
+
+[[input_file]]
+name = "input123"
+path = "Eighteen/cover-data/strip-343.txt"
+text = true
+
+[[input_file]]
+name = "input124"
+path = "Eighteen/cover-data/strip-344.txt"
+text = true
+
+[[input_file]]
+name = "input125"
+path = "Eighteen/cover-data/strip-345.txt"
+text = true
+
+[[input_file]]
+name = "input126"
+path = "Eighteen/cover-data/strip-346.txt"
+text = true
+
+[[input_file]]
+name = "input127"
+path = "Eighteen/cover-data/strip-347.txt"
+text = true
+
+[[input_file]]
+name = "input128"
+path = "Eighteen/cover-data/strip-348.txt"
+text = true
+
+[[input_file]]
+name = "input129"
+path = "Eighteen/cover-data/strip-349.txt"
+text = true
+
+[[input_file]]
+name = "input130"
+path = "Eighteen/cover-data/strip-350.txt"
+text = true
+
+[[input_file]]
+name = "input131"
+path = "Eighteen/cover-data/strip-351.txt"
+text = true
+
+[[input_file]]
+name = "input132"
+path = "Eighteen/cover-data/strip-352.txt"
+text = true
+
+[[input_file]]
+name = "input133"
+path = "Eighteen/cover-data/strip-353.txt"
+text = true
+
+[[input_file]]
+name = "input134"
+path = "Eighteen/cover-data/strip-354.txt"
+text = true
+
+[[input_file]]
+name = "input135"
+path = "Eighteen/cover-data/strip-355.txt"
+text = true
+
+[[input_file]]
+name = "input136"
+path = "Eighteen/cover-data/strip-356.txt"
+text = true
+
+[[input_file]]
+name = "input137"
+path = "Eighteen/cover-data/strip-357.txt"
+text = true
+
+[[input_file]]
+name = "input138"
+path = "Eighteen/cover-data/strip-358.txt"
+text = true
+
+[[input_file]]
+name = "input139"
+path = "Eighteen/cover-data/strip-359.txt"
+text = true
+
+[[input_file]]
+name = "input140"
+path = "Eighteen/cover-data/strip-360.txt"
+text = true
+
+[[input_file]]
+name = "input141"
+path = "Eighteen/cover-data/strip-361.txt"
+text = true
+
+[[input_file]]
+name = "input142"
+path = "Eighteen/cover-data/strip-362.txt"
+text = true
+
+[[input_file]]
+name = "input143"
+path = "Eighteen/cover-data/strip-363.txt"
+text = true
+
+[[input_file]]
+name = "input144"
+path = "Eighteen/cover-data/strip-364.txt"
+text = true
+
+[[input_file]]
+name = "input145"
+path = "Eighteen/cover-data/strip-365.txt"
+text = true
+
+[[input_file]]
+name = "input146"
+path = "Eighteen/cover-data/strip-366.txt"
+text = true
+
+[[input_file]]
+name = "input147"
+path = "Eighteen/cover-data/strip-367.txt"
+text = true
+
+[[input_file]]
+name = "input148"
+path = "Eighteen/cover-data/strip-368.txt"
+text = true
+
+[[input_file]]
+name = "input149"
+path = "Eighteen/cover-data/strip-369.txt"
+text = true
+
+[[input_file]]
+name = "input150"
+path = "Eighteen/cover-data/strip-370.txt"
+text = true
+
+[[input_file]]
+name = "input151"
+path = "Eighteen/cover-data/strip-371.txt"
+text = true
+
+[[input_file]]
+name = "input152"
+path = "Eighteen/cover-data/strip-372.txt"
+text = true
+
+[[input_file]]
+name = "input153"
+path = "Eighteen/cover-data/strip-373.txt"
+text = true
+
+[[input_file]]
+name = "input154"
+path = "Eighteen/cover-data/strip-374.txt"
+text = true
+
+[[input_file]]
+name = "input155"
+path = "Eighteen/cover-data/strip-375.txt"
+text = true
+
+[[input_file]]
+name = "input156"
+path = "Eighteen/cover-data/strip-376.txt"
+text = true
+
+[[input_file]]
+name = "input157"
+path = "Eighteen/cover-data/strip-377.txt"
+text = true
+
+[[input_file]]
+name = "input158"
+path = "Eighteen/cover-data/strip-378.txt"
+text = true
+
+[[input_file]]
+name = "input159"
+path = "Eighteen/cover-data/strip-379.txt"
+text = true
+
+[[input_file]]
+name = "input160"
+path = "Eighteen/cover-data/strip-380.txt"
+text = true
+
+[[input_file]]
+name = "input161"
+path = "Eighteen/cover-data/strip-381.txt"
+text = true
+
+[[input_file]]
+name = "input162"
+path = "Eighteen/cover-data/strip-382.txt"
+text = true
+
+[[input_file]]
+name = "input163"
+path = "Eighteen/cover-data/strip-383.txt"
+text = true
+
+[[input_file]]
+name = "input164"
+path = "Eighteen/cover-data/strip-384.txt"
+text = true
+
+[[input_file]]
+name = "input165"
+path = "Eighteen/cover-data/strip-385.txt"
+text = true
+
+[[input_file]]
+name = "input166"
+path = "Eighteen/cover-data/strip-386.txt"
+text = true
+
+[[input_file]]
+name = "input167"
+path = "Eighteen/cover-data/strip-387.txt"
+text = true
+
+[[input_file]]
+name = "input168"
+path = "Eighteen/cover-data/strip-388.txt"
+text = true
+
+[[input_file]]
+name = "input169"
+path = "Eighteen/cover-data/strip-389.txt"
+text = true
+
+[[input_file]]
+name = "input170"
+path = "Eighteen/cover-data/strip-390.txt"
+text = true
+
+[[input_file]]
+name = "input171"
+path = "Eighteen/cover-data/strip-391.txt"
+text = true
+
+[[input_file]]
+name = "input172"
+path = "Eighteen/cover-data/strip-392.txt"
+text = true
+
+[[input_file]]
+name = "input173"
+path = "Eighteen/cover-data/strip-393.txt"
+text = true
+
+[[input_file]]
+name = "input174"
+path = "Eighteen/cover-data/strip-394.txt"
+text = true
+
+[[input_file]]
+name = "input175"
+path = "Eighteen/cover-data/strip-395.txt"
+text = true
+
+[[input_file]]
+name = "input176"
+path = "Eighteen/cover-data/strip-396.txt"
+text = true
+
+[[input_file]]
+name = "input177"
+path = "Eighteen/cover-data/strip-397.txt"
+text = true
+
+[[input_file]]
+name = "input178"
+path = "Eighteen/cover-data/strip-398.txt"
+text = true
+
+[[input_file]]
+name = "input179"
+path = "Eighteen/cover-data/strip-399.txt"
+text = true
+
+[[input_file]]
+name = "input180"
+path = "Eighteen/cover-data/strip-400.txt"
+text = true
+
+[[input_file]]
+name = "input181"
+path = "Eighteen/cover-data/strip-401.txt"
+text = true
+
+[[input_file]]
+name = "input182"
+path = "Eighteen/cover-data/strip-402.txt"
+text = true
+
+[[input_file]]
+name = "input183"
+path = "Eighteen/cover-data/strip-403.txt"
+text = true
+
+[[input_file]]
+name = "input184"
+path = "Eighteen/cover-data/strip-404.txt"
+text = true
+
+[[input_file]]
+name = "input185"
+path = "Eighteen/cover-data/strip-405.txt"
+text = true
+
+[[input_file]]
+name = "input186"
+path = "Eighteen/cover-data/strip-406.txt"
+text = true
+
+[[input_file]]
+name = "input187"
+path = "Eighteen/cover-data/strip-407.txt"
+text = true
+
+[[input_file]]
+name = "input188"
+path = "Eighteen/cover-data/strip-408.txt"
+text = true
+
+[[input_file]]
+name = "input189"
+path = "Seventeen/cover-data/strip-223.txt"
+text = true
+
+[[input_file]]
+name = "input190"
+path = "Seventeen/cover-data/strip-224.txt"
+text = true
+
+[[input_file]]
+name = "input191"
+path = "Seventeen/cover-data/strip-225.txt"
+text = true
+
+[[input_file]]
+name = "input192"
+path = "Seventeen/cover-data/strip-226.txt"
+text = true
+
+[[input_file]]
+name = "input193"
+path = "Seventeen/cover-data/strip-227.txt"
+text = true
+
+[[input_file]]
+name = "input194"
+path = "Seventeen/cover-data/strip-228.txt"
+text = true
+
+[[input_file]]
+name = "input195"
+path = "Seventeen/cover-data/strip-229.txt"
+text = true
+
+[[input_file]]
+name = "input196"
+path = "Seventeen/cover-data/strip-230.txt"
+text = true
+
+[[input_file]]
+name = "input197"
+path = "Seventeen/cover-data/strip-231.txt"
+text = true
+
+[[input_file]]
+name = "input198"
+path = "Seventeen/cover-data/strip-232.txt"
+text = true
+
+[[input_file]]
+name = "input199"
+path = "Seventeen/cover-data/strip-233.txt"
+text = true
+
+[[input_file]]
+name = "input200"
+path = "Seventeen/cover-data/strip-234.txt"
+text = true
+
+[[input_file]]
+name = "input201"
+path = "Seventeen/cover-data/strip-235.txt"
+text = true
+
+[[input_file]]
+name = "input202"
+path = "Seventeen/cover-data/strip-236.txt"
+text = true
+
+[[input_file]]
+name = "input203"
+path = "Seventeen/cover-data/strip-237.txt"
+text = true
+
+[[input_file]]
+name = "input204"
+path = "Seventeen/cover-data/strip-238.txt"
+text = true
+
+[[input_file]]
+name = "input205"
+path = "Seventeen/cover-data/strip-239.txt"
+text = true
+
+[[input_file]]
+name = "input206"
+path = "Seventeen/cover-data/strip-240.txt"
+text = true
+
+[[input_file]]
+name = "input207"
+path = "Seventeen/cover-data/strip-241.txt"
+text = true
+
+[[input_file]]
+name = "input208"
+path = "Seventeen/cover-data/strip-242.txt"
+text = true
+
+[[input_file]]
+name = "input209"
+path = "Seventeen/cover-data/strip-243.txt"
+text = true
+
+[[input_file]]
+name = "input210"
+path = "Seventeen/cover-data/strip-244.txt"
+text = true
+
+[[input_file]]
+name = "input211"
+path = "Seventeen/cover-data/strip-245.txt"
+text = true
+
+[[input_file]]
+name = "input212"
+path = "Seventeen/cover-data/strip-246.txt"
+text = true
+
+[[input_file]]
+name = "input213"
+path = "Seventeen/cover-data/strip-247.txt"
+text = true
+
+[[input_file]]
+name = "input214"
+path = "Seventeen/cover-data/strip-248.txt"
+text = true
+
+[[input_file]]
+name = "input215"
+path = "Seventeen/cover-data/strip-249.txt"
+text = true
+
+[[input_file]]
+name = "input216"
+path = "Seventeen/cover-data/strip-250.txt"
+text = true
+
+[[input_file]]
+name = "input217"
+path = "Seventeen/cover-data/strip-251.txt"
+text = true
+
+[[input_file]]
+name = "input218"
+path = "Seventeen/cover-data/strip-252.txt"
+text = true
+
+[[input_file]]
+name = "input219"
+path = "Seventeen/cover-data/strip-253.txt"
+text = true
+
+[[input_file]]
+name = "input220"
+path = "Seventeen/cover-data/strip-254.txt"
+text = true
+
+[[input_file]]
+name = "input221"
+path = "Seventeen/cover-data/strip-255.txt"
+text = true
+
+[[input_file]]
+name = "input222"
+path = "Seventeen/cover-data/strip-256.txt"
+text = true
+
+[[input_file]]
+name = "input223"
+path = "Seventeen/cover-data/strip-257.txt"
+text = true
+
+[[input_file]]
+name = "input224"
+path = "Seventeen/cover-data/strip-258.txt"
+text = true
+
+[[input_file]]
+name = "input225"
+path = "Seventeen/cover-data/strip-259.txt"
+text = true
+
+[[input_file]]
+name = "input226"
+path = "Seventeen/cover-data/strip-260.txt"
+text = true
+
+[[input_file]]
+name = "input227"
+path = "Seventeen/cover-data/strip-261.txt"
+text = true
+
+[[input_file]]
+name = "input228"
+path = "Seventeen/cover-data/strip-262.txt"
+text = true
+
+[[input_file]]
+name = "input229"
+path = "Seventeen/cover-data/strip-263.txt"
+text = true
+
+[[input_file]]
+name = "input230"
+path = "Seventeen/cover-data/strip-264.txt"
+text = true
+
+[[input_file]]
+name = "input231"
+path = "Seventeen/cover-data/strip-265.txt"
+text = true
+
+[[input_file]]
+name = "input232"
+path = "Seventeen/cover-data/strip-266.txt"
+text = true
+
+[[input_file]]
+name = "input233"
+path = "Seventeen/cover-data/strip-267.txt"
+text = true
+
+[[input_file]]
+name = "input234"
+path = "Seventeen/cover-data/strip-268.txt"
+text = true
+
+[[input_file]]
+name = "input235"
+path = "Seventeen/cover-data/strip-269.txt"
+text = true
+
+[[input_file]]
+name = "input236"
+path = "Seventeen/cover-data/strip-270.txt"
+text = true
+
+[[input_file]]
+name = "input237"
+path = "Seventeen/cover-data/strip-271.txt"
+text = true
+
+[[input_file]]
+name = "input238"
+path = "Seventeen/cover-data/strip-272.txt"
+text = true
+
+[[input_file]]
+name = "input239"
+path = "Seventeen/cover-data/strip-273.txt"
+text = true
+
+[[input_file]]
+name = "input240"
+path = "Seventeen/cover-data/strip-274.txt"
+text = true
+
+[[input_file]]
+name = "input241"
+path = "Seventeen/cover-data/strip-275.txt"
+text = true
+
+[[input_file]]
+name = "input242"
+path = "Seventeen/cover-data/strip-276.txt"
+text = true
+
+[[input_file]]
+name = "input243"
+path = "Seventeen/cover-data/strip-277.txt"
+text = true
+
+[[input_file]]
+name = "input244"
+path = "Seventeen/cover-data/strip-278.txt"
+text = true
+
+[[input_file]]
+name = "input245"
+path = "Seventeen/cover-data/strip-279.txt"
+text = true
+
+[[input_file]]
+name = "input246"
+path = "Seventeen/cover-data/strip-280.txt"
+text = true
+
+[[input_file]]
+name = "input247"
+path = "Seventeen/cover-data/strip-281.txt"
+text = true
+
+[[input_file]]
+name = "input248"
+path = "Seventeen/cover-data/strip-282.txt"
+text = true
+
+[[input_file]]
+name = "input249"
+path = "Seventeen/cover-data/strip-283.txt"
+text = true
+
+[[input_file]]
+name = "input250"
+path = "Seventeen/cover-data/strip-284.txt"
+text = true
+
+[[input_file]]
+name = "input251"
+path = "Seventeen/cover-data/strip-285.txt"
+text = true
+
+[[input_file]]
+name = "input252"
+path = "Seventeen/cover-data/strip-286.txt"
+text = true
+
+[[input_file]]
+name = "input253"
+path = "Seventeen/cover-data/strip-287.txt"
+text = true
+
+[[input_file]]
+name = "input254"
+path = "Seventeen/cover-data/strip-288.txt"
+text = true
+
+[[input_file]]
+name = "input255"
+path = "Seventeen/cover-data/strip-289.txt"
+text = true
+
+[[input_file]]
+name = "input256"
+path = "Seventeen/cover-data/strip-290.txt"
+text = true
+
+[[input_file]]
+name = "input257"
+path = "Seventeen/cover-data/strip-291.txt"
+text = true
+
+[[input_file]]
+name = "input258"
+path = "Seventeen/cover-data/strip-292.txt"
+text = true
+
+[[input_file]]
+name = "input259"
+path = "Seventeen/cover-data/strip-293.txt"
+text = true
+
+[[input_file]]
+name = "input260"
+path = "Seventeen/cover-data/strip-294.txt"
+text = true
+
+[[input_file]]
+name = "input261"
+path = "Seventeen/cover-data/strip-295.txt"
+text = true
+
+[[input_file]]
+name = "input262"
+path = "Seventeen/cover-data/strip-296.txt"
+text = true
+
+[[input_file]]
+name = "input263"
+path = "Seventeen/cover-data/strip-297.txt"
+text = true
+
+[[input_file]]
+name = "input264"
+path = "Seventeen/cover-data/strip-298.txt"
+text = true
+
+[[input_file]]
+name = "input265"
+path = "Seventeen/cover-data/strip-299.txt"
+text = true
+
+[[input_file]]
+name = "input266"
+path = "Seventeen/cover-data/strip-300.txt"
+text = true
+
+[[input_file]]
+name = "input267"
+path = "Seventeen/cover-data/strip-301.txt"
+text = true
+
+[[input_file]]
+name = "input268"
+path = "Seventeen/cover-data/strip-302.txt"
+text = true
+
+[[input_file]]
+name = "input269"
+path = "Seventeen/cover-data/strip-303.txt"
+text = true
+
+[[input_file]]
+name = "input270"
+path = "Seventeen/cover-data/strip-304.txt"
+text = true
+
+[[input_file]]
+name = "input271"
+path = "Seventeen/cover-data/strip-305.txt"
+text = true
+
+[[input_file]]
+name = "input272"
+path = "Seventeen/cover-data/strip-306.txt"
+text = true
+
+[[input_file]]
+name = "input273"
+path = "Seventeen/cover-data/strip-307.txt"
+text = true
+
+[[input_file]]
+name = "input274"
+path = "Seventeen/cover-data/strip-308.txt"
+text = true
+
+[[input_file]]
+name = "input275"
+path = "Seventeen/cover-data/strip-309.txt"
+text = true
+
+[[input_file]]
+name = "input276"
+path = "Seventeen/cover-data/strip-310.txt"
+text = true
+
+[[input_file]]
+name = "input277"
+path = "Seventeen/cover-data/strip-311.txt"
+text = true
+
+[[input_file]]
+name = "input278"
+path = "Seventeen/cover-data/strip-312.txt"
+text = true
+
+[[input_file]]
+name = "input279"
+path = "Seventeen/cover-data/strip-313.txt"
+text = true
+
+[[input_file]]
+name = "input280"
+path = "Seventeen/cover-data/strip-314.txt"
+text = true
+
+[[input_file]]
+name = "input281"
+path = "Seventeen/cover-data/strip-315.txt"
+text = true
+
+[[input_file]]
+name = "input282"
+path = "Seventeen/cover-data/strip-316.txt"
+text = true
+
+[[input_file]]
+name = "input283"
+path = "Seventeen/cover-data/strip-317.txt"
+text = true
+
+[[input_file]]
+name = "input284"
+path = "Seventeen/cover-data/strip-318.txt"
+text = true
+
+[[input_file]]
+name = "input285"
+path = "Seventeen/cover-data/strip-319.txt"
+text = true
+
+[[input_file]]
+name = "input286"
+path = "Seventeen/cover-data/strip-320.txt"
+text = true
+
+[[input_file]]
+name = "input287"
+path = "Seventeen/cover-data/strip-321.txt"
+text = true
+
+[[input_file]]
+name = "input288"
+path = "Seventeen/cover-data/strip-322.txt"
+text = true
+
+[[input_file]]
+name = "input289"
+path = "Seventeen/cover-data/strip-323.txt"
+text = true
+
+[[input_file]]
+name = "input290"
+path = "Seventeen/cover-data/strip-324.txt"
+text = true
+
+[[input_file]]
+name = "input291"
+path = "Seventeen/cover-data/strip-325.txt"
+text = true
+
+[[input_file]]
+name = "input292"
+path = "Seventeen/cover-data/strip-326.txt"
+text = true
+
+[[input_file]]
+name = "input293"
+path = "Seventeen/cover-data/strip-327.txt"
+text = true
+
+[[input_file]]
+name = "input294"
+path = "Seventeen/cover-data/strip-328.txt"
+text = true
+
+[[input_file]]
+name = "input295"
+path = "Seventeen/cover-data/strip-329.txt"
+text = true
+
+[[input_file]]
+name = "input296"
+path = "Seventeen/cover-data/strip-330.txt"
+text = true
+
+[[input_file]]
+name = "input297"
+path = "Seventeen/cover-data/strip-331.txt"
+text = true
+
+[[input_file]]
+name = "input298"
+path = "Seventeen/cover-data/strip-332.txt"
+text = true
+
+[[input_file]]
+name = "input299"
+path = "Seventeen/cover-data/strip-333.txt"
+text = true
+
+[[input_file]]
+name = "input300"
+path = "Seventeen/cover-data/strip-334.txt"
+text = true
+
+[[input_file]]
+name = "input301"
+path = "Seventeen/cover-data/strip-335.txt"
+text = true
+
+[[input_file]]
+name = "input302"
+path = "Seventeen/cover-data/strip-336.txt"
+text = true
+
+[[input_file]]
+name = "input303"
+path = "Seventeen/cover-data/strip-337.txt"
+text = true
+
+[[input_file]]
+name = "input304"
+path = "Seventeen/cover-data/strip-338.txt"
+text = true
+
+[[input_file]]
+name = "input305"
+path = "Seventeen/cover-data/strip-339.txt"
+text = true
+
+[[input_file]]
+name = "input306"
+path = "Seventeen/cover-data/strip-340.txt"
+text = true
+
+[[input_file]]
+name = "input307"
+path = "Seventeen/cover-data/strip-341.txt"
+text = true
+
+[[input_file]]
+name = "input308"
+path = "Seventeen/cover-data/strip-342.txt"
+text = true
+
+[[input_file]]
+name = "input309"
+path = "Seventeen/cover-data/strip-343.txt"
+text = true
+
+[[input_file]]
+name = "input310"
+path = "Seventeen/cover-data/strip-344.txt"
+text = true
+
+[[input_file]]
+name = "input311"
+path = "Seventeen/cover-data/strip-345.txt"
+text = true
+
+[[input_file]]
+name = "input312"
+path = "Seventeen/cover-data/strip-346.txt"
+text = true
+
+[[input_file]]
+name = "input313"
+path = "Seventeen/cover-data/strip-347.txt"
+text = true
+
+[[input_file]]
+name = "input314"
+path = "Seventeen/cover-data/strip-348.txt"
+text = true
+
+[[input_file]]
+name = "input315"
+path = "Seventeen/cover-data/strip-349.txt"
+text = true
+
+[[input_file]]
+name = "input316"
+path = "Seventeen/cover-data/strip-350.txt"
+text = true
+
+[[input_file]]
+name = "input317"
+path = "Seventeen/cover-data/strip-351.txt"
+text = true
+
+[[input_file]]
+name = "input318"
+path = "Seventeen/cover-data/strip-352.txt"
+text = true
+
+[[input_file]]
+name = "input319"
+path = "Seventeen/cover-data/strip-353.txt"
+text = true
+
+[[input_file]]
+name = "input320"
+path = "Seventeen/cover-data/strip-354.txt"
+text = true
+
+[[input_file]]
+name = "input321"
+path = "Seventeen/cover-data/strip-355.txt"
+text = true
+
+[[input_file]]
+name = "input322"
+path = "Seventeen/cover-data/strip-356.txt"
+text = true
+
+[[input_file]]
+name = "input323"
+path = "Seventeen/cover-data/strip-357.txt"
+text = true
+
+[[input_file]]
+name = "input324"
+path = "Seventeen/cover-data/strip-358.txt"
+text = true
+
+[[input_file]]
+name = "input325"
+path = "Seventeen/cover-data/strip-359.txt"
+text = true
+
+[[input_file]]
+name = "input326"
+path = "Seventeen/cover-data/strip-360.txt"
+text = true
+
+[[input_file]]
+name = "input327"
+path = "Seventeen/cover-data/strip-361.txt"
+text = true
+
+[[input_file]]
+name = "input328"
+path = "Seventeen/cover-data/strip-362.txt"
+text = true
+
+[[input_file]]
+name = "input329"
+path = "Seventeen/cover-data/strip-363.txt"
+text = true
+
+[[input_file]]
+name = "input330"
+path = "Seventeen/cover-data/strip-364.txt"
+text = true
+
+[[input_file]]
+name = "input331"
+path = "Seventeen/cover-data/strip-365.txt"
+text = true
+
+[[input_file]]
+name = "input332"
+path = "Seventeen/cover-data/strip-366.txt"
+text = true
+
+[[input_file]]
+name = "input333"
+path = "Seventeen/cover-data/strip-367.txt"
+text = true
+
+[[input_file]]
+name = "input334"
+path = "Seventeen/cover-data/strip-368.txt"
+text = true
+
+[[input_file]]
+name = "input335"
+path = "Seventeen/cover-data/strip-369.txt"
+text = true
+
+[[input_file]]
+name = "input336"
+path = "Seventeen/cover-data/strip-370.txt"
+text = true
+
+[[input_file]]
+name = "input337"
+path = "Seventeen/cover-data/strip-371.txt"
+text = true
+
+[[input_file]]
+name = "input338"
+path = "Seventeen/cover-data/strip-372.txt"
+text = true
+
+[[input_file]]
+name = "input339"
+path = "Seventeen/cover-data/strip-373.txt"
+text = true
+
+[[input_file]]
+name = "input340"
+path = "Seventeen/cover-data/strip-374.txt"
+text = true
+
+[[input_file]]
+name = "input341"
+path = "Seventeen/cover-data/strip-375.txt"
+text = true
+
+[[input_file]]
+name = "input342"
+path = "Seventeen/cover-data/strip-376.txt"
+text = true
+
+[[input_file]]
+name = "input343"
+path = "Seventeen/cover-data/strip-377.txt"
+text = true
+
+[[input_file]]
+name = "input344"
+path = "Seventeen/cover-data/strip-378.txt"
+text = true
+
+[[input_file]]
+name = "input345"
+path = "Seventeen/cover-data/strip-379.txt"
+text = true
+
+[[input_file]]
+name = "input346"
+path = "Seventeen/cover-data/strip-380.txt"
+text = true
+
+[[input_file]]
+name = "input347"
+path = "Seventeen/cover-data/strip-381.txt"
+text = true
+
+[[input_file]]
+name = "input348"
+path = "Seventeen/cover-data/strip-382.txt"
+text = true
+
+[[input_file]]
+name = "input349"
+path = "Seventeen/cover-data/strip-383.txt"
+text = true
+
+[[input_file]]
+name = "input350"
+path = "Seventeen/cover-data/strip-384.txt"
+text = true
+
+[[input_file]]
+name = "input351"
+path = "Seventeen/cover-data/strip-385.txt"
+text = true
+
+[[input_file]]
+name = "input352"
+path = "Seventeen/cover-data/strip-386.txt"
+text = true
+
+[[input_file]]
+name = "input353"
+path = "Seventeen/cover-data/strip-387.txt"
+text = true
+
+[[input_file]]
+name = "input354"
+path = "Seventeen/cover-data/strip-388.txt"
+text = true
+
+[[input_file]]
+name = "input355"
+path = "Seventeen/cover-data/strip-389.txt"
+text = true
+
+[[input_file]]
+name = "input356"
+path = "Seventeen/cover-data/strip-390.txt"
+text = true
+
+[[input_file]]
+name = "input357"
+path = "Seventeen/cover-data/strip-391.txt"
+text = true
+
+[[input_file]]
+name = "input358"
+path = "Seventeen/cover-data/strip-392.txt"
+text = true
+
+[[input_file]]
+name = "input359"
+path = "Seventeen/cover-data/strip-393.txt"
+text = true
+
+[[input_file]]
+name = "input360"
+path = "Seventeen/cover-data/strip-394.txt"
+text = true
+
+[[input_file]]
+name = "input361"
+path = "Seventeen/cover-data/strip-395.txt"
+text = true
+
+[[input_file]]
+name = "input362"
+path = "Seventeen/cover-data/strip-396.txt"
+text = true
+
+[[input_file]]
+name = "input363"
+path = "Seventeen/cover-data/strip-397.txt"
+text = true
+
+[[input_file]]
+name = "input364"
+path = "Seventeen/cover-data/strip-398.txt"
+text = true
+
+[[input_file]]
+name = "input365"
+path = "Seventeen/cover-data/strip-399.txt"
+text = true
+
+[[input_file]]
+name = "input366"
+path = "Seventeen/cover-data/strip-400.txt"
+text = true
+
+[[input_file]]
+name = "input367"
+path = "Seventeen/cover-data/strip-401.txt"
+text = true
+
+[[input_file]]
+name = "input368"
+path = "Seventeen/cover-data/strip-402.txt"
+text = true
+
+[[input_file]]
+name = "input369"
+path = "Seventeen/cover-data/strip-403.txt"
+text = true
+
+[[input_file]]
+name = "input370"
+path = "Seventeen/cover-data/strip-404.txt"
+text = true
+
+[[input_file]]
+name = "input371"
+path = "Seventeen/cover-data/strip-405.txt"
+text = true
+
+[[input_file]]
+name = "input372"
+path = "Seventeen/cover-data/strip-406.txt"
+text = true
+
+[[input_file]]
+name = "input373"
+path = "Seventeen/cover-data/strip-407.txt"
+text = true
+
+[[input_file]]
+name = "input374"
+path = "Seventeen/cover-data/strip-408.txt"
+text = true
+
+[[input_file]]
+name = "input375"
+path = "Seventeen/cover-data/strip-409.txt"
+text = true
+
+[[input_file]]
+name = "input376"
+path = "Seventeen/cover-data/strip-410.txt"
+text = true
+
+[[input_file]]
+name = "input377"
+path = "Step15/cover-data/strip-217.txt"
+text = true
+
+[[input_file]]
+name = "input378"
+path = "Step15/cover-data/strip-218.txt"
+text = true
+
+[[input_file]]
+name = "input379"
+path = "Step15/cover-data/strip-219.txt"
+text = true
+
+[[input_file]]
+name = "input380"
+path = "Step15/cover-data/strip-220.txt"
+text = true
+
+[[input_file]]
+name = "input381"
+path = "Step15/cover-data/strip-221.txt"
+text = true
+
+[[input_file]]
+name = "input382"
+path = "Step15/cover-data/strip-222.txt"
+text = true
+
+[[input_file]]
+name = "input383"
+path = "Step15/cover-data/strip-223.txt"
+text = true
+
+[[input_file]]
+name = "input384"
+path = "Step15/cover-data/strip-224.txt"
+text = true
+
+[[input_file]]
+name = "input385"
+path = "Step15/cover-data/strip-225.txt"
+text = true
+
+[[input_file]]
+name = "input386"
+path = "Step15/cover-data/strip-226.txt"
+text = true
+
+[[input_file]]
+name = "input387"
+path = "Step15/cover-data/strip-227.txt"
+text = true
+
+[[input_file]]
+name = "input388"
+path = "Step15/cover-data/strip-228.txt"
+text = true
+
+[[input_file]]
+name = "input389"
+path = "Step15/cover-data/strip-229.txt"
+text = true
+
+[[input_file]]
+name = "input390"
+path = "Step15/cover-data/strip-230.txt"
+text = true
+
+[[input_file]]
+name = "input391"
+path = "Step15/cover-data/strip-231.txt"
+text = true
+
+[[input_file]]
+name = "input392"
+path = "Step15/cover-data/strip-232.txt"
+text = true
+
+[[input_file]]
+name = "input393"
+path = "Step15/cover-data/strip-233.txt"
+text = true
+
+[[input_file]]
+name = "input394"
+path = "Step15/cover-data/strip-234.txt"
+text = true
+
+[[input_file]]
+name = "input395"
+path = "Step15/cover-data/strip-235.txt"
+text = true
+
+[[input_file]]
+name = "input396"
+path = "Step15/cover-data/strip-236.txt"
+text = true
+
+[[input_file]]
+name = "input397"
+path = "Step15/cover-data/strip-237.txt"
+text = true
+
+[[input_file]]
+name = "input398"
+path = "Step15/cover-data/strip-238.txt"
+text = true
+
+[[input_file]]
+name = "input399"
+path = "Step15/cover-data/strip-239.txt"
+text = true
+
+[[input_file]]
+name = "input400"
+path = "Step15/cover-data/strip-240.txt"
+text = true
+
+[[input_file]]
+name = "input401"
+path = "Step15/cover-data/strip-241.txt"
+text = true
+
+[[input_file]]
+name = "input402"
+path = "Step15/cover-data/strip-242.txt"
+text = true
+
+[[input_file]]
+name = "input403"
+path = "Step15/cover-data/strip-243.txt"
+text = true
+
+[[input_file]]
+name = "input404"
+path = "Step15/cover-data/strip-244.txt"
+text = true
+
+[[input_file]]
+name = "input405"
+path = "Step15/cover-data/strip-245.txt"
+text = true
+
+[[input_file]]
+name = "input406"
+path = "Step15/cover-data/strip-246.txt"
+text = true
+
+[[input_file]]
+name = "input407"
+path = "Step15/cover-data/strip-247.txt"
+text = true
+
+[[input_file]]
+name = "input408"
+path = "Step15/cover-data/strip-248.txt"
+text = true
+
+[[input_file]]
+name = "input409"
+path = "Step15/cover-data/strip-249.txt"
+text = true
+
+[[input_file]]
+name = "input410"
+path = "Step15/cover-data/strip-250.txt"
+text = true
+
+[[input_file]]
+name = "input411"
+path = "Step15/cover-data/strip-251.txt"
+text = true
+
+[[input_file]]
+name = "input412"
+path = "Step15/cover-data/strip-252.txt"
+text = true
+
+[[input_file]]
+name = "input413"
+path = "Step15/cover-data/strip-253.txt"
+text = true
+
+[[input_file]]
+name = "input414"
+path = "Step15/cover-data/strip-254.txt"
+text = true
+
+[[input_file]]
+name = "input415"
+path = "Step15/cover-data/strip-255.txt"
+text = true
+
+[[input_file]]
+name = "input416"
+path = "Step15/cover-data/strip-256.txt"
+text = true
+
+[[input_file]]
+name = "input417"
+path = "Step15/cover-data/strip-257.txt"
+text = true
+
+[[input_file]]
+name = "input418"
+path = "Step15/cover-data/strip-258.txt"
+text = true
+
+[[input_file]]
+name = "input419"
+path = "Step15/cover-data/strip-259.txt"
+text = true
+
+[[input_file]]
+name = "input420"
+path = "Step15/cover-data/strip-260.txt"
+text = true
+
+[[input_file]]
+name = "input421"
+path = "Step15/cover-data/strip-261.txt"
+text = true
+
+[[input_file]]
+name = "input422"
+path = "Step15/cover-data/strip-262.txt"
+text = true
+
+[[input_file]]
+name = "input423"
+path = "Step15/cover-data/strip-263.txt"
+text = true
+
+[[input_file]]
+name = "input424"
+path = "Step15/cover-data/strip-264.txt"
+text = true
+
+[[input_file]]
+name = "input425"
+path = "Step15/cover-data/strip-265.txt"
+text = true
+
+[[input_file]]
+name = "input426"
+path = "Step15/cover-data/strip-266.txt"
+text = true
+
+[[input_file]]
+name = "input427"
+path = "Step15/cover-data/strip-267.txt"
+text = true
+
+[[input_file]]
+name = "input428"
+path = "Step15/cover-data/strip-268.txt"
+text = true
+
+[[input_file]]
+name = "input429"
+path = "Step15/cover-data/strip-269.txt"
+text = true
+
+[[input_file]]
+name = "input430"
+path = "Step15/cover-data/strip-270.txt"
+text = true
+
+[[input_file]]
+name = "input431"
+path = "Step15/cover-data/strip-271.txt"
+text = true
+
+[[input_file]]
+name = "input432"
+path = "Step15/cover-data/strip-272.txt"
+text = true
+
+[[input_file]]
+name = "input433"
+path = "Step15/cover-data/strip-273.txt"
+text = true
+
+[[input_file]]
+name = "input434"
+path = "Step15/cover-data/strip-274.txt"
+text = true
+
+[[input_file]]
+name = "input435"
+path = "Step15/cover-data/strip-275.txt"
+text = true
+
+[[input_file]]
+name = "input436"
+path = "Step15/cover-data/strip-276.txt"
+text = true
+
+[[input_file]]
+name = "input437"
+path = "Step15/cover-data/strip-277.txt"
+text = true
+
+[[input_file]]
+name = "input438"
+path = "Step15/cover-data/strip-278.txt"
+text = true
+
+[[input_file]]
+name = "input439"
+path = "Step15/cover-data/strip-279.txt"
+text = true
+
+[[input_file]]
+name = "input440"
+path = "Step15/cover-data/strip-280.txt"
+text = true
+
+[[input_file]]
+name = "input441"
+path = "Step15/cover-data/strip-281.txt"
+text = true
+
+[[input_file]]
+name = "input442"
+path = "Step15/cover-data/strip-282.txt"
+text = true
+
+[[input_file]]
+name = "input443"
+path = "Step15/cover-data/strip-283.txt"
+text = true
+
+[[input_file]]
+name = "input444"
+path = "Step15/cover-data/strip-284.txt"
+text = true
+
+[[input_file]]
+name = "input445"
+path = "Step15/cover-data/strip-285.txt"
+text = true
+
+[[input_file]]
+name = "input446"
+path = "Step15/cover-data/strip-286.txt"
+text = true
+
+[[input_file]]
+name = "input447"
+path = "Step15/cover-data/strip-287.txt"
+text = true
+
+[[input_file]]
+name = "input448"
+path = "Step15/cover-data/strip-288.txt"
+text = true
+
+[[input_file]]
+name = "input449"
+path = "Step15/cover-data/strip-289.txt"
+text = true
+
+[[input_file]]
+name = "input450"
+path = "Step15/cover-data/strip-290.txt"
+text = true
+
+[[input_file]]
+name = "input451"
+path = "Step15/cover-data/strip-291.txt"
+text = true
+
+[[input_file]]
+name = "input452"
+path = "Step15/cover-data/strip-292.txt"
+text = true
+
+[[input_file]]
+name = "input453"
+path = "Step15/cover-data/strip-293.txt"
+text = true
+
+[[input_file]]
+name = "input454"
+path = "Step15/cover-data/strip-294.txt"
+text = true
+
+[[input_file]]
+name = "input455"
+path = "Step15/cover-data/strip-295.txt"
+text = true
+
+[[input_file]]
+name = "input456"
+path = "Step15/cover-data/strip-296.txt"
+text = true
+
+[[input_file]]
+name = "input457"
+path = "Step15/cover-data/strip-297.txt"
+text = true
+
+[[input_file]]
+name = "input458"
+path = "Step15/cover-data/strip-298.txt"
+text = true
+
+[[input_file]]
+name = "input459"
+path = "Step15/cover-data/strip-299.txt"
+text = true
+
+[[input_file]]
+name = "input460"
+path = "Step15/cover-data/strip-300.txt"
+text = true
+
+[[input_file]]
+name = "input461"
+path = "Step15/cover-data/strip-301.txt"
+text = true
+
+[[input_file]]
+name = "input462"
+path = "Step15/cover-data/strip-302.txt"
+text = true
+
+[[input_file]]
+name = "input463"
+path = "Step15/cover-data/strip-303.txt"
+text = true
+
+[[input_file]]
+name = "input464"
+path = "Step15/cover-data/strip-304.txt"
+text = true
+
+[[input_file]]
+name = "input465"
+path = "Step15/cover-data/strip-305.txt"
+text = true
+
+[[input_file]]
+name = "input466"
+path = "Step15/cover-data/strip-306.txt"
+text = true
+
+[[input_file]]
+name = "input467"
+path = "Step15/cover-data/strip-307.txt"
+text = true
+
+[[input_file]]
+name = "input468"
+path = "Step15/cover-data/strip-308.txt"
+text = true
+
+[[input_file]]
+name = "input469"
+path = "Step15/cover-data/strip-309.txt"
+text = true
+
+[[input_file]]
+name = "input470"
+path = "Step15/cover-data/strip-310.txt"
+text = true
+
+[[input_file]]
+name = "input471"
+path = "Step15/cover-data/strip-311.txt"
+text = true
+
+[[input_file]]
+name = "input472"
+path = "Step15/cover-data/strip-312.txt"
+text = true
+
+[[input_file]]
+name = "input473"
+path = "Step15/cover-data/strip-313.txt"
+text = true
+
+[[input_file]]
+name = "input474"
+path = "Step15/cover-data/strip-314.txt"
+text = true
+
+[[input_file]]
+name = "input475"
+path = "Step15/cover-data/strip-315.txt"
+text = true
+
+[[input_file]]
+name = "input476"
+path = "Step15/cover-data/strip-316.txt"
+text = true
+
+[[input_file]]
+name = "input477"
+path = "Step15/cover-data/strip-317.txt"
+text = true
+
+[[input_file]]
+name = "input478"
+path = "Step15/cover-data/strip-318.txt"
+text = true
+
+[[input_file]]
+name = "input479"
+path = "Step15/cover-data/strip-319.txt"
+text = true
+
+[[input_file]]
+name = "input480"
+path = "Step15/cover-data/strip-320.txt"
+text = true
+
+[[input_file]]
+name = "input481"
+path = "Step15/cover-data/strip-321.txt"
+text = true
+
+[[input_file]]
+name = "input482"
+path = "Step15/cover-data/strip-322.txt"
+text = true
+
+[[input_file]]
+name = "input483"
+path = "Step15/cover-data/strip-323.txt"
+text = true
+
+[[input_file]]
+name = "input484"
+path = "Step15/cover-data/strip-324.txt"
+text = true
+
+[[input_file]]
+name = "input485"
+path = "Step15/cover-data/strip-325.txt"
+text = true
+
+[[input_file]]
+name = "input486"
+path = "Step15/cover-data/strip-326.txt"
+text = true
+
+[[input_file]]
+name = "input487"
+path = "Step15/cover-data/strip-327.txt"
+text = true
+
+[[input_file]]
+name = "input488"
+path = "Step15/cover-data/strip-328.txt"
+text = true
+
+[[input_file]]
+name = "input489"
+path = "Step15/cover-data/strip-329.txt"
+text = true
+
+[[input_file]]
+name = "input490"
+path = "Step15/cover-data/strip-330.txt"
+text = true
+
+[[input_file]]
+name = "input491"
+path = "Step15/cover-data/strip-331.txt"
+text = true
+
+[[input_file]]
+name = "input492"
+path = "Step15/cover-data/strip-332.txt"
+text = true
+
+[[input_file]]
+name = "input493"
+path = "Step15/cover-data/strip-333.txt"
+text = true
+
+[[input_file]]
+name = "input494"
+path = "Step15/cover-data/strip-334.txt"
+text = true
+
+[[input_file]]
+name = "input495"
+path = "Step15/cover-data/strip-335.txt"
+text = true
+
+[[input_file]]
+name = "input496"
+path = "Step15/cover-data/strip-336.txt"
+text = true
+
+[[input_file]]
+name = "input497"
+path = "Step15/cover-data/strip-337.txt"
+text = true
+
+[[input_file]]
+name = "input498"
+path = "Step15/cover-data/strip-338.txt"
+text = true
+
+[[input_file]]
+name = "input499"
+path = "Step15/cover-data/strip-339.txt"
+text = true
+
+[[input_file]]
+name = "input500"
+path = "Step15/cover-data/strip-340.txt"
+text = true
+
+[[input_file]]
+name = "input501"
+path = "Step15/cover-data/strip-341.txt"
+text = true
+
+[[input_file]]
+name = "input502"
+path = "Step15/cover-data/strip-342.txt"
+text = true
+
+[[input_file]]
+name = "input503"
+path = "Step15/cover-data/strip-343.txt"
+text = true
+
+[[input_file]]
+name = "input504"
+path = "Step15/cover-data/strip-344.txt"
+text = true
+
+[[input_file]]
+name = "input505"
+path = "Step15/cover-data/strip-345.txt"
+text = true
+
+[[input_file]]
+name = "input506"
+path = "Step15/cover-data/strip-346.txt"
+text = true
+
+[[input_file]]
+name = "input507"
+path = "Step15/cover-data/strip-347.txt"
+text = true
+
+[[input_file]]
+name = "input508"
+path = "Step15/cover-data/strip-348.txt"
+text = true
+
+[[input_file]]
+name = "input509"
+path = "Step15/cover-data/strip-349.txt"
+text = true
+
+[[input_file]]
+name = "input510"
+path = "Step15/cover-data/strip-350.txt"
+text = true
+
+[[input_file]]
+name = "input511"
+path = "Step15/cover-data/strip-351.txt"
+text = true
+
+[[input_file]]
+name = "input512"
+path = "Step15/cover-data/strip-352.txt"
+text = true
+
+[[input_file]]
+name = "input513"
+path = "Step15/cover-data/strip-353.txt"
+text = true
+
+[[input_file]]
+name = "input514"
+path = "Step15/cover-data/strip-354.txt"
+text = true
+
+[[input_file]]
+name = "input515"
+path = "Step15/cover-data/strip-355.txt"
+text = true
+
+[[input_file]]
+name = "input516"
+path = "Step15/cover-data/strip-356.txt"
+text = true
+
+[[input_file]]
+name = "input517"
+path = "Step15/cover-data/strip-357.txt"
+text = true
+
+[[input_file]]
+name = "input518"
+path = "Step15/cover-data/strip-358.txt"
+text = true
+
+[[input_file]]
+name = "input519"
+path = "Step15/cover-data/strip-359.txt"
+text = true
+
+[[input_file]]
+name = "input520"
+path = "Step15/cover-data/strip-360.txt"
+text = true
+
+[[input_file]]
+name = "input521"
+path = "Step15/cover-data/strip-361.txt"
+text = true
+
+[[input_file]]
+name = "input522"
+path = "Step15/cover-data/strip-362.txt"
+text = true
+
+[[input_file]]
+name = "input523"
+path = "Step15/cover-data/strip-363.txt"
+text = true
+
+[[input_file]]
+name = "input524"
+path = "Step15/cover-data/strip-364.txt"
+text = true
+
+[[input_file]]
+name = "input525"
+path = "Step15/cover-data/strip-365.txt"
+text = true
+
+[[input_file]]
+name = "input526"
+path = "Step15/cover-data/strip-366.txt"
+text = true
+
+[[input_file]]
+name = "input527"
+path = "Step15/cover-data/strip-367.txt"
+text = true
+
+[[input_file]]
+name = "input528"
+path = "Step15/cover-data/strip-368.txt"
+text = true
+
+[[input_file]]
+name = "input529"
+path = "Step15/cover-data/strip-369.txt"
+text = true
+
+[[input_file]]
+name = "input530"
+path = "Step15/cover-data/strip-370.txt"
+text = true
+
+[[input_file]]
+name = "input531"
+path = "Step15/cover-data/strip-371.txt"
+text = true
+
+[[input_file]]
+name = "input532"
+path = "Step15/cover-data/strip-372.txt"
+text = true
+
+[[input_file]]
+name = "input533"
+path = "Step15/cover-data/strip-373.txt"
+text = true
+
+[[input_file]]
+name = "input534"
+path = "Step15/cover-data/strip-374.txt"
+text = true
+
+[[input_file]]
+name = "input535"
+path = "Step15/cover-data/strip-375.txt"
+text = true
+
+[[input_file]]
+name = "input536"
+path = "Step15/cover-data/strip-376.txt"
+text = true
+
+[[input_file]]
+name = "input537"
+path = "Step15/cover-data/strip-377.txt"
+text = true
+
+[[input_file]]
+name = "input538"
+path = "Step15/cover-data/strip-378.txt"
+text = true
+
+[[input_file]]
+name = "input539"
+path = "Step15/cover-data/strip-379.txt"
+text = true
+
+[[input_file]]
+name = "input540"
+path = "Step15/cover-data/strip-380.txt"
+text = true
+
+[[input_file]]
+name = "input541"
+path = "Step15/cover-data/strip-381.txt"
+text = true
+
+[[input_file]]
+name = "input542"
+path = "Step15/cover-data/strip-382.txt"
+text = true
+
+[[input_file]]
+name = "input543"
+path = "Step15/cover-data/strip-383.txt"
+text = true
+
+[[input_file]]
+name = "input544"
+path = "Step15/cover-data/strip-384.txt"
+text = true
+
+[[input_file]]
+name = "input545"
+path = "Step15/cover-data/strip-385.txt"
+text = true
+
+[[input_file]]
+name = "input546"
+path = "Step15/cover-data/strip-386.txt"
+text = true
+
+[[input_file]]
+name = "input547"
+path = "Step15/cover-data/strip-387.txt"
+text = true
+
+[[input_file]]
+name = "input548"
+path = "Step15/cover-data/strip-388.txt"
+text = true
+
+[[input_file]]
+name = "input549"
+path = "Step15/cover-data/strip-389.txt"
+text = true
+
+[[input_file]]
+name = "input550"
+path = "Step15/cover-data/strip-390.txt"
+text = true
+
+[[input_file]]
+name = "input551"
+path = "Step15/cover-data/strip-391.txt"
+text = true
+
+[[input_file]]
+name = "input552"
+path = "Step15/cover-data/strip-392.txt"
+text = true
+
+[[input_file]]
+name = "input553"
+path = "Step15/cover-data/strip-393.txt"
+text = true
+
+[[input_file]]
+name = "input554"
+path = "Step15/cover-data/strip-394.txt"
+text = true
+
+[[input_file]]
+name = "input555"
+path = "Step15/cover-data/strip-395.txt"
+text = true
+
+[[input_file]]
+name = "input556"
+path = "Step15/cover-data/strip-396.txt"
+text = true
+
+[[input_file]]
+name = "input557"
+path = "Step15/cover-data/strip-397.txt"
+text = true
+
+[[input_file]]
+name = "input558"
+path = "Step15/cover-data/strip-398.txt"
+text = true
+
+[[input_file]]
+name = "input559"
+path = "Step15/cover-data/strip-399.txt"
+text = true
+
+[[input_file]]
+name = "input560"
+path = "Step15/cover-data/strip-400.txt"
+text = true
+
+[[input_file]]
+name = "input561"
+path = "Step15/cover-data/strip-401.txt"
+text = true
+
+[[input_file]]
+name = "input562"
+path = "Step15/cover-data/strip-402.txt"
+text = true
+
+[[input_file]]
+name = "input563"
+path = "Step15/cover-data/strip-403.txt"
+text = true
+
+[[input_file]]
+name = "input564"
+path = "Step15/cover-data/strip-404.txt"
+text = true
+
+[[input_file]]
+name = "input565"
+path = "Step15/cover-data/strip-405.txt"
+text = true
+
+[[input_file]]
+name = "input566"
+path = "Step15/cover-data/strip-406.txt"
+text = true
+
+[[input_file]]
+name = "input567"
+path = "Step15/cover-data/strip-407.txt"
+text = true
+
+[[input_file]]
+name = "input568"
+path = "Step15/cover-data/strip-408.txt"
+text = true
+
+[[input_file]]
+name = "input569"
+path = "Step15/cover-data/strip-409.txt"
+text = true
+
+[[input_file]]
+name = "input570"
+path = "Step15/cover-data/strip-410.txt"
+text = true
+
+[[input_file]]
+name = "input571"
+path = "Step15/cover-data/strip-411.txt"
+text = true
+
+[[input_file]]
+name = "input572"
+path = "Step15/cover-data/strip-412.txt"
+text = true
+
+[[input_file]]
+name = "input573"
+path = "Step16/cover-data/strip-218.txt"
+text = true
+
+[[input_file]]
+name = "input574"
+path = "Step16/cover-data/strip-219.txt"
+text = true
+
+[[input_file]]
+name = "input575"
+path = "Step16/cover-data/strip-220.txt"
+text = true
+
+[[input_file]]
+name = "input576"
+path = "Step16/cover-data/strip-221.txt"
+text = true
+
+[[input_file]]
+name = "input577"
+path = "Step16/cover-data/strip-222.txt"
+text = true
+
+[[input_file]]
+name = "input578"
+path = "Step16/cover-data/strip-223.txt"
+text = true
+
+[[input_file]]
+name = "input579"
+path = "Step16/cover-data/strip-224.txt"
+text = true
+
+[[input_file]]
+name = "input580"
+path = "Step16/cover-data/strip-225.txt"
+text = true
+
+[[input_file]]
+name = "input581"
+path = "Step16/cover-data/strip-226.txt"
+text = true
+
+[[input_file]]
+name = "input582"
+path = "Step16/cover-data/strip-227.txt"
+text = true
+
+[[input_file]]
+name = "input583"
+path = "Step16/cover-data/strip-228.txt"
+text = true
+
+[[input_file]]
+name = "input584"
+path = "Step16/cover-data/strip-229.txt"
+text = true
+
+[[input_file]]
+name = "input585"
+path = "Step16/cover-data/strip-230.txt"
+text = true
+
+[[input_file]]
+name = "input586"
+path = "Step16/cover-data/strip-231.txt"
+text = true
+
+[[input_file]]
+name = "input587"
+path = "Step16/cover-data/strip-232.txt"
+text = true
+
+[[input_file]]
+name = "input588"
+path = "Step16/cover-data/strip-233.txt"
+text = true
+
+[[input_file]]
+name = "input589"
+path = "Step16/cover-data/strip-234.txt"
+text = true
+
+[[input_file]]
+name = "input590"
+path = "Step16/cover-data/strip-235.txt"
+text = true
+
+[[input_file]]
+name = "input591"
+path = "Step16/cover-data/strip-236.txt"
+text = true
+
+[[input_file]]
+name = "input592"
+path = "Step16/cover-data/strip-237.txt"
+text = true
+
+[[input_file]]
+name = "input593"
+path = "Step16/cover-data/strip-238.txt"
+text = true
+
+[[input_file]]
+name = "input594"
+path = "Step16/cover-data/strip-239.txt"
+text = true
+
+[[input_file]]
+name = "input595"
+path = "Step16/cover-data/strip-240.txt"
+text = true
+
+[[input_file]]
+name = "input596"
+path = "Step16/cover-data/strip-241.txt"
+text = true
+
+[[input_file]]
+name = "input597"
+path = "Step16/cover-data/strip-242.txt"
+text = true
+
+[[input_file]]
+name = "input598"
+path = "Step16/cover-data/strip-243.txt"
+text = true
+
+[[input_file]]
+name = "input599"
+path = "Step16/cover-data/strip-244.txt"
+text = true
+
+[[input_file]]
+name = "input600"
+path = "Step16/cover-data/strip-245.txt"
+text = true
+
+[[input_file]]
+name = "input601"
+path = "Step16/cover-data/strip-246.txt"
+text = true
+
+[[input_file]]
+name = "input602"
+path = "Step16/cover-data/strip-247.txt"
+text = true
+
+[[input_file]]
+name = "input603"
+path = "Step16/cover-data/strip-248.txt"
+text = true
+
+[[input_file]]
+name = "input604"
+path = "Step16/cover-data/strip-249.txt"
+text = true
+
+[[input_file]]
+name = "input605"
+path = "Step16/cover-data/strip-250.txt"
+text = true
+
+[[input_file]]
+name = "input606"
+path = "Step16/cover-data/strip-251.txt"
+text = true
+
+[[input_file]]
+name = "input607"
+path = "Step16/cover-data/strip-252.txt"
+text = true
+
+[[input_file]]
+name = "input608"
+path = "Step16/cover-data/strip-253.txt"
+text = true
+
+[[input_file]]
+name = "input609"
+path = "Step16/cover-data/strip-254.txt"
+text = true
+
+[[input_file]]
+name = "input610"
+path = "Step16/cover-data/strip-255.txt"
+text = true
+
+[[input_file]]
+name = "input611"
+path = "Step16/cover-data/strip-256.txt"
+text = true
+
+[[input_file]]
+name = "input612"
+path = "Step16/cover-data/strip-257.txt"
+text = true
+
+[[input_file]]
+name = "input613"
+path = "Step16/cover-data/strip-258.txt"
+text = true
+
+[[input_file]]
+name = "input614"
+path = "Step16/cover-data/strip-259.txt"
+text = true
+
+[[input_file]]
+name = "input615"
+path = "Step16/cover-data/strip-260.txt"
+text = true
+
+[[input_file]]
+name = "input616"
+path = "Step16/cover-data/strip-261.txt"
+text = true
+
+[[input_file]]
+name = "input617"
+path = "Step16/cover-data/strip-262.txt"
+text = true
+
+[[input_file]]
+name = "input618"
+path = "Step16/cover-data/strip-263.txt"
+text = true
+
+[[input_file]]
+name = "input619"
+path = "Step16/cover-data/strip-264.txt"
+text = true
+
+[[input_file]]
+name = "input620"
+path = "Step16/cover-data/strip-265.txt"
+text = true
+
+[[input_file]]
+name = "input621"
+path = "Step16/cover-data/strip-266.txt"
+text = true
+
+[[input_file]]
+name = "input622"
+path = "Step16/cover-data/strip-267.txt"
+text = true
+
+[[input_file]]
+name = "input623"
+path = "Step16/cover-data/strip-268.txt"
+text = true
+
+[[input_file]]
+name = "input624"
+path = "Step16/cover-data/strip-269.txt"
+text = true
+
+[[input_file]]
+name = "input625"
+path = "Step16/cover-data/strip-270.txt"
+text = true
+
+[[input_file]]
+name = "input626"
+path = "Step16/cover-data/strip-271.txt"
+text = true
+
+[[input_file]]
+name = "input627"
+path = "Step16/cover-data/strip-272.txt"
+text = true
+
+[[input_file]]
+name = "input628"
+path = "Step16/cover-data/strip-273.txt"
+text = true
+
+[[input_file]]
+name = "input629"
+path = "Step16/cover-data/strip-274.txt"
+text = true
+
+[[input_file]]
+name = "input630"
+path = "Step16/cover-data/strip-275.txt"
+text = true
+
+[[input_file]]
+name = "input631"
+path = "Step16/cover-data/strip-276.txt"
+text = true
+
+[[input_file]]
+name = "input632"
+path = "Step16/cover-data/strip-277.txt"
+text = true
+
+[[input_file]]
+name = "input633"
+path = "Step16/cover-data/strip-278.txt"
+text = true
+
+[[input_file]]
+name = "input634"
+path = "Step16/cover-data/strip-279.txt"
+text = true
+
+[[input_file]]
+name = "input635"
+path = "Step16/cover-data/strip-280.txt"
+text = true
+
+[[input_file]]
+name = "input636"
+path = "Step16/cover-data/strip-281.txt"
+text = true
+
+[[input_file]]
+name = "input637"
+path = "Step16/cover-data/strip-282.txt"
+text = true
+
+[[input_file]]
+name = "input638"
+path = "Step16/cover-data/strip-283.txt"
+text = true
+
+[[input_file]]
+name = "input639"
+path = "Step16/cover-data/strip-284.txt"
+text = true
+
+[[input_file]]
+name = "input640"
+path = "Step16/cover-data/strip-285.txt"
+text = true
+
+[[input_file]]
+name = "input641"
+path = "Step16/cover-data/strip-286.txt"
+text = true
+
+[[input_file]]
+name = "input642"
+path = "Step16/cover-data/strip-287.txt"
+text = true
+
+[[input_file]]
+name = "input643"
+path = "Step16/cover-data/strip-288.txt"
+text = true
+
+[[input_file]]
+name = "input644"
+path = "Step16/cover-data/strip-289.txt"
+text = true
+
+[[input_file]]
+name = "input645"
+path = "Step16/cover-data/strip-290.txt"
+text = true
+
+[[input_file]]
+name = "input646"
+path = "Step16/cover-data/strip-291.txt"
+text = true
+
+[[input_file]]
+name = "input647"
+path = "Step16/cover-data/strip-292.txt"
+text = true
+
+[[input_file]]
+name = "input648"
+path = "Step16/cover-data/strip-293.txt"
+text = true
+
+[[input_file]]
+name = "input649"
+path = "Step16/cover-data/strip-294.txt"
+text = true
+
+[[input_file]]
+name = "input650"
+path = "Step16/cover-data/strip-295.txt"
+text = true
+
+[[input_file]]
+name = "input651"
+path = "Step16/cover-data/strip-296.txt"
+text = true
+
+[[input_file]]
+name = "input652"
+path = "Step16/cover-data/strip-297.txt"
+text = true
+
+[[input_file]]
+name = "input653"
+path = "Step16/cover-data/strip-298.txt"
+text = true
+
+[[input_file]]
+name = "input654"
+path = "Step16/cover-data/strip-299.txt"
+text = true
+
+[[input_file]]
+name = "input655"
+path = "Step16/cover-data/strip-300.txt"
+text = true
+
+[[input_file]]
+name = "input656"
+path = "Step16/cover-data/strip-301.txt"
+text = true
+
+[[input_file]]
+name = "input657"
+path = "Step16/cover-data/strip-302.txt"
+text = true
+
+[[input_file]]
+name = "input658"
+path = "Step16/cover-data/strip-303.txt"
+text = true
+
+[[input_file]]
+name = "input659"
+path = "Step16/cover-data/strip-304.txt"
+text = true
+
+[[input_file]]
+name = "input660"
+path = "Step16/cover-data/strip-305.txt"
+text = true
+
+[[input_file]]
+name = "input661"
+path = "Step16/cover-data/strip-306.txt"
+text = true
+
+[[input_file]]
+name = "input662"
+path = "Step16/cover-data/strip-307.txt"
+text = true
+
+[[input_file]]
+name = "input663"
+path = "Step16/cover-data/strip-308.txt"
+text = true
+
+[[input_file]]
+name = "input664"
+path = "Step16/cover-data/strip-309.txt"
+text = true
+
+[[input_file]]
+name = "input665"
+path = "Step16/cover-data/strip-310.txt"
+text = true
+
+[[input_file]]
+name = "input666"
+path = "Step16/cover-data/strip-311.txt"
+text = true
+
+[[input_file]]
+name = "input667"
+path = "Step16/cover-data/strip-312.txt"
+text = true
+
+[[input_file]]
+name = "input668"
+path = "Step16/cover-data/strip-313.txt"
+text = true
+
+[[input_file]]
+name = "input669"
+path = "Step16/cover-data/strip-314.txt"
+text = true
+
+[[input_file]]
+name = "input670"
+path = "Step16/cover-data/strip-315.txt"
+text = true
+
+[[input_file]]
+name = "input671"
+path = "Step16/cover-data/strip-316.txt"
+text = true
+
+[[input_file]]
+name = "input672"
+path = "Step16/cover-data/strip-317.txt"
+text = true
+
+[[input_file]]
+name = "input673"
+path = "Step16/cover-data/strip-318.txt"
+text = true
+
+[[input_file]]
+name = "input674"
+path = "Step16/cover-data/strip-319.txt"
+text = true
+
+[[input_file]]
+name = "input675"
+path = "Step16/cover-data/strip-320.txt"
+text = true
+
+[[input_file]]
+name = "input676"
+path = "Step16/cover-data/strip-321.txt"
+text = true
+
+[[input_file]]
+name = "input677"
+path = "Step16/cover-data/strip-322.txt"
+text = true
+
+[[input_file]]
+name = "input678"
+path = "Step16/cover-data/strip-323.txt"
+text = true
+
+[[input_file]]
+name = "input679"
+path = "Step16/cover-data/strip-324.txt"
+text = true
+
+[[input_file]]
+name = "input680"
+path = "Step16/cover-data/strip-325.txt"
+text = true
+
+[[input_file]]
+name = "input681"
+path = "Step16/cover-data/strip-326.txt"
+text = true
+
+[[input_file]]
+name = "input682"
+path = "Step16/cover-data/strip-327.txt"
+text = true
+
+[[input_file]]
+name = "input683"
+path = "Step16/cover-data/strip-328.txt"
+text = true
+
+[[input_file]]
+name = "input684"
+path = "Step16/cover-data/strip-329.txt"
+text = true
+
+[[input_file]]
+name = "input685"
+path = "Step16/cover-data/strip-330.txt"
+text = true
+
+[[input_file]]
+name = "input686"
+path = "Step16/cover-data/strip-331.txt"
+text = true
+
+[[input_file]]
+name = "input687"
+path = "Step16/cover-data/strip-332.txt"
+text = true
+
+[[input_file]]
+name = "input688"
+path = "Step16/cover-data/strip-333.txt"
+text = true
+
+[[input_file]]
+name = "input689"
+path = "Step16/cover-data/strip-334.txt"
+text = true
+
+[[input_file]]
+name = "input690"
+path = "Step16/cover-data/strip-335.txt"
+text = true
+
+[[input_file]]
+name = "input691"
+path = "Step16/cover-data/strip-336.txt"
+text = true
+
+[[input_file]]
+name = "input692"
+path = "Step16/cover-data/strip-337.txt"
+text = true
+
+[[input_file]]
+name = "input693"
+path = "Step16/cover-data/strip-338.txt"
+text = true
+
+[[input_file]]
+name = "input694"
+path = "Step16/cover-data/strip-339.txt"
+text = true
+
+[[input_file]]
+name = "input695"
+path = "Step16/cover-data/strip-340.txt"
+text = true
+
+[[input_file]]
+name = "input696"
+path = "Step16/cover-data/strip-341.txt"
+text = true
+
+[[input_file]]
+name = "input697"
+path = "Step16/cover-data/strip-342.txt"
+text = true
+
+[[input_file]]
+name = "input698"
+path = "Step16/cover-data/strip-343.txt"
+text = true
+
+[[input_file]]
+name = "input699"
+path = "Step16/cover-data/strip-344.txt"
+text = true
+
+[[input_file]]
+name = "input700"
+path = "Step16/cover-data/strip-345.txt"
+text = true
+
+[[input_file]]
+name = "input701"
+path = "Step16/cover-data/strip-346.txt"
+text = true
+
+[[input_file]]
+name = "input702"
+path = "Step16/cover-data/strip-347.txt"
+text = true
+
+[[input_file]]
+name = "input703"
+path = "Step16/cover-data/strip-348.txt"
+text = true
+
+[[input_file]]
+name = "input704"
+path = "Step16/cover-data/strip-349.txt"
+text = true
+
+[[input_file]]
+name = "input705"
+path = "Step16/cover-data/strip-350.txt"
+text = true
+
+[[input_file]]
+name = "input706"
+path = "Step16/cover-data/strip-351.txt"
+text = true
+
+[[input_file]]
+name = "input707"
+path = "Step16/cover-data/strip-352.txt"
+text = true
+
+[[input_file]]
+name = "input708"
+path = "Step16/cover-data/strip-353.txt"
+text = true
+
+[[input_file]]
+name = "input709"
+path = "Step16/cover-data/strip-354.txt"
+text = true
+
+[[input_file]]
+name = "input710"
+path = "Step16/cover-data/strip-355.txt"
+text = true
+
+[[input_file]]
+name = "input711"
+path = "Step16/cover-data/strip-356.txt"
+text = true
+
+[[input_file]]
+name = "input712"
+path = "Step16/cover-data/strip-357.txt"
+text = true
+
+[[input_file]]
+name = "input713"
+path = "Step16/cover-data/strip-358.txt"
+text = true
+
+[[input_file]]
+name = "input714"
+path = "Step16/cover-data/strip-359.txt"
+text = true
+
+[[input_file]]
+name = "input715"
+path = "Step16/cover-data/strip-360.txt"
+text = true
+
+[[input_file]]
+name = "input716"
+path = "Step16/cover-data/strip-361.txt"
+text = true
+
+[[input_file]]
+name = "input717"
+path = "Step16/cover-data/strip-362.txt"
+text = true
+
+[[input_file]]
+name = "input718"
+path = "Step16/cover-data/strip-363.txt"
+text = true
+
+[[input_file]]
+name = "input719"
+path = "Step16/cover-data/strip-364.txt"
+text = true
+
+[[input_file]]
+name = "input720"
+path = "Step16/cover-data/strip-365.txt"
+text = true
+
+[[input_file]]
+name = "input721"
+path = "Step16/cover-data/strip-366.txt"
+text = true
+
+[[input_file]]
+name = "input722"
+path = "Step16/cover-data/strip-367.txt"
+text = true
+
+[[input_file]]
+name = "input723"
+path = "Step16/cover-data/strip-368.txt"
+text = true
+
+[[input_file]]
+name = "input724"
+path = "Step16/cover-data/strip-369.txt"
+text = true
+
+[[input_file]]
+name = "input725"
+path = "Step16/cover-data/strip-370.txt"
+text = true
+
+[[input_file]]
+name = "input726"
+path = "Step16/cover-data/strip-371.txt"
+text = true
+
+[[input_file]]
+name = "input727"
+path = "Step16/cover-data/strip-372.txt"
+text = true
+
+[[input_file]]
+name = "input728"
+path = "Step16/cover-data/strip-373.txt"
+text = true
+
+[[input_file]]
+name = "input729"
+path = "Step16/cover-data/strip-374.txt"
+text = true
+
+[[input_file]]
+name = "input730"
+path = "Step16/cover-data/strip-375.txt"
+text = true
+
+[[input_file]]
+name = "input731"
+path = "Step16/cover-data/strip-376.txt"
+text = true
+
+[[input_file]]
+name = "input732"
+path = "Step16/cover-data/strip-377.txt"
+text = true
+
+[[input_file]]
+name = "input733"
+path = "Step16/cover-data/strip-378.txt"
+text = true
+
+[[input_file]]
+name = "input734"
+path = "Step16/cover-data/strip-379.txt"
+text = true
+
+[[input_file]]
+name = "input735"
+path = "Step16/cover-data/strip-380.txt"
+text = true
+
+[[input_file]]
+name = "input736"
+path = "Step16/cover-data/strip-381.txt"
+text = true
+
+[[input_file]]
+name = "input737"
+path = "Step16/cover-data/strip-382.txt"
+text = true
+
+[[input_file]]
+name = "input738"
+path = "Step16/cover-data/strip-383.txt"
+text = true
+
+[[input_file]]
+name = "input739"
+path = "Step16/cover-data/strip-384.txt"
+text = true
+
+[[input_file]]
+name = "input740"
+path = "Step16/cover-data/strip-385.txt"
+text = true
+
+[[input_file]]
+name = "input741"
+path = "Step16/cover-data/strip-386.txt"
+text = true
+
+[[input_file]]
+name = "input742"
+path = "Step16/cover-data/strip-387.txt"
+text = true
+
+[[input_file]]
+name = "input743"
+path = "Step16/cover-data/strip-388.txt"
+text = true
+
+[[input_file]]
+name = "input744"
+path = "Step16/cover-data/strip-389.txt"
+text = true
+
+[[input_file]]
+name = "input745"
+path = "Step16/cover-data/strip-390.txt"
+text = true
+
+[[input_file]]
+name = "input746"
+path = "Step16/cover-data/strip-391.txt"
+text = true
+
+[[input_file]]
+name = "input747"
+path = "Step16/cover-data/strip-392.txt"
+text = true
+
+[[input_file]]
+name = "input748"
+path = "Step16/cover-data/strip-393.txt"
+text = true
+
+[[input_file]]
+name = "input749"
+path = "Step16/cover-data/strip-394.txt"
+text = true
+
+[[input_file]]
+name = "input750"
+path = "Step16/cover-data/strip-395.txt"
+text = true
+
+[[input_file]]
+name = "input751"
+path = "Step16/cover-data/strip-396.txt"
+text = true
+
+[[input_file]]
+name = "input752"
+path = "Step16/cover-data/strip-397.txt"
+text = true
+
+[[input_file]]
+name = "input753"
+path = "Step16/cover-data/strip-398.txt"
+text = true
+
+[[input_file]]
+name = "input754"
+path = "Step16/cover-data/strip-399.txt"
+text = true
+
+[[input_file]]
+name = "input755"
+path = "Step16/cover-data/strip-400.txt"
+text = true
+
+[[input_file]]
+name = "input756"
+path = "Step16/cover-data/strip-401.txt"
+text = true
+
+[[input_file]]
+name = "input757"
+path = "Step16/cover-data/strip-402.txt"
+text = true
+
+[[input_file]]
+name = "input758"
+path = "Step16/cover-data/strip-403.txt"
+text = true
+
+[[input_file]]
+name = "input759"
+path = "Step16/cover-data/strip-404.txt"
+text = true
+
+[[input_file]]
+name = "input760"
+path = "Step16/cover-data/strip-405.txt"
+text = true
+
+[[input_file]]
+name = "input761"
+path = "Step16/cover-data/strip-406.txt"
+text = true
+
+[[input_file]]
+name = "input762"
+path = "Step16/cover-data/strip-407.txt"
+text = true
+
+[[input_file]]
+name = "input763"
+path = "Step16/cover-data/strip-408.txt"
+text = true
+
+[[input_file]]
+name = "input764"
+path = "Step16/cover-data/strip-409.txt"
+text = true
+
+[[input_file]]
+name = "input765"
+path = "Step16/cover-data/strip-410.txt"
+text = true
+
+[[input_file]]
+name = "input766"
+path = "Step16/cover-data/strip-411.txt"
+text = true
+
+[[input_file]]
+name = "input767"
+path = "UniformTail/Middle/Mass191To194.txt"
+text = true
+
+[[input_file]]
+name = "input768"
+path = "UniformTail/Middle/Mass195To197.txt"
+text = true
+
+[[input_file]]
+name = "input769"
+path = "UniformTail/Middle/Mass282To282.txt"
+text = true
+
+[[input_file]]
+name = "input770"
+path = "UniformTail/Middle/Mass283To283.txt"
+text = true
+
+[[input_file]]
+name = "input771"
+path = "UniformTail/Middle/Mass284To284.txt"
+text = true
+
+[[input_file]]
+name = "input772"
+path = "UniformTail/Middle/Mass285To285.txt"
+text = true
+
+[[input_file]]
+name = "input773"
+path = "UniformTail/Middle/Mass286To286.txt"
+text = true
+
+[[input_file]]
+name = "input774"
+path = "UniformTail/Middle/Mass287To287.txt"
+text = true
+
+[[input_file]]
+name = "input775"
+path = "UniformTail/Middle/Mass288To288.txt"
+text = true
+
+[[input_file]]
+name = "input776"
+path = "UniformTail/Middle/Mass289To290.txt"
+text = true
+
+[[input_file]]
+name = "input777"
+path = "UniformTail/Middle/Mass291To293.txt"
+text = true
+
+[[input_file]]
+name = "input778"
+path = "UniformTail/Middle/Mass294To296.txt"
+text = true
+
+[[input_file]]
+name = "input779"
+path = "UniformTail/Middle/Mass297To299.txt"
+text = true
+
+[[input_file]]
+name = "input780"
+path = "UniformTail/Middle/Mass300To306.txt"
+text = true
+
+[[input_file]]
+name = "input781"
+path = "UniformTail/Middle/Mass307To313.txt"
+text = true
+
+[[input_file]]
+name = "input782"
+path = "UniformTail/Middle/Mass314To326.txt"
+text = true
+
+[[input_file]]
+name = "input783"
+path = "UniformTail/Middle/Mass327To353.txt"
+text = true
+
+[[input_file]]
+name = "input784"
+path = "UniformTail/Middle/Mass354To407.txt"
+text = true
+
+[[input_file]]
+name = "input785"
+path = "UniformTail/Multi198/Strip198Hull0.txt"
+text = true
+
+[[input_file]]
+name = "input786"
+path = "UniformTail/Multi198/Strip198Hull1.txt"
+text = true
+
+[[input_file]]
+name = "input787"
+path = "UniformTail/Multi199/Strip199Hull0.txt"
+text = true
+
+[[input_file]]
+name = "input788"
+path = "UniformTail/Multi199/Strip199Hull1.txt"
+text = true
+
+[[input_file]]
+name = "input789"
+path = "UniformTail/Multi200/Strip200Hull0.txt"
+text = true
+
+[[input_file]]
+name = "input790"
+path = "UniformTail/Multi200/Strip200Hull1.txt"
+text = true
+
+[[input_file]]
+name = "input791"
+path = "UniformTail/Multi201/Strip201Hull0.txt"
+text = true
+
+[[input_file]]
+name = "input792"
+path = "UniformTail/Multi201/Strip201Hull1.txt"
+text = true
+
+[[input_file]]
+name = "input793"
+path = "UniformTail/Multi202/Strip202Hull0.txt"
+text = true
+
+[[input_file]]
+name = "input794"
+path = "UniformTail/Multi202/Strip202Hull1.txt"
+text = true
+
+[[input_file]]
+name = "input795"
+path = "UniformTail/Multi202/Strip202Hull2.txt"
+text = true
+
+[[input_file]]
+name = "input796"
+path = "UniformTail/Multi203/Strip203Hull0.txt"
+text = true
+
+[[input_file]]
+name = "input797"
+path = "UniformTail/Multi203/Strip203Hull1.txt"
+text = true
+
+[[input_file]]
+name = "input798"
+path = "UniformTail/Multi203/Strip203Hull2.txt"
+text = true
+
+[[input_file]]
+name = "input799"
+path = "UniformTail/Multi204/Strip204Hull0.txt"
+text = true
+
+[[input_file]]
+name = "input800"
+path = "UniformTail/Multi204/Strip204Hull1.txt"
+text = true
+
+[[input_file]]
+name = "input801"
+path = "UniformTail/Multi204/Strip204Hull2.txt"
+text = true
+
+[[input_file]]
+name = "input802"
+path = "UniformTail/Multi205/Strip205Hull0.txt"
+text = true
+
+[[input_file]]
+name = "input803"
+path = "UniformTail/Multi205/Strip205Hull1.txt"
+text = true
+
+[[input_file]]
+name = "input804"
+path = "UniformTail/Multi205/Strip205Hull2.txt"
+text = true
+
+[[input_file]]
+name = "input805"
+path = "UniformTail/Multi206/Strip206Hull0.txt"
+text = true
+
+[[input_file]]
+name = "input806"
+path = "UniformTail/Multi206/Strip206Hull1.txt"
+text = true
+
+[[input_file]]
+name = "input807"
+path = "UniformTail/Multi206/Strip206Hull2.txt"
+text = true
+
+[[input_file]]
+name = "input808"
+path = "UniformTail/Multi206/Strip206Hull3.txt"
+text = true
+
+[[input_file]]
+name = "input809"
+path = "UniformTail/Multi206/Strip206Hull4.txt"
+text = true
+
+[[input_file]]
+name = "input810"
+path = "UniformTail/Multi207/Strip207Hull0.txt"
+text = true
+
+[[input_file]]
+name = "input811"
+path = "UniformTail/Multi207/Strip207Hull1.txt"
+text = true
+
+[[input_file]]
+name = "input812"
+path = "UniformTail/Multi207/Strip207Hull2.txt"
+text = true
+
+[[input_file]]
+name = "input813"
+path = "UniformTail/Multi207/Strip207Hull3.txt"
+text = true
+
+[[input_file]]
+name = "input814"
+path = "UniformTail/Multi207/Strip207Hull4.txt"
+text = true
+
+[[input_file]]
+name = "input815"
+path = "UniformTail/Multi207/Strip207Hull5.txt"
+text = true
+
+[[input_file]]
+name = "input816"
+path = "UniformTail/Multi208/Strip208Hull0.txt"
+text = true
+
+[[input_file]]
+name = "input817"
+path = "UniformTail/Multi208/Strip208Hull1.txt"
+text = true
+
+[[input_file]]
+name = "input818"
+path = "UniformTail/Multi208/Strip208Hull2.txt"
+text = true
+
+[[input_file]]
+name = "input819"
+path = "UniformTail/Multi208/Strip208Hull3.txt"
+text = true
+
+[[input_file]]
+name = "input820"
+path = "UniformTail/Multi208/Strip208Hull4.txt"
+text = true
+
+[[input_file]]
+name = "input821"
+path = "UniformTail/Multi208/Strip208Hull5.txt"
+text = true
+
+[[input_file]]
+name = "input822"
+path = "UniformTail/Multi209/Strip209Hull0.txt"
+text = true
+
+[[input_file]]
+name = "input823"
+path = "UniformTail/Multi209/Strip209Hull1.txt"
+text = true
+
+[[input_file]]
+name = "input824"
+path = "UniformTail/Multi209/Strip209Hull2.txt"
+text = true
+
+[[input_file]]
+name = "input825"
+path = "UniformTail/Multi209/Strip209Hull3.txt"
+text = true
+
+[[input_file]]
+name = "input826"
+path = "UniformTail/Multi209/Strip209Hull4.txt"
+text = true
+
+[[input_file]]
+name = "input827"
+path = "UniformTail/Multi209/Strip209Hull5.txt"
+text = true
+
+[[input_file]]
+name = "input828"
+path = "UniformTail/Multi209/Strip209Hull6.txt"
+text = true
+
+[[input_file]]
+name = "input829"
+path = "UniformTail/Multi209/Strip209Hull7.txt"
+text = true
+
+[[input_file]]
+name = "input830"
+path = "UniformTail/Multi209/Strip209Hull8.txt"
+text = true
+
+[[input_file]]
+name = "input831"
+path = "UniformTail/Multi210/Strip210Hull0.txt"
+text = true
+
+[[input_file]]
+name = "input832"
+path = "UniformTail/Multi210/Strip210Hull1.txt"
+text = true
+
+[[input_file]]
+name = "input833"
+path = "UniformTail/Multi210/Strip210Hull2.txt"
+text = true
+
+[[input_file]]
+name = "input834"
+path = "UniformTail/Multi210/Strip210Hull3.txt"
+text = true
+
+[[input_file]]
+name = "input835"
+path = "UniformTail/Multi210/Strip210Hull4.txt"
+text = true
+
+[[input_file]]
+name = "input836"
+path = "UniformTail/Multi210/Strip210Hull5.txt"
+text = true
+
+[[input_file]]
+name = "input837"
+path = "UniformTail/Multi210/Strip210Hull6.txt"
+text = true
+
+[[input_file]]
+name = "input838"
+path = "UniformTail/Multi210/Strip210Hull7.txt"
+text = true
+
+[[input_file]]
+name = "input839"
+path = "UniformTail/Multi210/Strip210Hull8.txt"
+text = true
+
+[[input_file]]
+name = "input840"
+path = "UniformTail/Multi210/Strip210Hull9.txt"
+text = true
+
+[[input_file]]
+name = "input841"
+path = "UniformTail/Multi211/Strip211Hull0.txt"
+text = true
+
+[[input_file]]
+name = "input842"
+path = "UniformTail/Multi211/Strip211Hull1.txt"
+text = true
+
+[[input_file]]
+name = "input843"
+path = "UniformTail/Multi211/Strip211Hull10.txt"
+text = true
+
+[[input_file]]
+name = "input844"
+path = "UniformTail/Multi211/Strip211Hull2.txt"
+text = true
+
+[[input_file]]
+name = "input845"
+path = "UniformTail/Multi211/Strip211Hull3.txt"
+text = true
+
+[[input_file]]
+name = "input846"
+path = "UniformTail/Multi211/Strip211Hull4.txt"
+text = true
+
+[[input_file]]
+name = "input847"
+path = "UniformTail/Multi211/Strip211Hull5.txt"
+text = true
+
+[[input_file]]
+name = "input848"
+path = "UniformTail/Multi211/Strip211Hull6.txt"
+text = true
+
+[[input_file]]
+name = "input849"
+path = "UniformTail/Multi211/Strip211Hull7.txt"
+text = true
+
+[[input_file]]
+name = "input850"
+path = "UniformTail/Multi211/Strip211Hull8.txt"
+text = true
+
+[[input_file]]
+name = "input851"
+path = "UniformTail/Multi211/Strip211Hull9.txt"
+text = true
+
+[[input_file]]
+name = "input852"
+path = "UniformTail/Multi212/Strip212Hull0.txt"
+text = true
+
+[[input_file]]
+name = "input853"
+path = "UniformTail/Multi212/Strip212Hull1.txt"
+text = true
+
+[[input_file]]
+name = "input854"
+path = "UniformTail/Multi212/Strip212Hull10.txt"
+text = true
+
+[[input_file]]
+name = "input855"
+path = "UniformTail/Multi212/Strip212Hull2.txt"
+text = true
+
+[[input_file]]
+name = "input856"
+path = "UniformTail/Multi212/Strip212Hull3.txt"
+text = true
+
+[[input_file]]
+name = "input857"
+path = "UniformTail/Multi212/Strip212Hull4.txt"
+text = true
+
+[[input_file]]
+name = "input858"
+path = "UniformTail/Multi212/Strip212Hull5.txt"
+text = true
+
+[[input_file]]
+name = "input859"
+path = "UniformTail/Multi212/Strip212Hull6.txt"
+text = true
+
+[[input_file]]
+name = "input860"
+path = "UniformTail/Multi212/Strip212Hull7.txt"
+text = true
+
+[[input_file]]
+name = "input861"
+path = "UniformTail/Multi212/Strip212Hull8.txt"
+text = true
+
+[[input_file]]
+name = "input862"
+path = "UniformTail/Multi212/Strip212Hull9.txt"
+text = true
+
+[[input_file]]
+name = "input863"
+path = "UniformTail/Multi213/Strip213Hull0.txt"
+text = true
+
+[[input_file]]
+name = "input864"
+path = "UniformTail/Multi213/Strip213Hull1.txt"
+text = true
+
+[[input_file]]
+name = "input865"
+path = "UniformTail/Multi213/Strip213Hull10.txt"
+text = true
+
+[[input_file]]
+name = "input866"
+path = "UniformTail/Multi213/Strip213Hull11.txt"
+text = true
+
+[[input_file]]
+name = "input867"
+path = "UniformTail/Multi213/Strip213Hull12.txt"
+text = true
+
+[[input_file]]
+name = "input868"
+path = "UniformTail/Multi213/Strip213Hull13.txt"
+text = true
+
+[[input_file]]
+name = "input869"
+path = "UniformTail/Multi213/Strip213Hull14.txt"
+text = true
+
+[[input_file]]
+name = "input870"
+path = "UniformTail/Multi213/Strip213Hull2.txt"
+text = true
+
+[[input_file]]
+name = "input871"
+path = "UniformTail/Multi213/Strip213Hull3.txt"
+text = true
+
+[[input_file]]
+name = "input872"
+path = "UniformTail/Multi213/Strip213Hull4.txt"
+text = true
+
+[[input_file]]
+name = "input873"
+path = "UniformTail/Multi213/Strip213Hull5.txt"
+text = true
+
+[[input_file]]
+name = "input874"
+path = "UniformTail/Multi213/Strip213Hull6.txt"
+text = true
+
+[[input_file]]
+name = "input875"
+path = "UniformTail/Multi213/Strip213Hull7.txt"
+text = true
+
+[[input_file]]
+name = "input876"
+path = "UniformTail/Multi213/Strip213Hull8.txt"
+text = true
+
+[[input_file]]
+name = "input877"
+path = "UniformTail/Multi213/Strip213Hull9.txt"
+text = true
+
+[[input_file]]
+name = "input878"
+path = "UniformTail/Multi214/Strip214Hull0.txt"
+text = true
+
+[[input_file]]
+name = "input879"
+path = "UniformTail/Multi214/Strip214Hull1.txt"
+text = true
+
+[[input_file]]
+name = "input880"
+path = "UniformTail/Multi214/Strip214Hull10.txt"
+text = true
+
+[[input_file]]
+name = "input881"
+path = "UniformTail/Multi214/Strip214Hull11.txt"
+text = true
+
+[[input_file]]
+name = "input882"
+path = "UniformTail/Multi214/Strip214Hull12.txt"
+text = true
+
+[[input_file]]
+name = "input883"
+path = "UniformTail/Multi214/Strip214Hull13.txt"
+text = true
+
+[[input_file]]
+name = "input884"
+path = "UniformTail/Multi214/Strip214Hull2.txt"
+text = true
+
+[[input_file]]
+name = "input885"
+path = "UniformTail/Multi214/Strip214Hull3.txt"
+text = true
+
+[[input_file]]
+name = "input886"
+path = "UniformTail/Multi214/Strip214Hull4.txt"
+text = true
+
+[[input_file]]
+name = "input887"
+path = "UniformTail/Multi214/Strip214Hull5.txt"
+text = true
+
+[[input_file]]
+name = "input888"
+path = "UniformTail/Multi214/Strip214Hull6.txt"
+text = true
+
+[[input_file]]
+name = "input889"
+path = "UniformTail/Multi214/Strip214Hull7.txt"
+text = true
+
+[[input_file]]
+name = "input890"
+path = "UniformTail/Multi214/Strip214Hull8.txt"
+text = true
+
+[[input_file]]
+name = "input891"
+path = "UniformTail/Multi214/Strip214Hull9.txt"
+text = true
+
+[[input_file]]
+name = "input892"
+path = "UniformTail/Multi215/Strip215Hull0.txt"
+text = true
+
+[[input_file]]
+name = "input893"
+path = "UniformTail/Multi215/Strip215Hull1.txt"
+text = true
+
+[[input_file]]
+name = "input894"
+path = "UniformTail/Multi215/Strip215Hull10.txt"
+text = true
+
+[[input_file]]
+name = "input895"
+path = "UniformTail/Multi215/Strip215Hull11.txt"
+text = true
+
+[[input_file]]
+name = "input896"
+path = "UniformTail/Multi215/Strip215Hull12.txt"
+text = true
+
+[[input_file]]
+name = "input897"
+path = "UniformTail/Multi215/Strip215Hull2.txt"
+text = true
+
+[[input_file]]
+name = "input898"
+path = "UniformTail/Multi215/Strip215Hull3.txt"
+text = true
+
+[[input_file]]
+name = "input899"
+path = "UniformTail/Multi215/Strip215Hull4.txt"
+text = true
+
+[[input_file]]
+name = "input900"
+path = "UniformTail/Multi215/Strip215Hull5.txt"
+text = true
+
+[[input_file]]
+name = "input901"
+path = "UniformTail/Multi215/Strip215Hull6.txt"
+text = true
+
+[[input_file]]
+name = "input902"
+path = "UniformTail/Multi215/Strip215Hull7.txt"
+text = true
+
+[[input_file]]
+name = "input903"
+path = "UniformTail/Multi215/Strip215Hull8.txt"
+text = true
+
+[[input_file]]
+name = "input904"
+path = "UniformTail/Multi215/Strip215Hull9.txt"
+text = true
+
+[[input_file]]
+name = "input905"
+path = "UniformTail/Multi216/Strip216Hull0.txt"
+text = true
+
+[[input_file]]
+name = "input906"
+path = "UniformTail/Multi216/Strip216Hull1.txt"
+text = true
+
+[[input_file]]
+name = "input907"
+path = "UniformTail/Multi216/Strip216Hull2.txt"
+text = true
+
+[[input_file]]
+name = "input908"
+path = "UniformTail/Multi216/Strip216Hull3.txt"
+text = true
+
+[[input_file]]
+name = "input909"
+path = "UniformTail/Multi216/Strip216Hull4.txt"
+text = true
+
+[[input_file]]
+name = "input910"
+path = "UniformTail/Multi216/Strip216Hull5.txt"
+text = true
+
+[[input_file]]
+name = "input911"
+path = "UniformTail/Multi216/Strip216Hull6.txt"
+text = true
+
+[[input_file]]
+name = "input912"
+path = "UniformTail/Multi216/Strip216Hull7.txt"
+text = true
+
+[[input_file]]
+name = "input913"
+path = "UniformTail/Multi217/Strip217Hull0.txt"
+text = true
+
+[[input_file]]
+name = "input914"
+path = "UniformTail/Multi217/Strip217Hull1.txt"
+text = true
+
+[[input_file]]
+name = "input915"
+path = "UniformTail/Multi217/Strip217Hull2.txt"
+text = true
+
+[[input_file]]
+name = "input916"
+path = "UniformTail/Multi217/Strip217Hull3.txt"
+text = true
+
+[[input_file]]
+name = "input917"
+path = "UniformTail/Multi217/Strip217Hull4.txt"
+text = true
+
+[[input_file]]
+name = "input918"
+path = "UniformTail/Multi217/Strip217Hull5.txt"
+text = true
+
+[[input_file]]
+name = "input919"
+path = "UniformTail/Multi217/Strip217Hull6.txt"
+text = true
+
+[[input_file]]
+name = "input920"
+path = "UniformTail/Multi218/Strip218Hull0.txt"
+text = true
+
+[[input_file]]
+name = "input921"
+path = "UniformTail/Multi218/Strip218Hull1.txt"
+text = true
+
+[[input_file]]
+name = "input922"
+path = "UniformTail/Multi218/Strip218Hull2.txt"
+text = true
+
+[[input_file]]
+name = "input923"
+path = "UniformTail/Multi218/Strip218Hull3.txt"
+text = true
+
+[[input_file]]
+name = "input924"
+path = "UniformTail/Multi218/Strip218Hull4.txt"
+text = true
+
+[[input_file]]
+name = "input925"
+path = "UniformTail/Multi218/Strip218Hull5.txt"
+text = true
+
+[[input_file]]
+name = "input926"
+path = "UniformTail/Multi218/Strip218Hull6.txt"
+text = true
+
+[[input_file]]
+name = "input927"
+path = "UniformTail/Multi218/Strip218Hull7.txt"
+text = true
+
+[[input_file]]
+name = "input928"
+path = "UniformTail/Multi219/Strip219Hull0.txt"
+text = true
+
+[[input_file]]
+name = "input929"
+path = "UniformTail/Multi219/Strip219Hull1.txt"
+text = true
+
+[[input_file]]
+name = "input930"
+path = "UniformTail/Multi219/Strip219Hull2.txt"
+text = true
+
+[[input_file]]
+name = "input931"
+path = "UniformTail/Multi219/Strip219Hull3.txt"
+text = true
+
+[[input_file]]
+name = "input932"
+path = "UniformTail/Multi219/Strip219Hull4.txt"
+text = true
+
+[[input_file]]
+name = "input933"
+path = "UniformTail/Multi219/Strip219Hull5.txt"
+text = true
+
+[[input_file]]
+name = "input934"
+path = "UniformTail/Multi219/Strip219Hull6.txt"
+text = true
+
+[[input_file]]
+name = "input935"
+path = "UniformTail/Multi219/Strip219Hull7.txt"
+text = true
+
+[[input_file]]
+name = "input936"
+path = "UniformTail/Multi219/Strip219Hull8.txt"
+text = true
+
+[[input_file]]
+name = "input937"
+path = "UniformTail/Multi219/Strip219Hull9.txt"
+text = true
+
+[[input_file]]
+name = "input938"
+path = "UniformTail/Multi220/Strip220Hull0.txt"
+text = true
+
+[[input_file]]
+name = "input939"
+path = "UniformTail/Multi220/Strip220Hull1.txt"
+text = true
+
+[[input_file]]
+name = "input940"
+path = "UniformTail/Multi220/Strip220Hull2.txt"
+text = true
+
+[[input_file]]
+name = "input941"
+path = "UniformTail/Multi220/Strip220Hull3.txt"
+text = true
+
+[[input_file]]
+name = "input942"
+path = "UniformTail/Multi220/Strip220Hull4.txt"
+text = true
+
+[[input_file]]
+name = "input943"
+path = "UniformTail/Multi220/Strip220Hull5.txt"
+text = true
+
+[[input_file]]
+name = "input944"
+path = "UniformTail/Multi220/Strip220Hull6.txt"
+text = true
+
+[[input_file]]
+name = "input945"
+path = "UniformTail/Multi220/Strip220Hull7.txt"
+text = true
+
+[[input_file]]
+name = "input946"
+path = "UniformTail/Multi220/Strip220Hull8.txt"
+text = true
+
+[[input_file]]
+name = "input947"
+path = "UniformTail/Multi220/Strip220Hull9.txt"
+text = true
+
+[[input_file]]
+name = "input948"
+path = "UniformTail/Multi221/Strip221Hull0.txt"
+text = true
+
+[[input_file]]
+name = "input949"
+path = "UniformTail/Multi221/Strip221Hull1.txt"
+text = true
+
+[[input_file]]
+name = "input950"
+path = "UniformTail/Multi221/Strip221Hull2.txt"
+text = true
+
+[[input_file]]
+name = "input951"
+path = "UniformTail/Multi221/Strip221Hull3.txt"
+text = true
+
+[[input_file]]
+name = "input952"
+path = "UniformTail/Multi221/Strip221Hull4.txt"
+text = true
+
+[[input_file]]
+name = "input953"
+path = "UniformTail/Multi221/Strip221Hull5.txt"
+text = true
+
+[[input_file]]
+name = "input954"
+path = "UniformTail/Multi221/Strip221Hull6.txt"
+text = true
+
+[[input_file]]
+name = "input955"
+path = "UniformTail/Multi221/Strip221Hull7.txt"
+text = true
+
+[[input_file]]
+name = "input956"
+path = "UniformTail/Multi221/Strip221Hull8.txt"
+text = true
+
+[[input_file]]
+name = "input957"
+path = "UniformTail/Multi222/Strip222Hull0.txt"
+text = true
+
+[[input_file]]
+name = "input958"
+path = "UniformTail/Multi222/Strip222Hull1.txt"
+text = true
+
+[[input_file]]
+name = "input959"
+path = "UniformTail/Multi222/Strip222Hull2.txt"
+text = true
+
+[[input_file]]
+name = "input960"
+path = "UniformTail/Multi222/Strip222Hull3.txt"
+text = true
+
+[[input_file]]
+name = "input961"
+path = "UniformTail/Multi222/Strip222Hull4.txt"
+text = true
+
+[[input_file]]
+name = "input962"
+path = "UniformTail/Multi222/Strip222Hull5.txt"
+text = true
+
+[[input_file]]
+name = "input963"
+path = "UniformTail/Multi222/Strip222Hull6.txt"
+text = true
+
+[[input_file]]
+name = "input964"
+path = "UniformTail/Multi222/Strip222Hull7.txt"
+text = true
+
+[[input_file]]
+name = "input965"
+path = "UniformTail/Multi223/Strip223Hull0.txt"
+text = true
+
+[[input_file]]
+name = "input966"
+path = "UniformTail/Multi223/Strip223Hull1.txt"
+text = true
+
+[[input_file]]
+name = "input967"
+path = "UniformTail/Multi223/Strip223Hull2.txt"
+text = true
+
+[[input_file]]
+name = "input968"
+path = "UniformTail/Multi223/Strip223Hull3.txt"
+text = true
+
+[[input_file]]
+name = "input969"
+path = "UniformTail/Multi223/Strip223Hull4.txt"
+text = true
+
+[[input_file]]
+name = "input970"
+path = "UniformTail/Multi223/Strip223Hull5.txt"
+text = true
+
+[[input_file]]
+name = "input971"
+path = "UniformTail/Multi223/Strip223Hull6.txt"
+text = true
+
+[[input_file]]
+name = "input972"
+path = "UniformTail/Multi223/Strip223Hull7.txt"
+text = true
+
+[[input_file]]
+name = "input973"
+path = "UniformTail/Multi224/Strip224Hull0.txt"
+text = true
+
+[[input_file]]
+name = "input974"
+path = "UniformTail/Multi224/Strip224Hull1.txt"
+text = true
+
+[[input_file]]
+name = "input975"
+path = "UniformTail/Multi224/Strip224Hull2.txt"
+text = true
+
+[[input_file]]
+name = "input976"
+path = "UniformTail/Multi224/Strip224Hull3.txt"
+text = true
+
+[[input_file]]
+name = "input977"
+path = "UniformTail/Multi224/Strip224Hull4.txt"
+text = true
+
+[[input_file]]
+name = "input978"
+path = "UniformTail/Multi224/Strip224Hull5.txt"
+text = true
+
+[[input_file]]
+name = "input979"
+path = "UniformTail/Multi224/Strip224Hull6.txt"
+text = true
+
+[[input_file]]
+name = "input980"
+path = "UniformTail/Multi225/Strip225Hull0.txt"
+text = true
+
+[[input_file]]
+name = "input981"
+path = "UniformTail/Multi225/Strip225Hull1.txt"
+text = true
+
+[[input_file]]
+name = "input982"
+path = "UniformTail/Multi225/Strip225Hull2.txt"
+text = true
+
+[[input_file]]
+name = "input983"
+path = "UniformTail/Multi225/Strip225Hull3.txt"
+text = true
+
+[[input_file]]
+name = "input984"
+path = "UniformTail/Multi225/Strip225Hull4.txt"
+text = true
+
+[[input_file]]
+name = "input985"
+path = "UniformTail/Multi225/Strip225Hull5.txt"
+text = true
+
+[[input_file]]
+name = "input986"
+path = "UniformTail/Multi226/Strip226Hull0.txt"
+text = true
+
+[[input_file]]
+name = "input987"
+path = "UniformTail/Multi226/Strip226Hull1.txt"
+text = true
+
+[[input_file]]
+name = "input988"
+path = "UniformTail/Multi226/Strip226Hull2.txt"
+text = true
+
+[[input_file]]
+name = "input989"
+path = "UniformTail/Multi226/Strip226Hull3.txt"
+text = true
+
+[[input_file]]
+name = "input990"
+path = "UniformTail/Multi226/Strip226Hull4.txt"
+text = true
+
+[[input_file]]
+name = "input991"
+path = "UniformTail/Multi226/Strip226Hull5.txt"
+text = true
+
+[[input_file]]
+name = "input992"
+path = "UniformTail/Multi226/Strip226Hull6.txt"
+text = true
+
+[[input_file]]
+name = "input993"
+path = "UniformTail/Multi226/Strip226Hull7.txt"
+text = true
+
+[[input_file]]
+name = "input994"
+path = "UniformTail/Multi227/Strip227Hull0.txt"
+text = true
+
+[[input_file]]
+name = "input995"
+path = "UniformTail/Multi227/Strip227Hull1.txt"
+text = true
+
+[[input_file]]
+name = "input996"
+path = "UniformTail/Multi227/Strip227Hull2.txt"
+text = true
+
+[[input_file]]
+name = "input997"
+path = "UniformTail/Multi227/Strip227Hull3.txt"
+text = true
+
+[[input_file]]
+name = "input998"
+path = "UniformTail/Multi227/Strip227Hull4.txt"
+text = true
+
+[[input_file]]
+name = "input999"
+path = "UniformTail/Multi227/Strip227Hull5.txt"
+text = true
+
+[[input_file]]
+name = "input1000"
+path = "UniformTail/Multi227/Strip227Hull6.txt"
+text = true
+
+[[input_file]]
+name = "input1001"
+path = "UniformTail/Multi227/Strip227Hull7.txt"
+text = true
+
+[[input_file]]
+name = "input1002"
+path = "UniformTail/Multi228/Strip228Hull0.txt"
+text = true
+
+[[input_file]]
+name = "input1003"
+path = "UniformTail/Multi228/Strip228Hull1.txt"
+text = true
+
+[[input_file]]
+name = "input1004"
+path = "UniformTail/Multi228/Strip228Hull2.txt"
+text = true
+
+[[input_file]]
+name = "input1005"
+path = "UniformTail/Multi228/Strip228Hull3.txt"
+text = true
+
+[[input_file]]
+name = "input1006"
+path = "UniformTail/Multi228/Strip228Hull4.txt"
+text = true
+
+[[input_file]]
+name = "input1007"
+path = "UniformTail/Multi228/Strip228Hull5.txt"
+text = true
+
+[[input_file]]
+name = "input1008"
+path = "UniformTail/Multi228/Strip228Hull6.txt"
+text = true
+
+[[input_file]]
+name = "input1009"
+path = "UniformTail/Multi228/Strip228Hull7.txt"
+text = true
+
+[[input_file]]
+name = "input1010"
+path = "UniformTail/Multi229/Strip229Hull0.txt"
+text = true
+
+[[input_file]]
+name = "input1011"
+path = "UniformTail/Multi229/Strip229Hull1.txt"
+text = true
+
+[[input_file]]
+name = "input1012"
+path = "UniformTail/Multi229/Strip229Hull2.txt"
+text = true
+
+[[input_file]]
+name = "input1013"
+path = "UniformTail/Multi229/Strip229Hull3.txt"
+text = true
+
+[[input_file]]
+name = "input1014"
+path = "UniformTail/Multi229/Strip229Hull4.txt"
+text = true
+
+[[input_file]]
+name = "input1015"
+path = "UniformTail/Multi229/Strip229Hull5.txt"
+text = true
+
+[[input_file]]
+name = "input1016"
+path = "UniformTail/Multi229/Strip229Hull6.txt"
+text = true
+
+[[input_file]]
+name = "input1017"
+path = "UniformTail/Multi230/Strip230Hull0.txt"
+text = true
+
+[[input_file]]
+name = "input1018"
+path = "UniformTail/Multi230/Strip230Hull1.txt"
+text = true
+
+[[input_file]]
+name = "input1019"
+path = "UniformTail/Multi230/Strip230Hull2.txt"
+text = true
+
+[[input_file]]
+name = "input1020"
+path = "UniformTail/Multi230/Strip230Hull3.txt"
+text = true
+
+[[input_file]]
+name = "input1021"
+path = "UniformTail/Multi230/Strip230Hull4.txt"
+text = true
+
+[[input_file]]
+name = "input1022"
+path = "UniformTail/Multi230/Strip230Hull5.txt"
+text = true
+
+[[input_file]]
+name = "input1023"
+path = "UniformTail/Multi230/Strip230Hull6.txt"
+text = true
+
+[[input_file]]
+name = "input1024"
+path = "UniformTail/Multi231/Strip231Hull0.txt"
+text = true
+
+[[input_file]]
+name = "input1025"
+path = "UniformTail/Multi231/Strip231Hull1.txt"
+text = true
+
+[[input_file]]
+name = "input1026"
+path = "UniformTail/Multi231/Strip231Hull2.txt"
+text = true
+
+[[input_file]]
+name = "input1027"
+path = "UniformTail/Multi231/Strip231Hull3.txt"
+text = true
+
+[[input_file]]
+name = "input1028"
+path = "UniformTail/Multi231/Strip231Hull4.txt"
+text = true
+
+[[input_file]]
+name = "input1029"
+path = "UniformTail/Multi231/Strip231Hull5.txt"
+text = true
+
+[[input_file]]
+name = "input1030"
+path = "UniformTail/Multi231/Strip231Hull6.txt"
+text = true
+
+[[input_file]]
+name = "input1031"
+path = "UniformTail/Multi232/Strip232Hull0.txt"
+text = true
+
+[[input_file]]
+name = "input1032"
+path = "UniformTail/Multi232/Strip232Hull1.txt"
+text = true
+
+[[input_file]]
+name = "input1033"
+path = "UniformTail/Multi232/Strip232Hull2.txt"
+text = true
+
+[[input_file]]
+name = "input1034"
+path = "UniformTail/Multi232/Strip232Hull3.txt"
+text = true
+
+[[input_file]]
+name = "input1035"
+path = "UniformTail/Multi232/Strip232Hull4.txt"
+text = true
+
+[[input_file]]
+name = "input1036"
+path = "UniformTail/Multi232/Strip232Hull5.txt"
+text = true
+
+[[input_file]]
+name = "input1037"
+path = "UniformTail/Multi232/Strip232Hull6.txt"
+text = true
+
+[[input_file]]
+name = "input1038"
+path = "UniformTail/Multi233/Strip233Hull0.txt"
+text = true
+
+[[input_file]]
+name = "input1039"
+path = "UniformTail/Multi233/Strip233Hull1.txt"
+text = true
+
+[[input_file]]
+name = "input1040"
+path = "UniformTail/Multi233/Strip233Hull2.txt"
+text = true
+
+[[input_file]]
+name = "input1041"
+path = "UniformTail/Multi233/Strip233Hull3.txt"
+text = true
+
+[[input_file]]
+name = "input1042"
+path = "UniformTail/Multi233/Strip233Hull4.txt"
+text = true
+
+[[input_file]]
+name = "input1043"
+path = "UniformTail/Multi233/Strip233Hull5.txt"
+text = true
+
+[[input_file]]
+name = "input1044"
+path = "UniformTail/Multi233/Strip233Hull6.txt"
+text = true
+
+[[input_file]]
+name = "input1045"
+path = "UniformTail/Multi234/Strip234Hull0.txt"
+text = true
+
+[[input_file]]
+name = "input1046"
+path = "UniformTail/Multi234/Strip234Hull1.txt"
+text = true
+
+[[input_file]]
+name = "input1047"
+path = "UniformTail/Multi234/Strip234Hull2.txt"
+text = true
+
+[[input_file]]
+name = "input1048"
+path = "UniformTail/Multi234/Strip234Hull3.txt"
+text = true
+
+[[input_file]]
+name = "input1049"
+path = "UniformTail/Multi234/Strip234Hull4.txt"
+text = true
+
+[[input_file]]
+name = "input1050"
+path = "UniformTail/Multi234/Strip234Hull5.txt"
+text = true
+
+[[input_file]]
+name = "input1051"
+path = "UniformTail/Multi234/Strip234Hull6.txt"
+text = true
+
+[[input_file]]
+name = "input1052"
+path = "UniformTail/Multi235/Strip235Hull0.txt"
+text = true
+
+[[input_file]]
+name = "input1053"
+path = "UniformTail/Multi235/Strip235Hull1.txt"
+text = true
+
+[[input_file]]
+name = "input1054"
+path = "UniformTail/Multi235/Strip235Hull2.txt"
+text = true
+
+[[input_file]]
+name = "input1055"
+path = "UniformTail/Multi235/Strip235Hull3.txt"
+text = true
+
+[[input_file]]
+name = "input1056"
+path = "UniformTail/Multi235/Strip235Hull4.txt"
+text = true
+
+[[input_file]]
+name = "input1057"
+path = "UniformTail/Multi235/Strip235Hull5.txt"
+text = true
+
+[[input_file]]
+name = "input1058"
+path = "UniformTail/Multi235/Strip235Hull6.txt"
+text = true
+
+[[input_file]]
+name = "input1059"
+path = "UniformTail/Multi236/Strip236Hull0.txt"
+text = true
+
+[[input_file]]
+name = "input1060"
+path = "UniformTail/Multi236/Strip236Hull1.txt"
+text = true
+
+[[input_file]]
+name = "input1061"
+path = "UniformTail/Multi236/Strip236Hull2.txt"
+text = true
+
+[[input_file]]
+name = "input1062"
+path = "UniformTail/Multi236/Strip236Hull3.txt"
+text = true
+
+[[input_file]]
+name = "input1063"
+path = "UniformTail/Multi236/Strip236Hull4.txt"
+text = true
+
+[[input_file]]
+name = "input1064"
+path = "UniformTail/Multi236/Strip236Hull5.txt"
+text = true
+
+[[input_file]]
+name = "input1065"
+path = "UniformTail/Multi237/Strip237Hull0.txt"
+text = true
+
+[[input_file]]
+name = "input1066"
+path = "UniformTail/Multi237/Strip237Hull1.txt"
+text = true
+
+[[input_file]]
+name = "input1067"
+path = "UniformTail/Multi237/Strip237Hull2.txt"
+text = true
+
+[[input_file]]
+name = "input1068"
+path = "UniformTail/Multi237/Strip237Hull3.txt"
+text = true
+
+[[input_file]]
+name = "input1069"
+path = "UniformTail/Multi237/Strip237Hull4.txt"
+text = true
+
+[[input_file]]
+name = "input1070"
+path = "UniformTail/Multi237/Strip237Hull5.txt"
+text = true
+
+[[input_file]]
+name = "input1071"
+path = "UniformTail/Multi238/Strip238Hull0.txt"
+text = true
+
+[[input_file]]
+name = "input1072"
+path = "UniformTail/Multi238/Strip238Hull1.txt"
+text = true
+
+[[input_file]]
+name = "input1073"
+path = "UniformTail/Multi238/Strip238Hull2.txt"
+text = true
+
+[[input_file]]
+name = "input1074"
+path = "UniformTail/Multi238/Strip238Hull3.txt"
+text = true
+
+[[input_file]]
+name = "input1075"
+path = "UniformTail/Multi238/Strip238Hull4.txt"
+text = true
+
+[[input_file]]
+name = "input1076"
+path = "UniformTail/Multi238/Strip238Hull5.txt"
+text = true
+
+[[input_file]]
+name = "input1077"
+path = "UniformTail/Multi239/Strip239Hull0.txt"
+text = true
+
+[[input_file]]
+name = "input1078"
+path = "UniformTail/Multi239/Strip239Hull1.txt"
+text = true
+
+[[input_file]]
+name = "input1079"
+path = "UniformTail/Multi239/Strip239Hull2.txt"
+text = true
+
+[[input_file]]
+name = "input1080"
+path = "UniformTail/Multi239/Strip239Hull3.txt"
+text = true
+
+[[input_file]]
+name = "input1081"
+path = "UniformTail/Multi239/Strip239Hull4.txt"
+text = true
+
+[[input_file]]
+name = "input1082"
+path = "UniformTail/Multi239/Strip239Hull5.txt"
+text = true
+
+[[input_file]]
+name = "input1083"
+path = "UniformTail/Multi239/Strip239Hull6.txt"
+text = true
+
+[[input_file]]
+name = "input1084"
+path = "UniformTail/Multi240/Strip240Hull0.txt"
+text = true
+
+[[input_file]]
+name = "input1085"
+path = "UniformTail/Multi240/Strip240Hull1.txt"
+text = true
+
+[[input_file]]
+name = "input1086"
+path = "UniformTail/Multi240/Strip240Hull2.txt"
+text = true
+
+[[input_file]]
+name = "input1087"
+path = "UniformTail/Multi240/Strip240Hull3.txt"
+text = true
+
+[[input_file]]
+name = "input1088"
+path = "UniformTail/Multi240/Strip240Hull4.txt"
+text = true
+
+[[input_file]]
+name = "input1089"
+path = "UniformTail/Multi240/Strip240Hull5.txt"
+text = true
+
+[[input_file]]
+name = "input1090"
+path = "UniformTail/Multi240/Strip240Hull6.txt"
+text = true
+
+[[input_file]]
+name = "input1091"
+path = "UniformTail/Multi241/Strip241Hull0.txt"
+text = true
+
+[[input_file]]
+name = "input1092"
+path = "UniformTail/Multi241/Strip241Hull1.txt"
+text = true
+
+[[input_file]]
+name = "input1093"
+path = "UniformTail/Multi241/Strip241Hull2.txt"
+text = true
+
+[[input_file]]
+name = "input1094"
+path = "UniformTail/Multi241/Strip241Hull3.txt"
+text = true
+
+[[input_file]]
+name = "input1095"
+path = "UniformTail/Multi241/Strip241Hull4.txt"
+text = true
+
+[[input_file]]
+name = "input1096"
+path = "UniformTail/Multi241/Strip241Hull5.txt"
+text = true
+
+[[input_file]]
+name = "input1097"
+path = "UniformTail/Multi241/Strip241Hull6.txt"
+text = true
+
+[[input_file]]
+name = "input1098"
+path = "UniformTail/Multi242/Strip242Hull0.txt"
+text = true
+
+[[input_file]]
+name = "input1099"
+path = "UniformTail/Multi242/Strip242Hull1.txt"
+text = true
+
+[[input_file]]
+name = "input1100"
+path = "UniformTail/Multi242/Strip242Hull2.txt"
+text = true
+
+[[input_file]]
+name = "input1101"
+path = "UniformTail/Multi242/Strip242Hull3.txt"
+text = true
+
+[[input_file]]
+name = "input1102"
+path = "UniformTail/Multi242/Strip242Hull4.txt"
+text = true
+
+[[input_file]]
+name = "input1103"
+path = "UniformTail/Multi242/Strip242Hull5.txt"
+text = true
+
+[[input_file]]
+name = "input1104"
+path = "UniformTail/Multi242/Strip242Hull6.txt"
+text = true
+
+[[input_file]]
+name = "input1105"
+path = "UniformTail/Multi243/Strip243Hull0.txt"
+text = true
+
+[[input_file]]
+name = "input1106"
+path = "UniformTail/Multi243/Strip243Hull1.txt"
+text = true
+
+[[input_file]]
+name = "input1107"
+path = "UniformTail/Multi243/Strip243Hull2.txt"
+text = true
+
+[[input_file]]
+name = "input1108"
+path = "UniformTail/Multi243/Strip243Hull3.txt"
+text = true
+
+[[input_file]]
+name = "input1109"
+path = "UniformTail/Multi243/Strip243Hull4.txt"
+text = true
+
+[[input_file]]
+name = "input1110"
+path = "UniformTail/Multi243/Strip243Hull5.txt"
+text = true
+
+[[input_file]]
+name = "input1111"
+path = "UniformTail/Multi243/Strip243Hull6.txt"
+text = true
+
+[[input_file]]
+name = "input1112"
+path = "UniformTail/Multi244/Strip244Hull0.txt"
+text = true
+
+[[input_file]]
+name = "input1113"
+path = "UniformTail/Multi244/Strip244Hull1.txt"
+text = true
+
+[[input_file]]
+name = "input1114"
+path = "UniformTail/Multi244/Strip244Hull2.txt"
+text = true
+
+[[input_file]]
+name = "input1115"
+path = "UniformTail/Multi244/Strip244Hull3.txt"
+text = true
+
+[[input_file]]
+name = "input1116"
+path = "UniformTail/Multi244/Strip244Hull4.txt"
+text = true
+
+[[input_file]]
+name = "input1117"
+path = "UniformTail/Multi244/Strip244Hull5.txt"
+text = true
+
+[[input_file]]
+name = "input1118"
+path = "UniformTail/Multi245/Strip245Hull0.txt"
+text = true
+
+[[input_file]]
+name = "input1119"
+path = "UniformTail/Multi245/Strip245Hull1.txt"
+text = true
+
+[[input_file]]
+name = "input1120"
+path = "UniformTail/Multi245/Strip245Hull2.txt"
+text = true
+
+[[input_file]]
+name = "input1121"
+path = "UniformTail/Multi245/Strip245Hull3.txt"
+text = true
+
+[[input_file]]
+name = "input1122"
+path = "UniformTail/Multi245/Strip245Hull4.txt"
+text = true
+
+[[input_file]]
+name = "input1123"
+path = "UniformTail/Multi245/Strip245Hull5.txt"
+text = true
+
+[[input_file]]
+name = "input1124"
+path = "UniformTail/Multi246/Strip246Hull0.txt"
+text = true
+
+[[input_file]]
+name = "input1125"
+path = "UniformTail/Multi246/Strip246Hull1.txt"
+text = true
+
+[[input_file]]
+name = "input1126"
+path = "UniformTail/Multi246/Strip246Hull2.txt"
+text = true
+
+[[input_file]]
+name = "input1127"
+path = "UniformTail/Multi246/Strip246Hull3.txt"
+text = true
+
+[[input_file]]
+name = "input1128"
+path = "UniformTail/Multi246/Strip246Hull4.txt"
+text = true
+
+[[input_file]]
+name = "input1129"
+path = "UniformTail/Multi247/Strip247Hull0.txt"
+text = true
+
+[[input_file]]
+name = "input1130"
+path = "UniformTail/Multi247/Strip247Hull1.txt"
+text = true
+
+[[input_file]]
+name = "input1131"
+path = "UniformTail/Multi247/Strip247Hull2.txt"
+text = true
+
+[[input_file]]
+name = "input1132"
+path = "UniformTail/Multi247/Strip247Hull3.txt"
+text = true
+
+[[input_file]]
+name = "input1133"
+path = "UniformTail/Multi247/Strip247Hull4.txt"
+text = true
+
+[[input_file]]
+name = "input1134"
+path = "UniformTail/Multi248/Strip248Hull0.txt"
+text = true
+
+[[input_file]]
+name = "input1135"
+path = "UniformTail/Multi248/Strip248Hull1.txt"
+text = true
+
+[[input_file]]
+name = "input1136"
+path = "UniformTail/Multi248/Strip248Hull2.txt"
+text = true
+
+[[input_file]]
+name = "input1137"
+path = "UniformTail/Multi248/Strip248Hull3.txt"
+text = true
+
+[[input_file]]
+name = "input1138"
+path = "UniformTail/Multi249/Strip249Hull0.txt"
+text = true
+
+[[input_file]]
+name = "input1139"
+path = "UniformTail/Multi249/Strip249Hull1.txt"
+text = true
+
+[[input_file]]
+name = "input1140"
+path = "UniformTail/Multi249/Strip249Hull2.txt"
+text = true
+
+[[input_file]]
+name = "input1141"
+path = "UniformTail/Multi249/Strip249Hull3.txt"
+text = true
+
+[[input_file]]
+name = "input1142"
+path = "UniformTail/Multi250/Strip250Hull0.txt"
+text = true
+
+[[input_file]]
+name = "input1143"
+path = "UniformTail/Multi250/Strip250Hull1.txt"
+text = true
+
+[[input_file]]
+name = "input1144"
+path = "UniformTail/Multi250/Strip250Hull2.txt"
+text = true
+
+[[input_file]]
+name = "input1145"
+path = "UniformTail/Multi250/Strip250Hull3.txt"
+text = true
+
+[[input_file]]
+name = "input1146"
+path = "UniformTail/Multi251/Strip251Hull0.txt"
+text = true
+
+[[input_file]]
+name = "input1147"
+path = "UniformTail/Multi251/Strip251Hull1.txt"
+text = true
+
+[[input_file]]
+name = "input1148"
+path = "UniformTail/Multi251/Strip251Hull2.txt"
+text = true
+
+[[input_file]]
+name = "input1149"
+path = "UniformTail/Multi251/Strip251Hull3.txt"
+text = true
+
+[[input_file]]
+name = "input1150"
+path = "UniformTail/Multi252/Strip252Hull0.txt"
+text = true
+
+[[input_file]]
+name = "input1151"
+path = "UniformTail/Multi252/Strip252Hull1.txt"
+text = true
+
+[[input_file]]
+name = "input1152"
+path = "UniformTail/Multi252/Strip252Hull2.txt"
+text = true
+
+[[input_file]]
+name = "input1153"
+path = "UniformTail/Multi252/Strip252Hull3.txt"
+text = true
+
+[[input_file]]
+name = "input1154"
+path = "UniformTail/Multi253/Strip253Hull0.txt"
+text = true
+
+[[input_file]]
+name = "input1155"
+path = "UniformTail/Multi253/Strip253Hull1.txt"
+text = true
+
+[[input_file]]
+name = "input1156"
+path = "UniformTail/Multi253/Strip253Hull2.txt"
+text = true
+
+[[input_file]]
+name = "input1157"
+path = "UniformTail/Multi253/Strip253Hull3.txt"
+text = true
+
+[[input_file]]
+name = "input1158"
+path = "UniformTail/Multi254/Strip254Hull0.txt"
+text = true
+
+[[input_file]]
+name = "input1159"
+path = "UniformTail/Multi254/Strip254Hull1.txt"
+text = true
+
+[[input_file]]
+name = "input1160"
+path = "UniformTail/Multi254/Strip254Hull2.txt"
+text = true
+
+[[input_file]]
+name = "input1161"
+path = "UniformTail/Multi255/Strip255Hull0.txt"
+text = true
+
+[[input_file]]
+name = "input1162"
+path = "UniformTail/Multi255/Strip255Hull1.txt"
+text = true
+
+[[input_file]]
+name = "input1163"
+path = "UniformTail/Multi255/Strip255Hull2.txt"
+text = true
+
+[[input_file]]
+name = "input1164"
+path = "UniformTail/Multi256/Strip256Hull0.txt"
+text = true
+
+[[input_file]]
+name = "input1165"
+path = "UniformTail/Multi256/Strip256Hull1.txt"
+text = true
+
+[[input_file]]
+name = "input1166"
+path = "UniformTail/Multi256/Strip256Hull2.txt"
+text = true
+
+[[input_file]]
+name = "input1167"
+path = "UniformTail/Multi257/Strip257Hull0.txt"
+text = true
+
+[[input_file]]
+name = "input1168"
+path = "UniformTail/Multi257/Strip257Hull1.txt"
+text = true
+
+[[input_file]]
+name = "input1169"
+path = "UniformTail/Multi257/Strip257Hull2.txt"
+text = true
+
+[[input_file]]
+name = "input1170"
+path = "UniformTail/Multi257/Strip257Hull3.txt"
+text = true
+
+[[input_file]]
+name = "input1171"
+path = "UniformTail/Multi258/Strip258Hull0.txt"
+text = true
+
+[[input_file]]
+name = "input1172"
+path = "UniformTail/Multi258/Strip258Hull1.txt"
+text = true
+
+[[input_file]]
+name = "input1173"
+path = "UniformTail/Multi258/Strip258Hull2.txt"
+text = true
+
+[[input_file]]
+name = "input1174"
+path = "UniformTail/Multi258/Strip258Hull3.txt"
+text = true
+
+[[input_file]]
+name = "input1175"
+path = "UniformTail/Multi259/Strip259Hull0.txt"
+text = true
+
+[[input_file]]
+name = "input1176"
+path = "UniformTail/Multi259/Strip259Hull1.txt"
+text = true
+
+[[input_file]]
+name = "input1177"
+path = "UniformTail/Multi259/Strip259Hull2.txt"
+text = true
+
+[[input_file]]
+name = "input1178"
+path = "UniformTail/Multi259/Strip259Hull3.txt"
+text = true
+
+[[input_file]]
+name = "input1179"
+path = "UniformTail/Multi260/Strip260Hull0.txt"
+text = true
+
+[[input_file]]
+name = "input1180"
+path = "UniformTail/Multi260/Strip260Hull1.txt"
+text = true
+
+[[input_file]]
+name = "input1181"
+path = "UniformTail/Multi260/Strip260Hull2.txt"
+text = true
+
+[[input_file]]
+name = "input1182"
+path = "UniformTail/Multi261/Strip261Hull0.txt"
+text = true
+
+[[input_file]]
+name = "input1183"
+path = "UniformTail/Multi261/Strip261Hull1.txt"
+text = true
+
+[[input_file]]
+name = "input1184"
+path = "UniformTail/Multi261/Strip261Hull2.txt"
+text = true
+
+[[input_file]]
+name = "input1185"
+path = "UniformTail/Multi262/Strip262Hull0.txt"
+text = true
+
+[[input_file]]
+name = "input1186"
+path = "UniformTail/Multi262/Strip262Hull1.txt"
+text = true
+
+[[input_file]]
+name = "input1187"
+path = "UniformTail/Multi262/Strip262Hull2.txt"
+text = true
+
+[[input_file]]
+name = "input1188"
+path = "UniformTail/Multi263/Strip263Hull0.txt"
+text = true
+
+[[input_file]]
+name = "input1189"
+path = "UniformTail/Multi263/Strip263Hull1.txt"
+text = true
+
+[[input_file]]
+name = "input1190"
+path = "UniformTail/Multi263/Strip263Hull2.txt"
+text = true
+
+[[input_file]]
+name = "input1191"
+path = "UniformTail/Multi264/Strip264Hull0.txt"
+text = true
+
+[[input_file]]
+name = "input1192"
+path = "UniformTail/Multi264/Strip264Hull1.txt"
+text = true
+
+[[input_file]]
+name = "input1193"
+path = "UniformTail/Multi264/Strip264Hull2.txt"
+text = true
+
+[[input_file]]
+name = "input1194"
+path = "UniformTail/Multi265/Strip265Hull0.txt"
+text = true
+
+[[input_file]]
+name = "input1195"
+path = "UniformTail/Multi265/Strip265Hull1.txt"
+text = true
+
+[[input_file]]
+name = "input1196"
+path = "UniformTail/Multi265/Strip265Hull2.txt"
+text = true
+
+[[input_file]]
+name = "input1197"
+path = "UniformTail/Multi266/Strip266Hull0.txt"
+text = true
+
+[[input_file]]
+name = "input1198"
+path = "UniformTail/Multi266/Strip266Hull1.txt"
+text = true
+
+[[input_file]]
+name = "input1199"
+path = "UniformTail/Multi266/Strip266Hull2.txt"
+text = true
+
+[[input_file]]
+name = "input1200"
+path = "UniformTail/Multi267/Strip267Hull0.txt"
+text = true
+
+[[input_file]]
+name = "input1201"
+path = "UniformTail/Multi267/Strip267Hull1.txt"
+text = true
+
+[[input_file]]
+name = "input1202"
+path = "UniformTail/Multi267/Strip267Hull2.txt"
+text = true
+
+[[input_file]]
+name = "input1203"
+path = "UniformTail/Multi268/Strip268Hull0.txt"
+text = true
+
+[[input_file]]
+name = "input1204"
+path = "UniformTail/Multi268/Strip268Hull1.txt"
+text = true
+
+[[input_file]]
+name = "input1205"
+path = "UniformTail/Multi268/Strip268Hull2.txt"
+text = true
+
+[[input_file]]
+name = "input1206"
+path = "UniformTail/Multi269/Strip269Hull0.txt"
+text = true
+
+[[input_file]]
+name = "input1207"
+path = "UniformTail/Multi269/Strip269Hull1.txt"
+text = true
+
+[[input_file]]
+name = "input1208"
+path = "UniformTail/Multi269/Strip269Hull2.txt"
+text = true
+
+[[input_file]]
+name = "input1209"
+path = "UniformTail/Multi270/Strip270Hull0.txt"
+text = true
+
+[[input_file]]
+name = "input1210"
+path = "UniformTail/Multi270/Strip270Hull1.txt"
+text = true
+
+[[input_file]]
+name = "input1211"
+path = "UniformTail/Multi270/Strip270Hull2.txt"
+text = true
+
+[[input_file]]
+name = "input1212"
+path = "UniformTail/Multi271/Strip271Hull0.txt"
+text = true
+
+[[input_file]]
+name = "input1213"
+path = "UniformTail/Multi271/Strip271Hull1.txt"
+text = true
+
+[[input_file]]
+name = "input1214"
+path = "UniformTail/Multi271/Strip271Hull2.txt"
+text = true
+
+[[input_file]]
+name = "input1215"
+path = "UniformTail/Multi272/Strip272Hull0.txt"
+text = true
+
+[[input_file]]
+name = "input1216"
+path = "UniformTail/Multi272/Strip272Hull1.txt"
+text = true
+
+[[input_file]]
+name = "input1217"
+path = "UniformTail/Multi272/Strip272Hull2.txt"
+text = true
+
+[[input_file]]
+name = "input1218"
+path = "UniformTail/Multi273/Strip273Hull0.txt"
+text = true
+
+[[input_file]]
+name = "input1219"
+path = "UniformTail/Multi273/Strip273Hull1.txt"
+text = true
+
+[[input_file]]
+name = "input1220"
+path = "UniformTail/Multi273/Strip273Hull2.txt"
+text = true
+
+[[input_file]]
+name = "input1221"
+path = "UniformTail/Multi274/Strip274Hull0.txt"
+text = true
+
+[[input_file]]
+name = "input1222"
+path = "UniformTail/Multi274/Strip274Hull1.txt"
+text = true
+
+[[input_file]]
+name = "input1223"
+path = "UniformTail/Multi274/Strip274Hull2.txt"
+text = true
+
+[[input_file]]
+name = "input1224"
+path = "UniformTail/Multi275/Strip275Hull0.txt"
+text = true
+
+[[input_file]]
+name = "input1225"
+path = "UniformTail/Multi275/Strip275Hull1.txt"
+text = true
+
+[[input_file]]
+name = "input1226"
+path = "UniformTail/Multi275/Strip275Hull2.txt"
+text = true
+
+[[input_file]]
+name = "input1227"
+path = "UniformTail/Multi276/Strip276Hull0.txt"
+text = true
+
+[[input_file]]
+name = "input1228"
+path = "UniformTail/Multi276/Strip276Hull1.txt"
+text = true
+
+[[input_file]]
+name = "input1229"
+path = "UniformTail/Multi277/Strip277Hull0.txt"
+text = true
+
+[[input_file]]
+name = "input1230"
+path = "UniformTail/Multi277/Strip277Hull1.txt"
+text = true
+
+[[input_file]]
+name = "input1231"
+path = "UniformTail/Multi278/Strip278Hull0.txt"
+text = true
+
+[[input_file]]
+name = "input1232"
+path = "UniformTail/Multi278/Strip278Hull1.txt"
+text = true
+
+[[input_file]]
+name = "input1233"
+path = "UniformTail/Multi279/Strip279Hull0.txt"
+text = true
+
+[[input_file]]
+name = "input1234"
+path = "UniformTail/Multi279/Strip279Hull1.txt"
+text = true
+
+[[input_file]]
+name = "input1235"
+path = "UniformTail/Multi279/Strip279Hull2.txt"
+text = true
+
+[[input_file]]
+name = "input1236"
+path = "UniformTail/Multi280/Strip280Hull0.txt"
+text = true
+
+[[input_file]]
+name = "input1237"
+path = "UniformTail/Multi280/Strip280Hull1.txt"
+text = true
+
+[[input_file]]
+name = "input1238"
+path = "UniformTail/Multi280/Strip280Hull2.txt"
+text = true
+
+[[input_file]]
+name = "input1239"
+path = "UniformTail/Multi281/Strip281Hull0.txt"
+text = true
+
+[[input_file]]
+name = "input1240"
+path = "UniformTail/Multi281/Strip281Hull1.txt"
+text = true
+
+[[input_file]]
+name = "input1241"
+path = "data/seed15.txt"
+text = true
+
+[[input_file]]
+name = "input1242"
+path = "data/seed16.txt"
+text = true
+
+[[input_file]]
+name = "input1243"
+path = "data/seed17.txt"
+text = true
+
+[[input_file]]
+name = "input1244"
+path = "data/seed18.txt"
+text = true
+
+[[lean_lib]]
+name = "BaseThroughFourteen"
+weakLeanArgs = ["-j1"]
+
+[[lean_lib]]
+name = "BerryEsseen"
+weakLeanArgs = ["-j1"]
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "Eighteen"
+weakLeanArgs = ["-j1"]
+needs = ["@/input0", "@/input1", "@/input2", "@/input3", "@/input4", "@/input5", "@/input6", "@/input7", "@/input8", "@/input9", "@/input10", "@/input11", "@/input12", "@/input13", "@/input14", "@/input15", "@/input16", "@/input17", "@/input18", "@/input19", "@/input20", "@/input21", "@/input22", "@/input23", "@/input24", "@/input25", "@/input26", "@/input27", "@/input28", "@/input29", "@/input30", "@/input31", "@/input32", "@/input33", "@/input34", "@/input35", "@/input36", "@/input37", "@/input38", "@/input39", "@/input40", "@/input41", "@/input42", "@/input43", "@/input44", "@/input45", "@/input46", "@/input47", "@/input48", "@/input49", "@/input50", "@/input51", "@/input52", "@/input53", "@/input54", "@/input55", "@/input56", "@/input57", "@/input58", "@/input59", "@/input60", "@/input61", "@/input62", "@/input63", "@/input64", "@/input65", "@/input66", "@/input67", "@/input68", "@/input69", "@/input70", "@/input71", "@/input72", "@/input73", "@/input74", "@/input75", "@/input76", "@/input77", "@/input78", "@/input79", "@/input80", "@/input81", "@/input82", "@/input83", "@/input84", "@/input85", "@/input86", "@/input87", "@/input88", "@/input89", "@/input90", "@/input91", "@/input92", "@/input93", "@/input94", "@/input95", "@/input96", "@/input97", "@/input98", "@/input99", "@/input100", "@/input101", "@/input102", "@/input103", "@/input104", "@/input105", "@/input106", "@/input107", "@/input108", "@/input109", "@/input110", "@/input111", "@/input112", "@/input113", "@/input114", "@/input115", "@/input116", "@/input117", "@/input118", "@/input119", "@/input120", "@/input121", "@/input122", "@/input123", "@/input124", "@/input125", "@/input126", "@/input127", "@/input128", "@/input129", "@/input130", "@/input131", "@/input132", "@/input133", "@/input134", "@/input135", "@/input136", "@/input137", "@/input138", "@/input139", "@/input140", "@/input141", "@/input142", "@/input143", "@/input144", "@/input145", "@/input146", "@/input147", "@/input148", "@/input149", "@/input150", "@/input151", "@/input152", "@/input153", "@/input154", "@/input155", "@/input156", "@/input157", "@/input158", "@/input159", "@/input160", "@/input161", "@/input162", "@/input163", "@/input164", "@/input165", "@/input166", "@/input167", "@/input168", "@/input169", "@/input170", "@/input171", "@/input172", "@/input173", "@/input174", "@/input175", "@/input176", "@/input177", "@/input178", "@/input179", "@/input180", "@/input181", "@/input182", "@/input183", "@/input184", "@/input185", "@/input186", "@/input187", "@/input188", "@/input1244"]
+
+[[lean_lib]]
+name = "Fifteen"
+weakLeanArgs = ["-j1"]
+needs = ["@/input1241"]
+
+[[lean_lib]]
+name = "Seventeen"
+weakLeanArgs = ["-j1"]
+needs = ["@/input189", "@/input190", "@/input191", "@/input192", "@/input193", "@/input194", "@/input195", "@/input196", "@/input197", "@/input198", "@/input199", "@/input200", "@/input201", "@/input202", "@/input203", "@/input204", "@/input205", "@/input206", "@/input207", "@/input208", "@/input209", "@/input210", "@/input211", "@/input212", "@/input213", "@/input214", "@/input215", "@/input216", "@/input217", "@/input218", "@/input219", "@/input220", "@/input221", "@/input222", "@/input223", "@/input224", "@/input225", "@/input226", "@/input227", "@/input228", "@/input229", "@/input230", "@/input231", "@/input232", "@/input233", "@/input234", "@/input235", "@/input236", "@/input237", "@/input238", "@/input239", "@/input240", "@/input241", "@/input242", "@/input243", "@/input244", "@/input245", "@/input246", "@/input247", "@/input248", "@/input249", "@/input250", "@/input251", "@/input252", "@/input253", "@/input254", "@/input255", "@/input256", "@/input257", "@/input258", "@/input259", "@/input260", "@/input261", "@/input262", "@/input263", "@/input264", "@/input265", "@/input266", "@/input267", "@/input268", "@/input269", "@/input270", "@/input271", "@/input272", "@/input273", "@/input274", "@/input275", "@/input276", "@/input277", "@/input278", "@/input279", "@/input280", "@/input281", "@/input282", "@/input283", "@/input284", "@/input285", "@/input286", "@/input287", "@/input288", "@/input289", "@/input290", "@/input291", "@/input292", "@/input293", "@/input294", "@/input295", "@/input296", "@/input297", "@/input298", "@/input299", "@/input300", "@/input301", "@/input302", "@/input303", "@/input304", "@/input305", "@/input306", "@/input307", "@/input308", "@/input309", "@/input310", "@/input311", "@/input312", "@/input313", "@/input314", "@/input315", "@/input316", "@/input317", "@/input318", "@/input319", "@/input320", "@/input321", "@/input322", "@/input323", "@/input324", "@/input325", "@/input326", "@/input327", "@/input328", "@/input329", "@/input330", "@/input331", "@/input332", "@/input333", "@/input334", "@/input335", "@/input336", "@/input337", "@/input338", "@/input339", "@/input340", "@/input341", "@/input342", "@/input343", "@/input344", "@/input345", "@/input346", "@/input347", "@/input348", "@/input349", "@/input350", "@/input351", "@/input352", "@/input353", "@/input354", "@/input355", "@/input356", "@/input357", "@/input358", "@/input359", "@/input360", "@/input361", "@/input362", "@/input363", "@/input364", "@/input365", "@/input366", "@/input367", "@/input368", "@/input369", "@/input370", "@/input371", "@/input372", "@/input373", "@/input374", "@/input375", "@/input376", "@/input1243"]
+
+[[lean_lib]]
+name = "Sharp"
+weakLeanArgs = ["-j1"]
+
+[[lean_lib]]
+name = "SharpAll"
+weakLeanArgs = ["-j1"]
+
+[[lean_lib]]
+name = "SharpChain"
+weakLeanArgs = ["-j1"]
+
+[[lean_lib]]
+name = "SharpResult"
+weakLeanArgs = ["-j1"]
+
+[[lean_lib]]
+name = "Sixteen"
+weakLeanArgs = ["-j1"]
+needs = ["@/input1242"]
+
+[[lean_lib]]
+name = "SmallMoments"
+weakLeanArgs = ["-j1"]
+
+[[lean_lib]]
+name = "Step15"
+weakLeanArgs = ["-j1"]
+needs = ["@/input377", "@/input378", "@/input379", "@/input380", "@/input381", "@/input382", "@/input383", "@/input384", "@/input385", "@/input386", "@/input387", "@/input388", "@/input389", "@/input390", "@/input391", "@/input392", "@/input393", "@/input394", "@/input395", "@/input396", "@/input397", "@/input398", "@/input399", "@/input400", "@/input401", "@/input402", "@/input403", "@/input404", "@/input405", "@/input406", "@/input407", "@/input408", "@/input409", "@/input410", "@/input411", "@/input412", "@/input413", "@/input414", "@/input415", "@/input416", "@/input417", "@/input418", "@/input419", "@/input420", "@/input421", "@/input422", "@/input423", "@/input424", "@/input425", "@/input426", "@/input427", "@/input428", "@/input429", "@/input430", "@/input431", "@/input432", "@/input433", "@/input434", "@/input435", "@/input436", "@/input437", "@/input438", "@/input439", "@/input440", "@/input441", "@/input442", "@/input443", "@/input444", "@/input445", "@/input446", "@/input447", "@/input448", "@/input449", "@/input450", "@/input451", "@/input452", "@/input453", "@/input454", "@/input455", "@/input456", "@/input457", "@/input458", "@/input459", "@/input460", "@/input461", "@/input462", "@/input463", "@/input464", "@/input465", "@/input466", "@/input467", "@/input468", "@/input469", "@/input470", "@/input471", "@/input472", "@/input473", "@/input474", "@/input475", "@/input476", "@/input477", "@/input478", "@/input479", "@/input480", "@/input481", "@/input482", "@/input483", "@/input484", "@/input485", "@/input486", "@/input487", "@/input488", "@/input489", "@/input490", "@/input491", "@/input492", "@/input493", "@/input494", "@/input495", "@/input496", "@/input497", "@/input498", "@/input499", "@/input500", "@/input501", "@/input502", "@/input503", "@/input504", "@/input505", "@/input506", "@/input507", "@/input508", "@/input509", "@/input510", "@/input511", "@/input512", "@/input513", "@/input514", "@/input515", "@/input516", "@/input517", "@/input518", "@/input519", "@/input520", "@/input521", "@/input522", "@/input523", "@/input524", "@/input525", "@/input526", "@/input527", "@/input528", "@/input529", "@/input530", "@/input531", "@/input532", "@/input533", "@/input534", "@/input535", "@/input536", "@/input537", "@/input538", "@/input539", "@/input540", "@/input541", "@/input542", "@/input543", "@/input544", "@/input545", "@/input546", "@/input547", "@/input548", "@/input549", "@/input550", "@/input551", "@/input552", "@/input553", "@/input554", "@/input555", "@/input556", "@/input557", "@/input558", "@/input559", "@/input560", "@/input561", "@/input562", "@/input563", "@/input564", "@/input565", "@/input566", "@/input567", "@/input568", "@/input569", "@/input570", "@/input571", "@/input572"]
+
+[[lean_lib]]
+name = "Step16"
+weakLeanArgs = ["-j1"]
+needs = ["@/input573", "@/input574", "@/input575", "@/input576", "@/input577", "@/input578", "@/input579", "@/input580", "@/input581", "@/input582", "@/input583", "@/input584", "@/input585", "@/input586", "@/input587", "@/input588", "@/input589", "@/input590", "@/input591", "@/input592", "@/input593", "@/input594", "@/input595", "@/input596", "@/input597", "@/input598", "@/input599", "@/input600", "@/input601", "@/input602", "@/input603", "@/input604", "@/input605", "@/input606", "@/input607", "@/input608", "@/input609", "@/input610", "@/input611", "@/input612", "@/input613", "@/input614", "@/input615", "@/input616", "@/input617", "@/input618", "@/input619", "@/input620", "@/input621", "@/input622", "@/input623", "@/input624", "@/input625", "@/input626", "@/input627", "@/input628", "@/input629", "@/input630", "@/input631", "@/input632", "@/input633", "@/input634", "@/input635", "@/input636", "@/input637", "@/input638", "@/input639", "@/input640", "@/input641", "@/input642", "@/input643", "@/input644", "@/input645", "@/input646", "@/input647", "@/input648", "@/input649", "@/input650", "@/input651", "@/input652", "@/input653", "@/input654", "@/input655", "@/input656", "@/input657", "@/input658", "@/input659", "@/input660", "@/input661", "@/input662", "@/input663", "@/input664", "@/input665", "@/input666", "@/input667", "@/input668", "@/input669", "@/input670", "@/input671", "@/input672", "@/input673", "@/input674", "@/input675", "@/input676", "@/input677", "@/input678", "@/input679", "@/input680", "@/input681", "@/input682", "@/input683", "@/input684", "@/input685", "@/input686", "@/input687", "@/input688", "@/input689", "@/input690", "@/input691", "@/input692", "@/input693", "@/input694", "@/input695", "@/input696", "@/input697", "@/input698", "@/input699", "@/input700", "@/input701", "@/input702", "@/input703", "@/input704", "@/input705", "@/input706", "@/input707", "@/input708", "@/input709", "@/input710", "@/input711", "@/input712", "@/input713", "@/input714", "@/input715", "@/input716", "@/input717", "@/input718", "@/input719", "@/input720", "@/input721", "@/input722", "@/input723", "@/input724", "@/input725", "@/input726", "@/input727", "@/input728", "@/input729", "@/input730", "@/input731", "@/input732", "@/input733", "@/input734", "@/input735", "@/input736", "@/input737", "@/input738", "@/input739", "@/input740", "@/input741", "@/input742", "@/input743", "@/input744", "@/input745", "@/input746", "@/input747", "@/input748", "@/input749", "@/input750", "@/input751", "@/input752", "@/input753", "@/input754", "@/input755", "@/input756", "@/input757", "@/input758", "@/input759", "@/input760", "@/input761", "@/input762", "@/input763", "@/input764", "@/input765", "@/input766"]
+
+[[lean_lib]]
+name = "ThroughEighteen"
+weakLeanArgs = ["-j1"]
+
+[[lean_lib]]
+name = "ThroughSeventeen"
+weakLeanArgs = ["-j1"]
+
+[[lean_lib]]
+name = "UniformTail"
+weakLeanArgs = ["-j1"]
+needs = ["@/input767", "@/input768", "@/input769", "@/input770", "@/input771", "@/input772", "@/input773", "@/input774", "@/input775", "@/input776", "@/input777", "@/input778", "@/input779", "@/input780", "@/input781", "@/input782", "@/input783", "@/input784", "@/input785", "@/input786", "@/input787", "@/input788", "@/input789", "@/input790", "@/input791", "@/input792", "@/input793", "@/input794", "@/input795", "@/input796", "@/input797", "@/input798", "@/input799", "@/input800", "@/input801", "@/input802", "@/input803", "@/input804", "@/input805", "@/input806", "@/input807", "@/input808", "@/input809", "@/input810", "@/input811", "@/input812", "@/input813", "@/input814", "@/input815", "@/input816", "@/input817", "@/input818", "@/input819", "@/input820", "@/input821", "@/input822", "@/input823", "@/input824", "@/input825", "@/input826", "@/input827", "@/input828", "@/input829", "@/input830", "@/input831", "@/input832", "@/input833", "@/input834", "@/input835", "@/input836", "@/input837", "@/input838", "@/input839", "@/input840", "@/input841", "@/input842", "@/input843", "@/input844", "@/input845", "@/input846", "@/input847", "@/input848", "@/input849", "@/input850", "@/input851", "@/input852", "@/input853", "@/input854", "@/input855", "@/input856", "@/input857", "@/input858", "@/input859", "@/input860", "@/input861", "@/input862", "@/input863", "@/input864", "@/input865", "@/input866", "@/input867", "@/input868", "@/input869", "@/input870", "@/input871", "@/input872", "@/input873", "@/input874", "@/input875", "@/input876", "@/input877", "@/input878", "@/input879", "@/input880", "@/input881", "@/input882", "@/input883", "@/input884", "@/input885", "@/input886", "@/input887", "@/input888", "@/input889", "@/input890", "@/input891", "@/input892", "@/input893", "@/input894", "@/input895", "@/input896", "@/input897", "@/input898", "@/input899", "@/input900", "@/input901", "@/input902", "@/input903", "@/input904", "@/input905", "@/input906", "@/input907", "@/input908", "@/input909", "@/input910", "@/input911", "@/input912", "@/input913", "@/input914", "@/input915", "@/input916", "@/input917", "@/input918", "@/input919", "@/input920", "@/input921", "@/input922", "@/input923", "@/input924", "@/input925", "@/input926", "@/input927", "@/input928", "@/input929", "@/input930", "@/input931", "@/input932", "@/input933", "@/input934", "@/input935", "@/input936", "@/input937", "@/input938", "@/input939", "@/input940", "@/input941", "@/input942", "@/input943", "@/input944", "@/input945", "@/input946", "@/input947", "@/input948", "@/input949", "@/input950", "@/input951", "@/input952", "@/input953", "@/input954", "@/input955", "@/input956", "@/input957", "@/input958", "@/input959", "@/input960", "@/input961", "@/input962", "@/input963", "@/input964", "@/input965", "@/input966", "@/input967", "@/input968", "@/input969", "@/input970", "@/input971", "@/input972", "@/input973", "@/input974", "@/input975", "@/input976", "@/input977", "@/input978", "@/input979", "@/input980", "@/input981", "@/input982", "@/input983", "@/input984", "@/input985", "@/input986", "@/input987", "@/input988", "@/input989", "@/input990", "@/input991", "@/input992", "@/input993", "@/input994", "@/input995", "@/input996", "@/input997", "@/input998", "@/input999", "@/input1000", "@/input1001", "@/input1002", "@/input1003", "@/input1004", "@/input1005", "@/input1006", "@/input1007", "@/input1008", "@/input1009", "@/input1010", "@/input1011", "@/input1012", "@/input1013", "@/input1014", "@/input1015", "@/input1016", "@/input1017", "@/input1018", "@/input1019", "@/input1020", "@/input1021", "@/input1022", "@/input1023", "@/input1024", "@/input1025", "@/input1026", "@/input1027", "@/input1028", "@/input1029", "@/input1030", "@/input1031", "@/input1032", "@/input1033", "@/input1034", "@/input1035", "@/input1036", "@/input1037", "@/input1038", "@/input1039", "@/input1040", "@/input1041", "@/input1042", "@/input1043", "@/input1044", "@/input1045", "@/input1046", "@/input1047", "@/input1048", "@/input1049", "@/input1050", "@/input1051", "@/input1052", "@/input1053", "@/input1054", "@/input1055", "@/input1056", "@/input1057", "@/input1058", "@/input1059", "@/input1060", "@/input1061", "@/input1062", "@/input1063", "@/input1064", "@/input1065", "@/input1066", "@/input1067", "@/input1068", "@/input1069", "@/input1070", "@/input1071", "@/input1072", "@/input1073", "@/input1074", "@/input1075", "@/input1076", "@/input1077", "@/input1078", "@/input1079", "@/input1080", "@/input1081", "@/input1082", "@/input1083", "@/input1084", "@/input1085", "@/input1086", "@/input1087", "@/input1088", "@/input1089", "@/input1090", "@/input1091", "@/input1092", "@/input1093", "@/input1094", "@/input1095", "@/input1096", "@/input1097", "@/input1098", "@/input1099", "@/input1100", "@/input1101", "@/input1102", "@/input1103", "@/input1104", "@/input1105", "@/input1106", "@/input1107", "@/input1108", "@/input1109", "@/input1110", "@/input1111", "@/input1112", "@/input1113", "@/input1114", "@/input1115", "@/input1116", "@/input1117", "@/input1118", "@/input1119", "@/input1120", "@/input1121", "@/input1122", "@/input1123", "@/input1124", "@/input1125", "@/input1126", "@/input1127", "@/input1128", "@/input1129", "@/input1130", "@/input1131", "@/input1132", "@/input1133", "@/input1134", "@/input1135", "@/input1136", "@/input1137", "@/input1138", "@/input1139", "@/input1140", "@/input1141", "@/input1142", "@/input1143", "@/input1144", "@/input1145", "@/input1146", "@/input1147", "@/input1148", "@/input1149", "@/input1150", "@/input1151", "@/input1152", "@/input1153", "@/input1154", "@/input1155", "@/input1156", "@/input1157", "@/input1158", "@/input1159", "@/input1160", "@/input1161", "@/input1162", "@/input1163", "@/input1164", "@/input1165", "@/input1166", "@/input1167", "@/input1168", "@/input1169", "@/input1170", "@/input1171", "@/input1172", "@/input1173", "@/input1174", "@/input1175", "@/input1176", "@/input1177", "@/input1178", "@/input1179", "@/input1180", "@/input1181", "@/input1182", "@/input1183", "@/input1184", "@/input1185", "@/input1186", "@/input1187", "@/input1188", "@/input1189", "@/input1190", "@/input1191", "@/input1192", "@/input1193", "@/input1194", "@/input1195", "@/input1196", "@/input1197", "@/input1198", "@/input1199", "@/input1200", "@/input1201", "@/input1202", "@/input1203", "@/input1204", "@/input1205", "@/input1206", "@/input1207", "@/input1208", "@/input1209", "@/input1210", "@/input1211", "@/input1212", "@/input1213", "@/input1214", "@/input1215", "@/input1216", "@/input1217", "@/input1218", "@/input1219", "@/input1220", "@/input1221", "@/input1222", "@/input1223", "@/input1224", "@/input1225", "@/input1226", "@/input1227", "@/input1228", "@/input1229", "@/input1230", "@/input1231", "@/input1232", "@/input1233", "@/input1234", "@/input1235", "@/input1236", "@/input1237", "@/input1238", "@/input1239", "@/input1240"]
+
+[[lean_lib]]
+name = "integration"
+weakLeanArgs = ["-j1"]

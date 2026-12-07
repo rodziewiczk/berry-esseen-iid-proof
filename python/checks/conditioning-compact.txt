@@ -1,0 +1,4 @@
+PASS n 10 rectangles 29 covered/excluded 90 36 minimum raw slack 29223/20000000
+PASS n 11 rectangles 29 covered/excluded 90 36 minimum raw slack 917/781250
+PASS n 12 rectangles 29 covered/excluded 90 36 minimum raw slack 7/100000000
+Conditioning tables: 29. Certified cubic rows: 448576.

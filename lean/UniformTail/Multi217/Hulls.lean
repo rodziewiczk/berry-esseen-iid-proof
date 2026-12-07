@@ -1,0 +1,35 @@
+module
+
+public import UniformTail.Multi217.Strip217Hull0
+public import UniformTail.Multi217.Strip217Hull1
+public import UniformTail.Multi217.Strip217Hull2
+public import UniformTail.Multi217.Strip217Hull3
+public import UniformTail.Multi217.Strip217Hull4
+public import UniformTail.Multi217.Strip217Hull5
+public import UniformTail.Multi217.Strip217Hull6
+
+@[expose] public section
+namespace Sharp.UniformTail.Multi217
+open Sharp.FixedIndex Sharp.ClusterSide
+set_option maxHeartbeats 0
+set_option maxRecDepth 8192
+
+def problemAt : Fin 7 → StripProblem index19
+  | 0 => Strip217Hull0.problem
+  | 1 => Strip217Hull1.problem
+  | 2 => Strip217Hull2.problem
+  | 3 => Strip217Hull3.problem
+  | 4 => Strip217Hull4.problem
+  | 5 => Strip217Hull5.problem
+  | _ => Strip217Hull6.problem
+theorem hulls_checked (j : Fin 7) : NoisyHullExcluded (problemAt j) := by
+  fin_cases j
+  · exact @Strip217Hull0.hull_noisy
+  · exact @Strip217Hull1.hull_noisy
+  · exact @Strip217Hull2.hull_noisy
+  · exact @Strip217Hull3.hull_noisy
+  · exact @Strip217Hull4.hull_noisy
+  · exact @Strip217Hull5.hull_noisy
+  · exact @Strip217Hull6.hull_noisy
+
+end Sharp.UniformTail.Multi217

@@ -1,0 +1,84 @@
+module
+
+public import Step15.CountPlacement.Strip247
+
+public import Sharp.CountCoverBound
+
+public import Sharp.CountLeafInput
+
+@[expose] public section
+
+namespace Sharp.Step15.Leaves.Strip247
+
+open Sharp.Step15.CountPlacement
+
+set_option maxHeartbeats 0
+
+set_option maxRecDepth 65536
+
+def input14 : CountLeafInput :=
+  ⟨(59/64),
+   [],
+   [⟨4, (247/840), (31/105), 0, (161540511/10000000000), (1766660249/1000000000), (-7500000000000000000000/30916554353955772455863), 2⟩],
+   [⟨4, (247/840), (31/105), (1/8), (176088229/1250000000), (1766660249/1000000000), (-5312500000000000000000/30916554353955772455863), 2⟩],
+   (-937779830708239281543966301177965771/1721731419203193061746875000000000000)⟩
+
+theorem checked14 : input14.check 15 strip247Cell14 strip247Box2.domain := by decide +kernel
+
+def input15 : CountLeafInput :=
+  ⟨(59/64),
+   [],
+   [⟨4, (247/840), (33/112), (1/8), (1505410457/10000000000), (17656235891/10000000000), (-2578125000000000000000/15449206404046626949787), 2⟩],
+   [⟨4, (247/840), (33/112), (3/16), (1067969359/5000000000), (17656235891/10000000000), (-2031250000000000000000/15449206404046626949787), 2⟩],
+   (-1080347908640625000000/2514433370643583833613)⟩
+
+theorem checked15 : input15.check 15 strip247Cell15 strip247Box2.domain := by decide +kernel
+
+def input16 : CountLeafInput :=
+  ⟨(59/64),
+   [],
+   [⟨4, (33/112), (31/105), (1/8), (1503226173/10000000000), (1766660249/1000000000), (-5312500000000000000000/30916554353955772455863), 2⟩],
+   [⟨4, (33/112), (31/105), (3/16), (33338433/156250000), (1766660249/1000000000), (-4218750000000000000000/30916554353955772455863), 2⟩],
+   (-1456944255812500000/3268763598610127101)⟩
+
+theorem checked16 : input16.check 15 strip247Cell16 strip247Box2.domain := by decide +kernel
+
+def input17 : CountLeafInput :=
+  ⟨(45/64),
+   [1],
+   [⟨5, (247/840), (31/105), (-13/16), (-7775551883/10000000000), (1766660249/1000000000), (-4218750000000000000000/30916554353955772455863), 2⟩],
+   [⟨5, (247/840), (31/105), (-3/4), (-1771266831/2500000000), (1766660249/1000000000), (-3125000000000000000000/30916554353955772455863), 2⟩],
+   (-170950026399960937500/550954054145021779759)⟩
+
+theorem checked17 : input17.check 15 strip247Cell17 strip247Box2.domain := by decide +kernel
+
+def input18 : CountLeafInput :=
+  ⟨(45/64),
+   [1],
+   [⟨5, (247/840), (31/105), (-3/4), (-1771266831/2500000000), (1766660249/1000000000), (-3125000000000000000000/30916554353955772455863), 2⟩],
+   [⟨5, (247/840), (31/105), (-1/2), (-4307032319/10000000000), (1766660249/1000000000), (156250000000000000000/3864569295092684491467), 2⟩],
+   (12566925000000/66734157781421)⟩
+
+theorem checked18 : input18.check 15 strip247Cell18 strip247Box2.domain := by decide +kernel
+
+def input19 : CountLeafInput :=
+  ⟨(45/64),
+   [(3/2)],
+   [⟨5, (247/840), (31/105), (-1/2), (-4307032319/10000000000), (1766660249/1000000000), (156250000000000000000/3864569295092684491467), 2⟩],
+   [⟨5, (247/840), (31/105), 0, (571745299/5000000000), (1766660249/1000000000), (1250000000000000000000/3864569295092684491467), 3⟩],
+   (32176289263772916927/83417697226776250000)⟩
+
+theorem checked19 : input19.check 15 strip247Cell19 strip247Box2.domain := by decide +kernel
+
+def lookup2 : ℕ → Option (CertifiedRectangle strip247Box2.domain 15)
+  | 14 => some ⟨strip247Cell14, input14.certify checked14⟩
+  | 15 => some ⟨strip247Cell15, input15.certify checked15⟩
+  | 16 => some ⟨strip247Cell16, input16.certify checked16⟩
+  | 17 => some ⟨strip247Cell17, input17.certify checked17⟩
+  | 18 => some ⟨strip247Cell18, input18.certify checked18⟩
+  | 19 => some ⟨strip247Cell19, input19.certify checked19⟩
+  | _ => none
+
+theorem covers2 : strip247Box2.checkLeaves lookup2 := by decide +kernel
+
+end Sharp.Step15.Leaves.Strip247

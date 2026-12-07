@@ -1,0 +1,129 @@
+module
+
+public import Step15.Step
+
+@[expose] public section
+
+namespace Sharp.Step15.Projection
+
+set_option maxHeartbeats 0
+
+set_option maxRecDepth 8192
+
+def row2240 : ProjectionRecord :=
+  ⟨.defect,
+    [⟨(315999/200000), (980531/625000), (34532033/10000000)⟩],
+    .empty⟩
+
+theorem checked2240 : row2240.check Seed.band05.val.rho (Seed.band05.val.signs[0]'(by decide +kernel)) 0 := by decide +kernel
+
+def row2241 : ProjectionRecord :=
+  ⟨.defect,
+    [⟨(15782031/10000000), (7834079/5000000), (860859/250000)⟩],
+    .empty⟩
+
+theorem checked2241 : row2241.check Seed.band05.val.rho (Seed.band05.val.signs[0]'(by decide +kernel)) 1 := by decide +kernel
+
+def row2242 : ProjectionRecord :=
+  ⟨.defect,
+    [⟨(3940847/2500000), (7823317/5000000), (34335777/10000000)⟩],
+    .empty⟩
+
+theorem checked2242 : row2242.check Seed.band05.val.rho (Seed.band05.val.signs[0]'(by decide +kernel)) 2 := by decide +kernel
+
+def row2243 : ProjectionRecord :=
+  ⟨.defect,
+    [⟨(15715677/10000000), (15582743/10000000), (6843273/2000000)⟩],
+    .empty⟩
+
+theorem checked2243 : row2243.check Seed.band05.val.rho (Seed.band05.val.signs[0]'(by decide +kernel)) 3 := by decide +kernel
+
+def row2244 : ProjectionRecord :=
+  ⟨.defect,
+    [⟨(7847801/5000000), (3877409/2500000), (6823203/2000000)⟩],
+    .empty⟩
+
+theorem checked2244 : row2244.check Seed.band05.val.rho (Seed.band05.val.signs[0]'(by decide +kernel)) 4 := by decide +kernel
+
+def row2245 : ProjectionRecord :=
+  ⟨.defect,
+    [⟨(783741/500000), (964787/625000), (34014787/10000000)⟩],
+    .empty⟩
+
+theorem checked2245 : row2245.check Seed.band05.val.rho (Seed.band05.val.signs[0]'(by decide +kernel)) 5 := by decide +kernel
+
+def row2246 : ProjectionRecord :=
+  ⟨.defect,
+    [⟨(15653337/10000000), (7681807/5000000), (33912691/10000000)⟩],
+    .empty⟩
+
+theorem checked2246 : row2246.check Seed.band05.val.rho (Seed.band05.val.signs[0]'(by decide +kernel)) 6 := by decide +kernel
+
+def row2247 : ProjectionRecord :=
+  ⟨.defect,
+    [⟨(15587363/10000000), (15254237/10000000), (33779029/10000000)⟩],
+    .empty⟩
+
+theorem checked2247 : row2247.check Seed.band05.val.rho (Seed.band05.val.signs[0]'(by decide +kernel)) 7 := by decide +kernel
+
+def row2248 : ProjectionRecord :=
+  ⟨.defect,
+    [⟨(3112899/2000000), (7590731/5000000), (33675257/10000000)⟩],
+    .empty⟩
+
+theorem checked2248 : row2248.check Seed.band05.val.rho (Seed.band05.val.signs[0]'(by decide +kernel)) 8 := by decide +kernel
+
+def row2249 : ProjectionRecord :=
+  ⟨.defect,
+    [⟨(3108189/2000000), (15108761/10000000), (4196331/1250000)⟩],
+    .empty⟩
+
+theorem checked2249 : row2249.check Seed.band05.val.rho (Seed.band05.val.signs[0]'(by decide +kernel)) 9 := by decide +kernel
+
+def row2250 : ProjectionRecord :=
+  ⟨.defect,
+    [⟨(7729159/5000000), (3002613/2000000), (33386389/10000000)⟩],
+    .empty⟩
+
+theorem checked2250 : row2250.check Seed.band05.val.rho (Seed.band05.val.signs[0]'(by decide +kernel)) 10 := by decide +kernel
+
+def row2251 : ProjectionRecord :=
+  ⟨.defect,
+    [⟨(15373251/10000000), (14940561/10000000), (33163091/10000000)⟩],
+    .empty⟩
+
+theorem checked2251 : row2251.check Seed.band05.val.rho (Seed.band05.val.signs[0]'(by decide +kernel)) 11 := by decide +kernel
+
+def row2252 : ProjectionRecord :=
+  ⟨.defect,
+    [⟨(7643757/5000000), (14868141/10000000), (65877/20000)⟩],
+    .empty⟩
+
+theorem checked2252 : row2252.check Seed.band05.val.rho (Seed.band05.val.signs[0]'(by decide +kernel)) 12 := by decide +kernel
+
+def row2253 : ProjectionRecord :=
+  ⟨.defect,
+    [⟨(15159179/10000000), (14761147/10000000), (8170753/2500000)⟩],
+    .empty⟩
+
+theorem checked2253 : row2253.check Seed.band05.val.rho (Seed.band05.val.signs[0]'(by decide +kernel)) 13 := by decide +kernel
+
+noncomputable def signed160 : SignedCertificate Seed.band05.val.rho
+    (Seed.band05.val.signs[0]'(by decide +kernel)) := fun j => match j with
+  | ⟨0, _⟩ => ⟨row2240, checked2240⟩
+  | ⟨1, _⟩ => ⟨row2241, checked2241⟩
+  | ⟨2, _⟩ => ⟨row2242, checked2242⟩
+  | ⟨3, _⟩ => ⟨row2243, checked2243⟩
+  | ⟨4, _⟩ => ⟨row2244, checked2244⟩
+  | ⟨5, _⟩ => ⟨row2245, checked2245⟩
+  | ⟨6, _⟩ => ⟨row2246, checked2246⟩
+  | ⟨7, _⟩ => ⟨row2247, checked2247⟩
+  | ⟨8, _⟩ => ⟨row2248, checked2248⟩
+  | ⟨9, _⟩ => ⟨row2249, checked2249⟩
+  | ⟨10, _⟩ => ⟨row2250, checked2250⟩
+  | ⟨11, _⟩ => ⟨row2251, checked2251⟩
+  | ⟨12, _⟩ => ⟨row2252, checked2252⟩
+  | ⟨13, _⟩ => ⟨row2253, checked2253⟩
+  | ⟨k+14, impossible⟩ => by omega
+
+end Sharp.Step15.Projection

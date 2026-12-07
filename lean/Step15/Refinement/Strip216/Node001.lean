@@ -1,0 +1,30 @@
+module
+public import integration.CompactConservation
+public import Step15.Setup
+public import integration.StripReplay
+@[expose] public section
+open Sharp Sharp.ClusterSide Sharp.Fifteen BerryEsseen MeasureTheory
+set_option Elab.async false
+set_option maxRecDepth 12000
+set_option maxHeartbeats 4000000
+namespace Sharp.Step15.Refinement.Strip216.Node001
+def bernoulli : MomentKind → RationalRange
+  | .beta => ⟨29/60, 17/35⟩
+  | .rho => ⟨338193233633/240000000000, 494866381007/350000000000⟩
+  | .gamma => ⟨662526713047/600000000000, 194481834013/175000000000⟩
+  | .fourth => ⟨6123/2759, 523/234⟩
+def t : StripProblem Step15.step.index := ⟨⟨9/35, 31/120⟩, ⟨⟨⟨12961/9600, 159859/96000⟩, ⟨20597143/80000000, 19726752409/40000000000⟩, ⟨81949733123/84000000000, 13102192329/10000000000⟩⟩, ⟨21303895486577043/63943600000000000, 9662878147/20000000000⟩, 34474794467806708402323102606789611532356243267/7509254743895785674141475091176800000000000000, ⟨-14955679140916936505439980911995306461/6477163106825943630864000000000000000, 12398526296284725182316825509482296051191/17535702317818209349660315200000000000000⟩, ⟨3509379413/8888272286, 833719252/743298319⟩, 2965893211040920666500301028385359/7050596877167900000000000000000000, ⟨4588031/2000000, 8687153/5000000, -16152463/20000000⟩⟩, bernoulli⟩
+theorem binary_valid (k : MomentKind) : k.valid t.p (t.base k) := by cases k <;> decide +kernel
+def state0 := t.start
+def rays : RefinementRadii := ⟨211719/100000, 182943/50000⟩
+def last : NineSteps := ⟨[⟨3509379413/8888272286, 833719252/743298319, 5265157/50000000⟩, ⟨3509379413/8888272286, 118573/100000, 9370307/100000000⟩, ⟨3509379413/8888272286, 121556033/100000000, 230781/2500000⟩, ⟨3509379413/8888272286, 122445947/100000000, 9179621/100000000⟩, ⟨3509379413/8888272286, 61358551/50000000, 9164131/100000000⟩, ⟨3509379413/8888272286, 30699741/25000000, 1831887/20000000⟩, ⟨3509379413/8888272286, 24564731/20000000, 4579009/50000000⟩, ⟨3509379413/8888272286, 61415549/50000000, 9157591/100000000⟩], ⟨3509379413/8888272286, 61415549/50000000, 9157591/100000000⟩⟩
+theorem rays_ok : t.checkRadii state0 rays := by decide +kernel
+theorem last_ok : last.check (t.data state0 rays) (t.firstGeometry state0 rays) := NineSteps.check_of_untilFixed (by decide +kernel)
+theorem high : (169/125:ℚ) ≤ ((t.data state0 rays).encloseMoments last.penultimate t.base t.seed state0.moments.rho.hi (FixedIndex.absCeiling state0.moments.beta)).moments.rho.lo := by decide +kernel
+theorem terminal {P : ProbabilityMeasure ℝ} {H : ℝ} {g : BoundedSupportGap P}
+    (h : t.At H g) (s0 : t.start.Contains g H) : False := by
+  exact h.momentExit_at s0 (Jump.small (idx:=Step15.step) h.first h.failure) rays_ok last_ok high
+theorem excluded : Excludes t :=
+  excludes_of_terminal (by decide +kernel) (by decide +kernel) binary_valid
+    (fun h s => terminal h s)
+end Sharp.Step15.Refinement.Strip216.Node001

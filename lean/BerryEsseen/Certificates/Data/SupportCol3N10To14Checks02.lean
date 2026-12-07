@@ -1,0 +1,605 @@
+module
+
+public import BerryEsseen.Certificates.SupportPrawitzChecker
+public import BerryEsseen.Certificates.Data.SupportCol3N10To14Data
+
+/-!
+# Bounded-Support Prawitz Cover `10 ≤ n ≤ 14` on `[23/20, 71/50]` (`R = 3`) — Kernel Verification (Slice 02)
+-/
+
+@[expose] public section
+
+namespace BerryEsseen
+
+private theorem supCol3N10To14Sl02_a0_eq : DInterval.profileA0Checked = some ⟨⟨false, 1151217810408641917⟩, ⟨false, 1151217810408641930⟩⟩ := by
+  prawitz_kernel_eq_rfl
+
+private theorem supCol3N10To14Sl02_endN_eq : endpointNUpperChecked ⟨1, 1024⟩ = some ⟨false, 1127627015668803⟩ := by
+  prawitz_kernel_eq_rfl
+
+private theorem supCol3N10To14Sl02_endH_eq : endpointHUpperChecked ⟨1, 1024⟩ = some ⟨false, 550880233697⟩ := by
+  prawitz_kernel_eq_rfl
+
+private theorem supCol3N10To14Strip07_dbase :
+    computeStripDBaseHi supCol3N10To14Strip07.rhoLo supCol3N10To14Strip07.rhoHi supCol3N10To14Strip07.R
+      supCol3N10To14Strip07.bRhoHiHi supCol3N10To14Strip07.bRhoLoHi supCol3N10To14Strip07.sRhoLo = some ⟨false, 2449899446715518069⟩ := by
+  prawitz_kernel_eq_rfl
+
+private theorem supCol3N10To14Strip07_head :
+    checkSupportStripHeader [10, 11, 12, 13, 14] ⟨1, 1024⟩ ⟨4097, 10000⟩ supCol3N10To14Strip07 = true := by
+  prawitz_kernel_rfl
+
+private theorem supCol3N10To14S07G0_head :
+    checkSupportHGroupHeader ⟨947, 800⟩ supCol3N10To14S07G0 = true := by
+  prawitz_kernel_rfl
+
+private theorem supCol3N10To14S07G0B0_bds :
+    computeSubcellBounds ⟨3761, 3200⟩ ⟨947, 800⟩ ⟨3, 1⟩ ⟨941199041, 1000000000⟩ ⟨false, 2449899446715518069⟩
+      ⟨84477, 100000⟩ ⟨184477, 200000⟩ supCol3N10To14S07G0B0 =
+      some (⟨⟨false, 2428208333105141656⟩, ⟨false, 2428208333105141656⟩⟩, ⟨⟨false, 2112139040092281921⟩, ⟨false, 2112139040092281921⟩⟩, ⟨⟨false, 13833173278069426⟩, ⟨false, 13833173278069426⟩⟩, ⟨⟨false, 126287619936552104⟩, ⟨false, 126287619936552104⟩⟩) := by
+  prawitz_kernel_eq_rfl
+
+private theorem supCol3N10To14S07G0B0_low0 :
+    evalSupportLowChunk16 [10, 11, 12, 13, 14] ⟨3761, 3200⟩ ⟨947, 800⟩ ⟨3, 1⟩ supCol3N10To14S07G0B0.c
+      ⟨⟨false, 2428208333105141656⟩, ⟨false, 2428208333105141656⟩⟩ ⟨⟨false, 2112139040092281921⟩, ⟨false, 2112139040092281921⟩⟩ ⟨⟨false, 13833173278069426⟩, ⟨false, 13833173278069426⟩⟩ ⟨⟨false, 126287619936552104⟩, ⟨false, 126287619936552104⟩⟩ ⟨⟨false, 1151217810408641917⟩, ⟨false, 1151217810408641930⟩⟩ 0 supCol3N10To14S07G0B0.lowPanels =
+      [some ⟨⟨1, 1024⟩, ⟨31, 100⟩, [(⟨false, 19967496216211408⟩, ⟨false, 140230174306007898⟩), (⟨false, 19202666422557498⟩, ⟨false, 134347954576836589⟩), (⟨false, 18495212109350757⟩, ⟨false, 129136903715844806⟩), (⟨false, 17848545176175407⟩, ⟨false, 124483823634118441⟩), (⟨false, 17261061677279458⟩, ⟨false, 120299142919690041⟩)]⟩] := by
+  prawitz_kernel_eq_rfl
+
+private theorem supCol3N10To14S07G0B0_high0 :
+    evalSupportHighChunk16 [10, 11, 12, 13, 14] ⟨3761, 3200⟩ ⟨947, 800⟩ ⟨3, 1⟩ supCol3N10To14S07G0B0.c
+      ⟨⟨false, 2428208333105141656⟩, ⟨false, 2428208333105141656⟩⟩ ⟨⟨false, 2112139040092281921⟩, ⟨false, 2112139040092281921⟩⟩ ⟨⟨false, 13833173278069426⟩, ⟨false, 13833173278069426⟩⟩ ⟨⟨false, 1151217810408641917⟩, ⟨false, 1151217810408641930⟩⟩ 0 supCol3N10To14S07G0B0.highPanels =
+      [some ⟨⟨31, 100⟩, ⟨6349, 8192⟩, [⟨false, 2191181390263809⟩, ⟨false, 1565287838043939⟩, ⟨false, 1135677499556946⟩, ⟨false, 834558005707386⟩, ⟨false, 618347531236239⟩]⟩] := by
+  prawitz_kernel_eq_rfl
+
+private theorem supCol3N10To14S07G0B0_high1 :
+    evalSupportHighChunk16 [10, 11, 12, 13, 14] ⟨3761, 3200⟩ ⟨947, 800⟩ ⟨3, 1⟩ supCol3N10To14S07G0B0.c
+      ⟨⟨false, 2428208333105141656⟩, ⟨false, 2428208333105141656⟩⟩ ⟨⟨false, 2112139040092281921⟩, ⟨false, 2112139040092281921⟩⟩ ⟨⟨false, 13833173278069426⟩, ⟨false, 13833173278069426⟩⟩ ⟨⟨false, 1151217810408641917⟩, ⟨false, 1151217810408641930⟩⟩ 1 supCol3N10To14S07G0B0.highPanels =
+      [some ⟨⟨6349, 8192⟩, ⟨1023, 1024⟩, [⟨false, 11448581698282664⟩, ⟨false, 10677451160528627⟩, ⟨false, 9996633191166633⟩, ⟨false, 9397835638779750⟩, ⟨false, 8867765554565421⟩]⟩] := by
+  prawitz_kernel_eq_rfl
+
+private theorem supCol3N10To14S07G0B0_fin :
+    checkSupportSubcellHeaderAndFinish [10, 11, 12, 13, 14] ⟨3761, 3200⟩ ⟨947, 800⟩ ⟨3, 1⟩ ⟨941199041, 1000000000⟩
+      ⟨1, 1024⟩ ⟨4097, 10000⟩ ⟨84477, 100000⟩ ⟨184477, 200000⟩ supCol3N10To14S07G0B0 ⟨false, 1127627015668803⟩ ⟨false, 550880233697⟩
+      [some ⟨⟨1, 1024⟩, ⟨31, 100⟩, [(⟨false, 19967496216211408⟩, ⟨false, 140230174306007898⟩), (⟨false, 19202666422557498⟩, ⟨false, 134347954576836589⟩), (⟨false, 18495212109350757⟩, ⟨false, 129136903715844806⟩), (⟨false, 17848545176175407⟩, ⟨false, 124483823634118441⟩), (⟨false, 17261061677279458⟩, ⟨false, 120299142919690041⟩)]⟩]
+      [some ⟨⟨31, 100⟩, ⟨6349, 8192⟩, [⟨false, 2191181390263809⟩, ⟨false, 1565287838043939⟩, ⟨false, 1135677499556946⟩, ⟨false, 834558005707386⟩, ⟨false, 618347531236239⟩]⟩,
+      some ⟨⟨6349, 8192⟩, ⟨1023, 1024⟩, [⟨false, 11448581698282664⟩, ⟨false, 10677451160528627⟩, ⟨false, 9996633191166633⟩, ⟨false, 9397835638779750⟩, ⟨false, 8867765554565421⟩]⟩] = true := by
+  prawitz_kernel_rfl
+
+private theorem supCol3N10To14S07G0B0_ok :
+    checkSupportSubcellSpec [10, 11, 12, 13, 14] ⟨3761, 3200⟩ ⟨947, 800⟩ ⟨3, 1⟩ ⟨941199041, 1000000000⟩
+      ⟨1, 1024⟩ ⟨4097, 10000⟩ ⟨false, 2449899446715518069⟩ ⟨84477, 100000⟩ ⟨184477, 200000⟩ supCol3N10To14S07G0B0 = true :=
+  checkSupportSubcellSpec_of_chunks supCol3N10To14S07G0B0_bds supCol3N10To14Sl02_a0_eq supCol3N10To14Sl02_endN_eq supCol3N10To14Sl02_endH_eq
+    (Eq.trans (evalSupportLowChunks_step [10, 11, 12, 13, 14] ⟨3761, 3200⟩ ⟨947, 800⟩ ⟨3, 1⟩ supCol3N10To14S07G0B0.c ⟨⟨false, 2428208333105141656⟩, ⟨false, 2428208333105141656⟩⟩ ⟨⟨false, 2112139040092281921⟩, ⟨false, 2112139040092281921⟩⟩ ⟨⟨false, 13833173278069426⟩, ⟨false, 13833173278069426⟩⟩ ⟨⟨false, 126287619936552104⟩, ⟨false, 126287619936552104⟩⟩ ⟨⟨false, 1151217810408641917⟩, ⟨false, 1151217810408641930⟩⟩ 0 (supCol3N10To14S07G0B0.lowPanels)) (congrArg₂ List.append supCol3N10To14S07G0B0_low0 ((rfl : pairReduce4 (combPanelSeg addLowVec) (mapLeafOption (supportLowLeaf [10, 11, 12, 13, 14] ⟨3761, 3200⟩ ⟨947, 800⟩ ⟨3, 1⟩ supCol3N10To14S07G0B0.c ⟨⟨false, 2428208333105141656⟩, ⟨false, 2428208333105141656⟩⟩ ⟨⟨false, 2112139040092281921⟩, ⟨false, 2112139040092281921⟩⟩ ⟨⟨false, 13833173278069426⟩, ⟨false, 13833173278069426⟩⟩ ⟨⟨false, 126287619936552104⟩, ⟨false, 126287619936552104⟩⟩ ⟨⟨false, 1151217810408641917⟩, ⟨false, 1151217810408641930⟩⟩) (iterDrop16 1 (supCol3N10To14S07G0B0.lowPanels))) = []))))
+    (Eq.trans (evalSupportHighChunks_step [10, 11, 12, 13, 14] ⟨3761, 3200⟩ ⟨947, 800⟩ ⟨3, 1⟩ supCol3N10To14S07G0B0.c ⟨⟨false, 2428208333105141656⟩, ⟨false, 2428208333105141656⟩⟩ ⟨⟨false, 2112139040092281921⟩, ⟨false, 2112139040092281921⟩⟩ ⟨⟨false, 13833173278069426⟩, ⟨false, 13833173278069426⟩⟩ ⟨⟨false, 1151217810408641917⟩, ⟨false, 1151217810408641930⟩⟩ 0 (supCol3N10To14S07G0B0.highPanels)) (congrArg₂ List.append supCol3N10To14S07G0B0_high0 (Eq.trans (evalSupportHighChunks_step [10, 11, 12, 13, 14] ⟨3761, 3200⟩ ⟨947, 800⟩ ⟨3, 1⟩ supCol3N10To14S07G0B0.c ⟨⟨false, 2428208333105141656⟩, ⟨false, 2428208333105141656⟩⟩ ⟨⟨false, 2112139040092281921⟩, ⟨false, 2112139040092281921⟩⟩ ⟨⟨false, 13833173278069426⟩, ⟨false, 13833173278069426⟩⟩ ⟨⟨false, 1151217810408641917⟩, ⟨false, 1151217810408641930⟩⟩ 1 (supCol3N10To14S07G0B0.highPanels)) (congrArg₂ List.append supCol3N10To14S07G0B0_high1 ((rfl : pairReduce4 (combPanelSeg addHighVec) (mapLeafOption (supportHighLeaf [10, 11, 12, 13, 14] ⟨3761, 3200⟩ ⟨947, 800⟩ ⟨3, 1⟩ supCol3N10To14S07G0B0.c ⟨⟨false, 2428208333105141656⟩, ⟨false, 2428208333105141656⟩⟩ ⟨⟨false, 2112139040092281921⟩, ⟨false, 2112139040092281921⟩⟩ ⟨⟨false, 13833173278069426⟩, ⟨false, 13833173278069426⟩⟩ ⟨⟨false, 1151217810408641917⟩, ⟨false, 1151217810408641930⟩⟩) (iterDrop16 2 (supCol3N10To14S07G0B0.highPanels))) = []))))))
+    supCol3N10To14S07G0B0_fin
+
+private theorem supCol3N10To14S07G0_ok :
+    checkSupportHGroupSpec [10, 11, 12, 13, 14] ⟨3761, 3200⟩ ⟨947, 800⟩ ⟨3, 1⟩ ⟨941199041, 1000000000⟩
+      ⟨1, 1024⟩ ⟨4097, 10000⟩ ⟨false, 2449899446715518069⟩ supCol3N10To14S07G0 = true := by
+  refine checkSupportHGroupSpec_of_subcells supCol3N10To14S07G0_head ?_
+  intro sc hsc
+  change sc ∈ [supCol3N10To14S07G0B0] at hsc
+  cases hsc with
+  | head => exact supCol3N10To14S07G0B0_ok
+  | tail _ hsc =>
+    nomatch hsc
+
+private theorem supCol3N10To14S07G1_head :
+    checkSupportHGroupHeader ⟨947, 800⟩ supCol3N10To14S07G1 = true := by
+  prawitz_kernel_rfl
+
+private theorem supCol3N10To14S07G1B0_bds :
+    computeSubcellBounds ⟨3761, 3200⟩ ⟨947, 800⟩ ⟨3, 1⟩ ⟨941199041, 1000000000⟩ ⟨false, 2449899446715518069⟩
+      ⟨184477, 200000⟩ ⟨384477, 400000⟩ supCol3N10To14S07G1B0 =
+      some (⟨⟨false, 2449899446715518069⟩, ⟨false, 2449899446715518069⟩⟩, ⟨⟨false, 2121375568476598439⟩, ⟨false, 2121375568476598439⟩⟩, ⟨⟨false, 12559887439921689⟩, ⟨false, 12559887439921689⟩⟩, ⟨⟨false, 120335216478498734⟩, ⟨false, 120335216478498734⟩⟩) := by
+  prawitz_kernel_eq_rfl
+
+private theorem supCol3N10To14S07G1B0_low0 :
+    evalSupportLowChunk16 [10, 11, 12, 13, 14] ⟨3761, 3200⟩ ⟨947, 800⟩ ⟨3, 1⟩ supCol3N10To14S07G1B0.c
+      ⟨⟨false, 2449899446715518069⟩, ⟨false, 2449899446715518069⟩⟩ ⟨⟨false, 2121375568476598439⟩, ⟨false, 2121375568476598439⟩⟩ ⟨⟨false, 12559887439921689⟩, ⟨false, 12559887439921689⟩⟩ ⟨⟨false, 120335216478498734⟩, ⟨false, 120335216478498734⟩⟩ ⟨⟨false, 1151217810408641917⟩, ⟨false, 1151217810408641930⟩⟩ 0 supCol3N10To14S07G1B0.lowPanels =
+      [some ⟨⟨1, 1024⟩, ⟨3609, 12800⟩, [(⟨false, 17326559111870863⟩, ⟨false, 143762836169817273⟩), (⟨false, 16842746266834458⟩, ⟨false, 137935913197799214⟩), (⟨false, 16351651774067179⟩, ⟨false, 132723300622090268⟩), (⟨false, 15869463715940073⟩, ⟨false, 128032407970490720⟩), (⟨false, 15405725719013831⟩, ⟨false, 123787624301922929⟩)]⟩] := by
+  prawitz_kernel_eq_rfl
+
+private theorem supCol3N10To14S07G1B0_low1 :
+    evalSupportLowChunk16 [10, 11, 12, 13, 14] ⟨3761, 3200⟩ ⟨947, 800⟩ ⟨3, 1⟩ supCol3N10To14S07G1B0.c
+      ⟨⟨false, 2449899446715518069⟩, ⟨false, 2449899446715518069⟩⟩ ⟨⟨false, 2121375568476598439⟩, ⟨false, 2121375568476598439⟩⟩ ⟨⟨false, 12559887439921689⟩, ⟨false, 12559887439921689⟩⟩ ⟨⟨false, 120335216478498734⟩, ⟨false, 120335216478498734⟩⟩ ⟨⟨false, 1151217810408641917⟩, ⟨false, 1151217810408641930⟩⟩ 1 supCol3N10To14S07G1B0.lowPanels =
+      [some ⟨⟨3609, 12800⟩, ⟨8, 25⟩, [(⟨false, 1264908015811670⟩, ⟨false, 816974991928396⟩), (⟨false, 976116257368105⟩, ⟨false, 571443208378962⟩), (⟨false, 751096524228720⟩, ⟨false, 400707112440000⟩), (⟨false, 577206118635145⟩, ⟨false, 281727256803486⟩), (⟨false, 443540656294710⟩, ⟨false, 198623390904021⟩)]⟩] := by
+  prawitz_kernel_eq_rfl
+
+private theorem supCol3N10To14S07G1B0_high0 :
+    evalSupportHighChunk16 [10, 11, 12, 13, 14] ⟨3761, 3200⟩ ⟨947, 800⟩ ⟨3, 1⟩ supCol3N10To14S07G1B0.c
+      ⟨⟨false, 2449899446715518069⟩, ⟨false, 2449899446715518069⟩⟩ ⟨⟨false, 2121375568476598439⟩, ⟨false, 2121375568476598439⟩⟩ ⟨⟨false, 12559887439921689⟩, ⟨false, 12559887439921689⟩⟩ ⟨⟨false, 1151217810408641917⟩, ⟨false, 1151217810408641930⟩⟩ 0 supCol3N10To14S07G1B0.highPanels =
+      [some ⟨⟨8, 25⟩, ⟨6429, 8192⟩, [⟨false, 1576012926133687⟩, ⟨false, 1080311758274948⟩, ⟨false, 751553458405278⟩, ⟨false, 529486185742992⟩, ⟨false, 376650726580510⟩]⟩] := by
+  prawitz_kernel_eq_rfl
+
+private theorem supCol3N10To14S07G1B0_high1 :
+    evalSupportHighChunk16 [10, 11, 12, 13, 14] ⟨3761, 3200⟩ ⟨947, 800⟩ ⟨3, 1⟩ supCol3N10To14S07G1B0.c
+      ⟨⟨false, 2449899446715518069⟩, ⟨false, 2449899446715518069⟩⟩ ⟨⟨false, 2121375568476598439⟩, ⟨false, 2121375568476598439⟩⟩ ⟨⟨false, 12559887439921689⟩, ⟨false, 12559887439921689⟩⟩ ⟨⟨false, 1151217810408641917⟩, ⟨false, 1151217810408641930⟩⟩ 1 supCol3N10To14S07G1B0.highPanels =
+      [some ⟨⟨6429, 8192⟩, ⟨1023, 1024⟩, [⟨false, 8860752802630574⟩, ⟨false, 8140317008776229⟩, ⟨false, 7513705317115909⟩, ⟨false, 6965125518684703⟩, ⟨false, 6481994249349442⟩]⟩] := by
+  prawitz_kernel_eq_rfl
+
+private theorem supCol3N10To14S07G1B0_fin :
+    checkSupportSubcellHeaderAndFinish [10, 11, 12, 13, 14] ⟨3761, 3200⟩ ⟨947, 800⟩ ⟨3, 1⟩ ⟨941199041, 1000000000⟩
+      ⟨1, 1024⟩ ⟨4097, 10000⟩ ⟨184477, 200000⟩ ⟨384477, 400000⟩ supCol3N10To14S07G1B0 ⟨false, 1127627015668803⟩ ⟨false, 550880233697⟩
+      [some ⟨⟨1, 1024⟩, ⟨3609, 12800⟩, [(⟨false, 17326559111870863⟩, ⟨false, 143762836169817273⟩), (⟨false, 16842746266834458⟩, ⟨false, 137935913197799214⟩), (⟨false, 16351651774067179⟩, ⟨false, 132723300622090268⟩), (⟨false, 15869463715940073⟩, ⟨false, 128032407970490720⟩), (⟨false, 15405725719013831⟩, ⟨false, 123787624301922929⟩)]⟩,
+      some ⟨⟨3609, 12800⟩, ⟨8, 25⟩, [(⟨false, 1264908015811670⟩, ⟨false, 816974991928396⟩), (⟨false, 976116257368105⟩, ⟨false, 571443208378962⟩), (⟨false, 751096524228720⟩, ⟨false, 400707112440000⟩), (⟨false, 577206118635145⟩, ⟨false, 281727256803486⟩), (⟨false, 443540656294710⟩, ⟨false, 198623390904021⟩)]⟩]
+      [some ⟨⟨8, 25⟩, ⟨6429, 8192⟩, [⟨false, 1576012926133687⟩, ⟨false, 1080311758274948⟩, ⟨false, 751553458405278⟩, ⟨false, 529486185742992⟩, ⟨false, 376650726580510⟩]⟩,
+      some ⟨⟨6429, 8192⟩, ⟨1023, 1024⟩, [⟨false, 8860752802630574⟩, ⟨false, 8140317008776229⟩, ⟨false, 7513705317115909⟩, ⟨false, 6965125518684703⟩, ⟨false, 6481994249349442⟩]⟩] = true := by
+  prawitz_kernel_rfl
+
+private theorem supCol3N10To14S07G1B0_ok :
+    checkSupportSubcellSpec [10, 11, 12, 13, 14] ⟨3761, 3200⟩ ⟨947, 800⟩ ⟨3, 1⟩ ⟨941199041, 1000000000⟩
+      ⟨1, 1024⟩ ⟨4097, 10000⟩ ⟨false, 2449899446715518069⟩ ⟨184477, 200000⟩ ⟨384477, 400000⟩ supCol3N10To14S07G1B0 = true :=
+  checkSupportSubcellSpec_of_chunks supCol3N10To14S07G1B0_bds supCol3N10To14Sl02_a0_eq supCol3N10To14Sl02_endN_eq supCol3N10To14Sl02_endH_eq
+    (Eq.trans (evalSupportLowChunks_step [10, 11, 12, 13, 14] ⟨3761, 3200⟩ ⟨947, 800⟩ ⟨3, 1⟩ supCol3N10To14S07G1B0.c ⟨⟨false, 2449899446715518069⟩, ⟨false, 2449899446715518069⟩⟩ ⟨⟨false, 2121375568476598439⟩, ⟨false, 2121375568476598439⟩⟩ ⟨⟨false, 12559887439921689⟩, ⟨false, 12559887439921689⟩⟩ ⟨⟨false, 120335216478498734⟩, ⟨false, 120335216478498734⟩⟩ ⟨⟨false, 1151217810408641917⟩, ⟨false, 1151217810408641930⟩⟩ 0 (supCol3N10To14S07G1B0.lowPanels)) (congrArg₂ List.append supCol3N10To14S07G1B0_low0 (Eq.trans (evalSupportLowChunks_step [10, 11, 12, 13, 14] ⟨3761, 3200⟩ ⟨947, 800⟩ ⟨3, 1⟩ supCol3N10To14S07G1B0.c ⟨⟨false, 2449899446715518069⟩, ⟨false, 2449899446715518069⟩⟩ ⟨⟨false, 2121375568476598439⟩, ⟨false, 2121375568476598439⟩⟩ ⟨⟨false, 12559887439921689⟩, ⟨false, 12559887439921689⟩⟩ ⟨⟨false, 120335216478498734⟩, ⟨false, 120335216478498734⟩⟩ ⟨⟨false, 1151217810408641917⟩, ⟨false, 1151217810408641930⟩⟩ 1 (supCol3N10To14S07G1B0.lowPanels)) (congrArg₂ List.append supCol3N10To14S07G1B0_low1 ((rfl : pairReduce4 (combPanelSeg addLowVec) (mapLeafOption (supportLowLeaf [10, 11, 12, 13, 14] ⟨3761, 3200⟩ ⟨947, 800⟩ ⟨3, 1⟩ supCol3N10To14S07G1B0.c ⟨⟨false, 2449899446715518069⟩, ⟨false, 2449899446715518069⟩⟩ ⟨⟨false, 2121375568476598439⟩, ⟨false, 2121375568476598439⟩⟩ ⟨⟨false, 12559887439921689⟩, ⟨false, 12559887439921689⟩⟩ ⟨⟨false, 120335216478498734⟩, ⟨false, 120335216478498734⟩⟩ ⟨⟨false, 1151217810408641917⟩, ⟨false, 1151217810408641930⟩⟩) (iterDrop16 2 (supCol3N10To14S07G1B0.lowPanels))) = []))))))
+    (Eq.trans (evalSupportHighChunks_step [10, 11, 12, 13, 14] ⟨3761, 3200⟩ ⟨947, 800⟩ ⟨3, 1⟩ supCol3N10To14S07G1B0.c ⟨⟨false, 2449899446715518069⟩, ⟨false, 2449899446715518069⟩⟩ ⟨⟨false, 2121375568476598439⟩, ⟨false, 2121375568476598439⟩⟩ ⟨⟨false, 12559887439921689⟩, ⟨false, 12559887439921689⟩⟩ ⟨⟨false, 1151217810408641917⟩, ⟨false, 1151217810408641930⟩⟩ 0 (supCol3N10To14S07G1B0.highPanels)) (congrArg₂ List.append supCol3N10To14S07G1B0_high0 (Eq.trans (evalSupportHighChunks_step [10, 11, 12, 13, 14] ⟨3761, 3200⟩ ⟨947, 800⟩ ⟨3, 1⟩ supCol3N10To14S07G1B0.c ⟨⟨false, 2449899446715518069⟩, ⟨false, 2449899446715518069⟩⟩ ⟨⟨false, 2121375568476598439⟩, ⟨false, 2121375568476598439⟩⟩ ⟨⟨false, 12559887439921689⟩, ⟨false, 12559887439921689⟩⟩ ⟨⟨false, 1151217810408641917⟩, ⟨false, 1151217810408641930⟩⟩ 1 (supCol3N10To14S07G1B0.highPanels)) (congrArg₂ List.append supCol3N10To14S07G1B0_high1 ((rfl : pairReduce4 (combPanelSeg addHighVec) (mapLeafOption (supportHighLeaf [10, 11, 12, 13, 14] ⟨3761, 3200⟩ ⟨947, 800⟩ ⟨3, 1⟩ supCol3N10To14S07G1B0.c ⟨⟨false, 2449899446715518069⟩, ⟨false, 2449899446715518069⟩⟩ ⟨⟨false, 2121375568476598439⟩, ⟨false, 2121375568476598439⟩⟩ ⟨⟨false, 12559887439921689⟩, ⟨false, 12559887439921689⟩⟩ ⟨⟨false, 1151217810408641917⟩, ⟨false, 1151217810408641930⟩⟩) (iterDrop16 2 (supCol3N10To14S07G1B0.highPanels))) = []))))))
+    supCol3N10To14S07G1B0_fin
+
+private theorem supCol3N10To14S07G1B1_bds :
+    computeSubcellBounds ⟨3761, 3200⟩ ⟨947, 800⟩ ⟨3, 1⟩ ⟨941199041, 1000000000⟩ ⟨false, 2449899446715518069⟩
+      ⟨184477, 200000⟩ ⟨384477, 400000⟩ supCol3N10To14S07G1B1 =
+      some (⟨⟨false, 2449899446715518069⟩, ⟨false, 2449899446715518069⟩⟩, ⟨⟨false, 2112971059543899270⟩, ⟨false, 2112971059543899270⟩⟩, ⟨⟨false, 15378407119315354⟩, ⟨false, 15378407119315354⟩⟩, ⟨⟨false, 133154407641871568⟩, ⟨false, 133154407641871568⟩⟩) := by
+  prawitz_kernel_eq_rfl
+
+private theorem supCol3N10To14S07G1B1_low0 :
+    evalSupportLowChunk16 [10, 11, 12, 13, 14] ⟨3761, 3200⟩ ⟨947, 800⟩ ⟨3, 1⟩ supCol3N10To14S07G1B1.c
+      ⟨⟨false, 2449899446715518069⟩, ⟨false, 2449899446715518069⟩⟩ ⟨⟨false, 2112971059543899270⟩, ⟨false, 2112971059543899270⟩⟩ ⟨⟨false, 15378407119315354⟩, ⟨false, 15378407119315354⟩⟩ ⟨⟨false, 133154407641871568⟩, ⟨false, 133154407641871568⟩⟩ ⟨⟨false, 1151217810408641917⟩, ⟨false, 1151217810408641930⟩⟩ 0 supCol3N10To14S07G1B1.lowPanels =
+      [some ⟨⟨1, 1024⟩, ⟨8807, 51200⟩, [(⟨false, 9631769931101509⟩, ⟨false, 129761332673312697⟩), (⟨false, 9945586610579276⟩, ⟨false, 126235167377605841⟩), (⟨false, 10196542847176045⟩, ⟨false, 122917366018852447⟩), (⟨false, 10393212013192875⟩, ⟨false, 119791284086590544⟩), (⟨false, 10543112088167123⟩, ⟨false, 116842681982342589⟩)]⟩] := by
+  prawitz_kernel_eq_rfl
+
+private theorem supCol3N10To14S07G1B1_low1 :
+    evalSupportLowChunk16 [10, 11, 12, 13, 14] ⟨3761, 3200⟩ ⟨947, 800⟩ ⟨3, 1⟩ supCol3N10To14S07G1B1.c
+      ⟨⟨false, 2449899446715518069⟩, ⟨false, 2449899446715518069⟩⟩ ⟨⟨false, 2112971059543899270⟩, ⟨false, 2112971059543899270⟩⟩ ⟨⟨false, 15378407119315354⟩, ⟨false, 15378407119315354⟩⟩ ⟨⟨false, 133154407641871568⟩, ⟨false, 133154407641871568⟩⟩ ⟨⟨false, 1151217810408641917⟩, ⟨false, 1151217810408641930⟩⟩ 1 supCol3N10To14S07G1B1.lowPanels =
+      [some ⟨⟨8807, 51200⟩, ⟨31, 100⟩, [(⟨false, 9460128475789800⟩, ⟨false, 14504993929438046⟩), (⟨false, 8330488176895178⟩, ⟨false, 11998429058817229⟩), (⟨false, 7315064747363806⟩, ⟨false, 9960284505381707⟩), (⟨false, 6412654305019428⟩, ⟨false, 8295619222052888⟩), (⟨false, 5616287346900302⟩, ⟨false, 6930283455595157⟩)]⟩] := by
+  prawitz_kernel_eq_rfl
+
+private theorem supCol3N10To14S07G1B1_high0 :
+    evalSupportHighChunk16 [10, 11, 12, 13, 14] ⟨3761, 3200⟩ ⟨947, 800⟩ ⟨3, 1⟩ supCol3N10To14S07G1B1.c
+      ⟨⟨false, 2449899446715518069⟩, ⟨false, 2449899446715518069⟩⟩ ⟨⟨false, 2112971059543899270⟩, ⟨false, 2112971059543899270⟩⟩ ⟨⟨false, 15378407119315354⟩, ⟨false, 15378407119315354⟩⟩ ⟨⟨false, 1151217810408641917⟩, ⟨false, 1151217810408641930⟩⟩ 0 supCol3N10To14S07G1B1.highPanels =
+      [some ⟨⟨31, 100⟩, ⟨21, 32⟩, [⟨false, 728670227303283⟩, ⟨false, 446280496591832⟩, ⟨false, 276099961359295⟩, ⟨false, 172297693590475⟩, ⟨false, 108323410831002⟩]⟩] := by
+  prawitz_kernel_eq_rfl
+
+private theorem supCol3N10To14S07G1B1_high1 :
+    evalSupportHighChunk16 [10, 11, 12, 13, 14] ⟨3761, 3200⟩ ⟨947, 800⟩ ⟨3, 1⟩ supCol3N10To14S07G1B1.c
+      ⟨⟨false, 2449899446715518069⟩, ⟨false, 2449899446715518069⟩⟩ ⟨⟨false, 2112971059543899270⟩, ⟨false, 2112971059543899270⟩⟩ ⟨⟨false, 15378407119315354⟩, ⟨false, 15378407119315354⟩⟩ ⟨⟨false, 1151217810408641917⟩, ⟨false, 1151217810408641930⟩⟩ 1 supCol3N10To14S07G1B1.highPanels =
+      [some ⟨⟨21, 32⟩, ⟨1023, 1024⟩, [⟨false, 9602522419995221⟩, ⟨false, 8623185022892409⟩, ⟨false, 7806989046192097⟩, ⟨false, 7117729999408505⟩, ⟨false, 6529212809057372⟩]⟩] := by
+  prawitz_kernel_eq_rfl
+
+private theorem supCol3N10To14S07G1B1_fin :
+    checkSupportSubcellHeaderAndFinish [10, 11, 12, 13, 14] ⟨3761, 3200⟩ ⟨947, 800⟩ ⟨3, 1⟩ ⟨941199041, 1000000000⟩
+      ⟨1, 1024⟩ ⟨4097, 10000⟩ ⟨184477, 200000⟩ ⟨384477, 400000⟩ supCol3N10To14S07G1B1 ⟨false, 1127627015668803⟩ ⟨false, 550880233697⟩
+      [some ⟨⟨1, 1024⟩, ⟨8807, 51200⟩, [(⟨false, 9631769931101509⟩, ⟨false, 129761332673312697⟩), (⟨false, 9945586610579276⟩, ⟨false, 126235167377605841⟩), (⟨false, 10196542847176045⟩, ⟨false, 122917366018852447⟩), (⟨false, 10393212013192875⟩, ⟨false, 119791284086590544⟩), (⟨false, 10543112088167123⟩, ⟨false, 116842681982342589⟩)]⟩,
+      some ⟨⟨8807, 51200⟩, ⟨31, 100⟩, [(⟨false, 9460128475789800⟩, ⟨false, 14504993929438046⟩), (⟨false, 8330488176895178⟩, ⟨false, 11998429058817229⟩), (⟨false, 7315064747363806⟩, ⟨false, 9960284505381707⟩), (⟨false, 6412654305019428⟩, ⟨false, 8295619222052888⟩), (⟨false, 5616287346900302⟩, ⟨false, 6930283455595157⟩)]⟩]
+      [some ⟨⟨31, 100⟩, ⟨21, 32⟩, [⟨false, 728670227303283⟩, ⟨false, 446280496591832⟩, ⟨false, 276099961359295⟩, ⟨false, 172297693590475⟩, ⟨false, 108323410831002⟩]⟩,
+      some ⟨⟨21, 32⟩, ⟨1023, 1024⟩, [⟨false, 9602522419995221⟩, ⟨false, 8623185022892409⟩, ⟨false, 7806989046192097⟩, ⟨false, 7117729999408505⟩, ⟨false, 6529212809057372⟩]⟩] = true := by
+  prawitz_kernel_rfl
+
+private theorem supCol3N10To14S07G1B1_ok :
+    checkSupportSubcellSpec [10, 11, 12, 13, 14] ⟨3761, 3200⟩ ⟨947, 800⟩ ⟨3, 1⟩ ⟨941199041, 1000000000⟩
+      ⟨1, 1024⟩ ⟨4097, 10000⟩ ⟨false, 2449899446715518069⟩ ⟨184477, 200000⟩ ⟨384477, 400000⟩ supCol3N10To14S07G1B1 = true :=
+  checkSupportSubcellSpec_of_chunks supCol3N10To14S07G1B1_bds supCol3N10To14Sl02_a0_eq supCol3N10To14Sl02_endN_eq supCol3N10To14Sl02_endH_eq
+    (Eq.trans (evalSupportLowChunks_step [10, 11, 12, 13, 14] ⟨3761, 3200⟩ ⟨947, 800⟩ ⟨3, 1⟩ supCol3N10To14S07G1B1.c ⟨⟨false, 2449899446715518069⟩, ⟨false, 2449899446715518069⟩⟩ ⟨⟨false, 2112971059543899270⟩, ⟨false, 2112971059543899270⟩⟩ ⟨⟨false, 15378407119315354⟩, ⟨false, 15378407119315354⟩⟩ ⟨⟨false, 133154407641871568⟩, ⟨false, 133154407641871568⟩⟩ ⟨⟨false, 1151217810408641917⟩, ⟨false, 1151217810408641930⟩⟩ 0 (supCol3N10To14S07G1B1.lowPanels)) (congrArg₂ List.append supCol3N10To14S07G1B1_low0 (Eq.trans (evalSupportLowChunks_step [10, 11, 12, 13, 14] ⟨3761, 3200⟩ ⟨947, 800⟩ ⟨3, 1⟩ supCol3N10To14S07G1B1.c ⟨⟨false, 2449899446715518069⟩, ⟨false, 2449899446715518069⟩⟩ ⟨⟨false, 2112971059543899270⟩, ⟨false, 2112971059543899270⟩⟩ ⟨⟨false, 15378407119315354⟩, ⟨false, 15378407119315354⟩⟩ ⟨⟨false, 133154407641871568⟩, ⟨false, 133154407641871568⟩⟩ ⟨⟨false, 1151217810408641917⟩, ⟨false, 1151217810408641930⟩⟩ 1 (supCol3N10To14S07G1B1.lowPanels)) (congrArg₂ List.append supCol3N10To14S07G1B1_low1 ((rfl : pairReduce4 (combPanelSeg addLowVec) (mapLeafOption (supportLowLeaf [10, 11, 12, 13, 14] ⟨3761, 3200⟩ ⟨947, 800⟩ ⟨3, 1⟩ supCol3N10To14S07G1B1.c ⟨⟨false, 2449899446715518069⟩, ⟨false, 2449899446715518069⟩⟩ ⟨⟨false, 2112971059543899270⟩, ⟨false, 2112971059543899270⟩⟩ ⟨⟨false, 15378407119315354⟩, ⟨false, 15378407119315354⟩⟩ ⟨⟨false, 133154407641871568⟩, ⟨false, 133154407641871568⟩⟩ ⟨⟨false, 1151217810408641917⟩, ⟨false, 1151217810408641930⟩⟩) (iterDrop16 2 (supCol3N10To14S07G1B1.lowPanels))) = []))))))
+    (Eq.trans (evalSupportHighChunks_step [10, 11, 12, 13, 14] ⟨3761, 3200⟩ ⟨947, 800⟩ ⟨3, 1⟩ supCol3N10To14S07G1B1.c ⟨⟨false, 2449899446715518069⟩, ⟨false, 2449899446715518069⟩⟩ ⟨⟨false, 2112971059543899270⟩, ⟨false, 2112971059543899270⟩⟩ ⟨⟨false, 15378407119315354⟩, ⟨false, 15378407119315354⟩⟩ ⟨⟨false, 1151217810408641917⟩, ⟨false, 1151217810408641930⟩⟩ 0 (supCol3N10To14S07G1B1.highPanels)) (congrArg₂ List.append supCol3N10To14S07G1B1_high0 (Eq.trans (evalSupportHighChunks_step [10, 11, 12, 13, 14] ⟨3761, 3200⟩ ⟨947, 800⟩ ⟨3, 1⟩ supCol3N10To14S07G1B1.c ⟨⟨false, 2449899446715518069⟩, ⟨false, 2449899446715518069⟩⟩ ⟨⟨false, 2112971059543899270⟩, ⟨false, 2112971059543899270⟩⟩ ⟨⟨false, 15378407119315354⟩, ⟨false, 15378407119315354⟩⟩ ⟨⟨false, 1151217810408641917⟩, ⟨false, 1151217810408641930⟩⟩ 1 (supCol3N10To14S07G1B1.highPanels)) (congrArg₂ List.append supCol3N10To14S07G1B1_high1 ((rfl : pairReduce4 (combPanelSeg addHighVec) (mapLeafOption (supportHighLeaf [10, 11, 12, 13, 14] ⟨3761, 3200⟩ ⟨947, 800⟩ ⟨3, 1⟩ supCol3N10To14S07G1B1.c ⟨⟨false, 2449899446715518069⟩, ⟨false, 2449899446715518069⟩⟩ ⟨⟨false, 2112971059543899270⟩, ⟨false, 2112971059543899270⟩⟩ ⟨⟨false, 15378407119315354⟩, ⟨false, 15378407119315354⟩⟩ ⟨⟨false, 1151217810408641917⟩, ⟨false, 1151217810408641930⟩⟩) (iterDrop16 2 (supCol3N10To14S07G1B1.highPanels))) = []))))))
+    supCol3N10To14S07G1B1_fin
+
+private theorem supCol3N10To14S07G1B2_bds :
+    computeSubcellBounds ⟨3761, 3200⟩ ⟨947, 800⟩ ⟨3, 1⟩ ⟨941199041, 1000000000⟩ ⟨false, 2449899446715518069⟩
+      ⟨184477, 200000⟩ ⟨384477, 400000⟩ supCol3N10To14S07G1B2 =
+      some (⟨⟨false, 2449899446715518069⟩, ⟨false, 2449899446715518069⟩⟩, ⟨⟨false, 2040224239889538970⟩, ⟨false, 2040224239889538970⟩⟩, ⟨⟨false, 16506262777077114⟩, ⟨false, 16506262777077114⟩⟩, ⟨⟨false, 137950807595982340⟩, ⟨false, 137950807595982340⟩⟩) := by
+  prawitz_kernel_eq_rfl
+
+private theorem supCol3N10To14S07G1B2_low0 :
+    evalSupportLowChunk16 [10, 11, 12, 13, 14] ⟨3761, 3200⟩ ⟨947, 800⟩ ⟨3, 1⟩ supCol3N10To14S07G1B2.c
+      ⟨⟨false, 2449899446715518069⟩, ⟨false, 2449899446715518069⟩⟩ ⟨⟨false, 2040224239889538970⟩, ⟨false, 2040224239889538970⟩⟩ ⟨⟨false, 16506262777077114⟩, ⟨false, 16506262777077114⟩⟩ ⟨⟨false, 137950807595982340⟩, ⟨false, 137950807595982340⟩⟩ ⟨⟨false, 1151217810408641917⟩, ⟨false, 1151217810408641930⟩⟩ 0 supCol3N10To14S07G1B2.lowPanels =
+      [some ⟨⟨1, 1024⟩, ⟨1813, 25600⟩, [(⟨false, 1121255853501867⟩, ⟨false, 72673812343007049⟩), (⟨false, 1218518917925703⟩, ⟨false, 72203390188066683⟩), (⟨false, 1313316932194416⟩, ⟨false, 71738569767514750⟩), (⟨false, 1405705782742809⟩, ⟨false, 71279271055696241⟩), (⟨false, 1495739188591811⟩, ⟨false, 70825415271304159⟩)]⟩] := by
+  prawitz_kernel_eq_rfl
+
+private theorem supCol3N10To14S07G1B2_low1 :
+    evalSupportLowChunk16 [10, 11, 12, 13, 14] ⟨3761, 3200⟩ ⟨947, 800⟩ ⟨3, 1⟩ supCol3N10To14S07G1B2.c
+      ⟨⟨false, 2449899446715518069⟩, ⟨false, 2449899446715518069⟩⟩ ⟨⟨false, 2040224239889538970⟩, ⟨false, 2040224239889538970⟩⟩ ⟨⟨false, 16506262777077114⟩, ⟨false, 16506262777077114⟩⟩ ⟨⟨false, 137950807595982340⟩, ⟨false, 137950807595982340⟩⟩ ⟨⟨false, 1151217810408641917⟩, ⟨false, 1151217810408641930⟩⟩ 1 supCol3N10To14S07G1B2.lowPanels =
+      [some ⟨⟨1813, 25600⟩, ⟨5581, 25600⟩, [(⟨false, 13249048011225595⟩, ⟨false, 66286083831368803⟩), (⟨false, 13177567252512194⟩, ⟨false, 61919157175328830⟩), (⟨false, 13030941942332742⟩, ⟨false, 57942259232939204⟩), (⟨false, 12828255256380535⟩, ⟨false, 54312378077589995⟩), (⟨false, 12584643386992667⟩, ⟨false, 50991813653721849⟩)]⟩] := by
+  prawitz_kernel_eq_rfl
+
+private theorem supCol3N10To14S07G1B2_low2 :
+    evalSupportLowChunk16 [10, 11, 12, 13, 14] ⟨3761, 3200⟩ ⟨947, 800⟩ ⟨3, 1⟩ supCol3N10To14S07G1B2.c
+      ⟨⟨false, 2449899446715518069⟩, ⟨false, 2449899446715518069⟩⟩ ⟨⟨false, 2040224239889538970⟩, ⟨false, 2040224239889538970⟩⟩ ⟨⟨false, 16506262777077114⟩, ⟨false, 16506262777077114⟩⟩ ⟨⟨false, 137950807595982340⟩, ⟨false, 137950807595982340⟩⟩ ⟨⟨false, 1151217810408641917⟩, ⟨false, 1151217810408641930⟩⟩ 2 supCol3N10To14S07G1B2.lowPanels =
+      [some ⟨⟨5581, 25600⟩, ⟨31, 100⟩, [(⟨false, 5071785138810979⟩, ⟨false, 5273187761126709⟩), (⟨false, 4209259175404352⟩, ⟨false, 4074840727003114⟩), (⟨false, 3477007500288234⟩, ⟨false, 3156586826007548⟩), (⟨false, 2862095138253894⟩, ⟨false, 2451023879997221⟩), (⟨false, 2350029158030304⟩, ⟨false, 1907450602234625⟩)]⟩] := by
+  prawitz_kernel_eq_rfl
+
+private theorem supCol3N10To14S07G1B2_high0 :
+    evalSupportHighChunk16 [10, 11, 12, 13, 14] ⟨3761, 3200⟩ ⟨947, 800⟩ ⟨3, 1⟩ supCol3N10To14S07G1B2.c
+      ⟨⟨false, 2449899446715518069⟩, ⟨false, 2449899446715518069⟩⟩ ⟨⟨false, 2040224239889538970⟩, ⟨false, 2040224239889538970⟩⟩ ⟨⟨false, 16506262777077114⟩, ⟨false, 16506262777077114⟩⟩ ⟨⟨false, 1151217810408641917⟩, ⟨false, 1151217810408641930⟩⟩ 0 supCol3N10To14S07G1B2.highPanels =
+      [some ⟨⟨31, 100⟩, ⟨403, 700⟩, [⟨false, 533611561930333⟩, ⟨false, 320386763325459⟩, ⟨false, 193990773038808⟩, ⟨false, 118292647891701⟩, ⟨false, 72565304990343⟩]⟩] := by
+  prawitz_kernel_eq_rfl
+
+private theorem supCol3N10To14S07G1B2_high1 :
+    evalSupportHighChunk16 [10, 11, 12, 13, 14] ⟨3761, 3200⟩ ⟨947, 800⟩ ⟨3, 1⟩ supCol3N10To14S07G1B2.c
+      ⟨⟨false, 2449899446715518069⟩, ⟨false, 2449899446715518069⟩⟩ ⟨⟨false, 2040224239889538970⟩, ⟨false, 2040224239889538970⟩⟩ ⟨⟨false, 16506262777077114⟩, ⟨false, 16506262777077114⟩⟩ ⟨⟨false, 1151217810408641917⟩, ⟨false, 1151217810408641930⟩⟩ 1 supCol3N10To14S07G1B2.highPanels =
+      [some ⟨⟨403, 700⟩, ⟨12507, 16384⟩, [⟨false, 501731280547973⟩, ⟨false, 334631326820161⟩, ⟨false, 225151488979098⟩, ⟨false, 152630277872413⟩, ⟨false, 104140358100980⟩]⟩] := by
+  prawitz_kernel_eq_rfl
+
+private theorem supCol3N10To14S07G1B2_high2 :
+    evalSupportHighChunk16 [10, 11, 12, 13, 14] ⟨3761, 3200⟩ ⟨947, 800⟩ ⟨3, 1⟩ supCol3N10To14S07G1B2.c
+      ⟨⟨false, 2449899446715518069⟩, ⟨false, 2449899446715518069⟩⟩ ⟨⟨false, 2040224239889538970⟩, ⟨false, 2040224239889538970⟩⟩ ⟨⟨false, 16506262777077114⟩, ⟨false, 16506262777077114⟩⟩ ⟨⟨false, 1151217810408641917⟩, ⟨false, 1151217810408641930⟩⟩ 2 supCol3N10To14S07G1B2.highPanels =
+      [some ⟨⟨12507, 16384⟩, ⟨16017, 16384⟩, [⟨false, 8716862409090826⟩, ⟨false, 7898158252159534⟩, ⟨false, 7190571226354549⟩, ⟨false, 6575530790889212⟩, ⟨false, 6037969848704883⟩]⟩] := by
+  prawitz_kernel_eq_rfl
+
+private theorem supCol3N10To14S07G1B2_high3 :
+    evalSupportHighChunk16 [10, 11, 12, 13, 14] ⟨3761, 3200⟩ ⟨947, 800⟩ ⟨3, 1⟩ supCol3N10To14S07G1B2.c
+      ⟨⟨false, 2449899446715518069⟩, ⟨false, 2449899446715518069⟩⟩ ⟨⟨false, 2040224239889538970⟩, ⟨false, 2040224239889538970⟩⟩ ⟨⟨false, 16506262777077114⟩, ⟨false, 16506262777077114⟩⟩ ⟨⟨false, 1151217810408641917⟩, ⟨false, 1151217810408641930⟩⟩ 3 supCol3N10To14S07G1B2.highPanels =
+      [some ⟨⟨16017, 16384⟩, ⟨1023, 1024⟩, [⟨false, 270092074734649⟩, ⟨false, 268297234343704⟩, ⟨false, 266514321189174⟩, ⟨false, 264743256011102⟩, ⟨false, 262983960076241⟩]⟩] := by
+  prawitz_kernel_eq_rfl
+
+private theorem supCol3N10To14S07G1B2_fin :
+    checkSupportSubcellHeaderAndFinish [10, 11, 12, 13, 14] ⟨3761, 3200⟩ ⟨947, 800⟩ ⟨3, 1⟩ ⟨941199041, 1000000000⟩
+      ⟨1, 1024⟩ ⟨4097, 10000⟩ ⟨184477, 200000⟩ ⟨384477, 400000⟩ supCol3N10To14S07G1B2 ⟨false, 1127627015668803⟩ ⟨false, 550880233697⟩
+      [some ⟨⟨1, 1024⟩, ⟨1813, 25600⟩, [(⟨false, 1121255853501867⟩, ⟨false, 72673812343007049⟩), (⟨false, 1218518917925703⟩, ⟨false, 72203390188066683⟩), (⟨false, 1313316932194416⟩, ⟨false, 71738569767514750⟩), (⟨false, 1405705782742809⟩, ⟨false, 71279271055696241⟩), (⟨false, 1495739188591811⟩, ⟨false, 70825415271304159⟩)]⟩,
+      some ⟨⟨1813, 25600⟩, ⟨5581, 25600⟩, [(⟨false, 13249048011225595⟩, ⟨false, 66286083831368803⟩), (⟨false, 13177567252512194⟩, ⟨false, 61919157175328830⟩), (⟨false, 13030941942332742⟩, ⟨false, 57942259232939204⟩), (⟨false, 12828255256380535⟩, ⟨false, 54312378077589995⟩), (⟨false, 12584643386992667⟩, ⟨false, 50991813653721849⟩)]⟩,
+      some ⟨⟨5581, 25600⟩, ⟨31, 100⟩, [(⟨false, 5071785138810979⟩, ⟨false, 5273187761126709⟩), (⟨false, 4209259175404352⟩, ⟨false, 4074840727003114⟩), (⟨false, 3477007500288234⟩, ⟨false, 3156586826007548⟩), (⟨false, 2862095138253894⟩, ⟨false, 2451023879997221⟩), (⟨false, 2350029158030304⟩, ⟨false, 1907450602234625⟩)]⟩]
+      [some ⟨⟨31, 100⟩, ⟨403, 700⟩, [⟨false, 533611561930333⟩, ⟨false, 320386763325459⟩, ⟨false, 193990773038808⟩, ⟨false, 118292647891701⟩, ⟨false, 72565304990343⟩]⟩,
+      some ⟨⟨403, 700⟩, ⟨12507, 16384⟩, [⟨false, 501731280547973⟩, ⟨false, 334631326820161⟩, ⟨false, 225151488979098⟩, ⟨false, 152630277872413⟩, ⟨false, 104140358100980⟩]⟩,
+      some ⟨⟨12507, 16384⟩, ⟨16017, 16384⟩, [⟨false, 8716862409090826⟩, ⟨false, 7898158252159534⟩, ⟨false, 7190571226354549⟩, ⟨false, 6575530790889212⟩, ⟨false, 6037969848704883⟩]⟩,
+      some ⟨⟨16017, 16384⟩, ⟨1023, 1024⟩, [⟨false, 270092074734649⟩, ⟨false, 268297234343704⟩, ⟨false, 266514321189174⟩, ⟨false, 264743256011102⟩, ⟨false, 262983960076241⟩]⟩] = true := by
+  prawitz_kernel_rfl
+
+private theorem supCol3N10To14S07G1B2_ok :
+    checkSupportSubcellSpec [10, 11, 12, 13, 14] ⟨3761, 3200⟩ ⟨947, 800⟩ ⟨3, 1⟩ ⟨941199041, 1000000000⟩
+      ⟨1, 1024⟩ ⟨4097, 10000⟩ ⟨false, 2449899446715518069⟩ ⟨184477, 200000⟩ ⟨384477, 400000⟩ supCol3N10To14S07G1B2 = true :=
+  checkSupportSubcellSpec_of_chunks supCol3N10To14S07G1B2_bds supCol3N10To14Sl02_a0_eq supCol3N10To14Sl02_endN_eq supCol3N10To14Sl02_endH_eq
+    (Eq.trans (evalSupportLowChunks_step [10, 11, 12, 13, 14] ⟨3761, 3200⟩ ⟨947, 800⟩ ⟨3, 1⟩ supCol3N10To14S07G1B2.c ⟨⟨false, 2449899446715518069⟩, ⟨false, 2449899446715518069⟩⟩ ⟨⟨false, 2040224239889538970⟩, ⟨false, 2040224239889538970⟩⟩ ⟨⟨false, 16506262777077114⟩, ⟨false, 16506262777077114⟩⟩ ⟨⟨false, 137950807595982340⟩, ⟨false, 137950807595982340⟩⟩ ⟨⟨false, 1151217810408641917⟩, ⟨false, 1151217810408641930⟩⟩ 0 (supCol3N10To14S07G1B2.lowPanels)) (congrArg₂ List.append supCol3N10To14S07G1B2_low0 (Eq.trans (evalSupportLowChunks_step [10, 11, 12, 13, 14] ⟨3761, 3200⟩ ⟨947, 800⟩ ⟨3, 1⟩ supCol3N10To14S07G1B2.c ⟨⟨false, 2449899446715518069⟩, ⟨false, 2449899446715518069⟩⟩ ⟨⟨false, 2040224239889538970⟩, ⟨false, 2040224239889538970⟩⟩ ⟨⟨false, 16506262777077114⟩, ⟨false, 16506262777077114⟩⟩ ⟨⟨false, 137950807595982340⟩, ⟨false, 137950807595982340⟩⟩ ⟨⟨false, 1151217810408641917⟩, ⟨false, 1151217810408641930⟩⟩ 1 (supCol3N10To14S07G1B2.lowPanels)) (congrArg₂ List.append supCol3N10To14S07G1B2_low1 (Eq.trans (evalSupportLowChunks_step [10, 11, 12, 13, 14] ⟨3761, 3200⟩ ⟨947, 800⟩ ⟨3, 1⟩ supCol3N10To14S07G1B2.c ⟨⟨false, 2449899446715518069⟩, ⟨false, 2449899446715518069⟩⟩ ⟨⟨false, 2040224239889538970⟩, ⟨false, 2040224239889538970⟩⟩ ⟨⟨false, 16506262777077114⟩, ⟨false, 16506262777077114⟩⟩ ⟨⟨false, 137950807595982340⟩, ⟨false, 137950807595982340⟩⟩ ⟨⟨false, 1151217810408641917⟩, ⟨false, 1151217810408641930⟩⟩ 2 (supCol3N10To14S07G1B2.lowPanels)) (congrArg₂ List.append supCol3N10To14S07G1B2_low2 ((rfl : pairReduce4 (combPanelSeg addLowVec) (mapLeafOption (supportLowLeaf [10, 11, 12, 13, 14] ⟨3761, 3200⟩ ⟨947, 800⟩ ⟨3, 1⟩ supCol3N10To14S07G1B2.c ⟨⟨false, 2449899446715518069⟩, ⟨false, 2449899446715518069⟩⟩ ⟨⟨false, 2040224239889538970⟩, ⟨false, 2040224239889538970⟩⟩ ⟨⟨false, 16506262777077114⟩, ⟨false, 16506262777077114⟩⟩ ⟨⟨false, 137950807595982340⟩, ⟨false, 137950807595982340⟩⟩ ⟨⟨false, 1151217810408641917⟩, ⟨false, 1151217810408641930⟩⟩) (iterDrop16 3 (supCol3N10To14S07G1B2.lowPanels))) = []))))))))
+    (Eq.trans (evalSupportHighChunks_step [10, 11, 12, 13, 14] ⟨3761, 3200⟩ ⟨947, 800⟩ ⟨3, 1⟩ supCol3N10To14S07G1B2.c ⟨⟨false, 2449899446715518069⟩, ⟨false, 2449899446715518069⟩⟩ ⟨⟨false, 2040224239889538970⟩, ⟨false, 2040224239889538970⟩⟩ ⟨⟨false, 16506262777077114⟩, ⟨false, 16506262777077114⟩⟩ ⟨⟨false, 1151217810408641917⟩, ⟨false, 1151217810408641930⟩⟩ 0 (supCol3N10To14S07G1B2.highPanels)) (congrArg₂ List.append supCol3N10To14S07G1B2_high0 (Eq.trans (evalSupportHighChunks_step [10, 11, 12, 13, 14] ⟨3761, 3200⟩ ⟨947, 800⟩ ⟨3, 1⟩ supCol3N10To14S07G1B2.c ⟨⟨false, 2449899446715518069⟩, ⟨false, 2449899446715518069⟩⟩ ⟨⟨false, 2040224239889538970⟩, ⟨false, 2040224239889538970⟩⟩ ⟨⟨false, 16506262777077114⟩, ⟨false, 16506262777077114⟩⟩ ⟨⟨false, 1151217810408641917⟩, ⟨false, 1151217810408641930⟩⟩ 1 (supCol3N10To14S07G1B2.highPanels)) (congrArg₂ List.append supCol3N10To14S07G1B2_high1 (Eq.trans (evalSupportHighChunks_step [10, 11, 12, 13, 14] ⟨3761, 3200⟩ ⟨947, 800⟩ ⟨3, 1⟩ supCol3N10To14S07G1B2.c ⟨⟨false, 2449899446715518069⟩, ⟨false, 2449899446715518069⟩⟩ ⟨⟨false, 2040224239889538970⟩, ⟨false, 2040224239889538970⟩⟩ ⟨⟨false, 16506262777077114⟩, ⟨false, 16506262777077114⟩⟩ ⟨⟨false, 1151217810408641917⟩, ⟨false, 1151217810408641930⟩⟩ 2 (supCol3N10To14S07G1B2.highPanels)) (congrArg₂ List.append supCol3N10To14S07G1B2_high2 (Eq.trans (evalSupportHighChunks_step [10, 11, 12, 13, 14] ⟨3761, 3200⟩ ⟨947, 800⟩ ⟨3, 1⟩ supCol3N10To14S07G1B2.c ⟨⟨false, 2449899446715518069⟩, ⟨false, 2449899446715518069⟩⟩ ⟨⟨false, 2040224239889538970⟩, ⟨false, 2040224239889538970⟩⟩ ⟨⟨false, 16506262777077114⟩, ⟨false, 16506262777077114⟩⟩ ⟨⟨false, 1151217810408641917⟩, ⟨false, 1151217810408641930⟩⟩ 3 (supCol3N10To14S07G1B2.highPanels)) (congrArg₂ List.append supCol3N10To14S07G1B2_high3 ((rfl : pairReduce4 (combPanelSeg addHighVec) (mapLeafOption (supportHighLeaf [10, 11, 12, 13, 14] ⟨3761, 3200⟩ ⟨947, 800⟩ ⟨3, 1⟩ supCol3N10To14S07G1B2.c ⟨⟨false, 2449899446715518069⟩, ⟨false, 2449899446715518069⟩⟩ ⟨⟨false, 2040224239889538970⟩, ⟨false, 2040224239889538970⟩⟩ ⟨⟨false, 16506262777077114⟩, ⟨false, 16506262777077114⟩⟩ ⟨⟨false, 1151217810408641917⟩, ⟨false, 1151217810408641930⟩⟩) (iterDrop16 4 (supCol3N10To14S07G1B2.highPanels))) = []))))))))))
+    supCol3N10To14S07G1B2_fin
+
+private theorem supCol3N10To14S07G1_ok :
+    checkSupportHGroupSpec [10, 11, 12, 13, 14] ⟨3761, 3200⟩ ⟨947, 800⟩ ⟨3, 1⟩ ⟨941199041, 1000000000⟩
+      ⟨1, 1024⟩ ⟨4097, 10000⟩ ⟨false, 2449899446715518069⟩ supCol3N10To14S07G1 = true := by
+  refine checkSupportHGroupSpec_of_subcells supCol3N10To14S07G1_head ?_
+  intro sc hsc
+  change sc ∈ [supCol3N10To14S07G1B0, supCol3N10To14S07G1B1, supCol3N10To14S07G1B2] at hsc
+  cases hsc with
+  | head => exact supCol3N10To14S07G1B0_ok
+  | tail _ hsc =>
+    cases hsc with
+    | head => exact supCol3N10To14S07G1B1_ok
+    | tail _ hsc =>
+      cases hsc with
+      | head => exact supCol3N10To14S07G1B2_ok
+      | tail _ hsc =>
+        nomatch hsc
+
+private theorem supCol3N10To14S07G2_head :
+    checkSupportHGroupHeader ⟨947, 800⟩ supCol3N10To14S07G2 = true := by
+  prawitz_kernel_rfl
+
+private theorem supCol3N10To14S07G2B0_bds :
+    computeSubcellBounds ⟨3761, 3200⟩ ⟨947, 800⟩ ⟨3, 1⟩ ⟨941199041, 1000000000⟩ ⟨false, 2449899446715518069⟩
+      ⟨384477, 400000⟩ ⟨1, 1⟩ supCol3N10To14S07G2B0 =
+      some (⟨⟨false, 2449899446715518069⟩, ⟨false, 2449899446715518069⟩⟩, ⟨⟨false, 2121375568476598439⟩, ⟨false, 2121375568476598439⟩⟩, ⟨⟨false, 15288156779087597⟩, ⟨false, 15288156779087597⟩⟩, ⟨⟨false, 132763115044846096⟩, ⟨false, 132763115044846096⟩⟩) := by
+  prawitz_kernel_eq_rfl
+
+private theorem supCol3N10To14S07G2B0_low0 :
+    evalSupportLowChunk16 [10, 11, 12, 13, 14] ⟨3761, 3200⟩ ⟨947, 800⟩ ⟨3, 1⟩ supCol3N10To14S07G2B0.c
+      ⟨⟨false, 2449899446715518069⟩, ⟨false, 2449899446715518069⟩⟩ ⟨⟨false, 2121375568476598439⟩, ⟨false, 2121375568476598439⟩⟩ ⟨⟨false, 15288156779087597⟩, ⟨false, 15288156779087597⟩⟩ ⟨⟨false, 132763115044846096⟩, ⟨false, 132763115044846096⟩⟩ ⟨⟨false, 1151217810408641917⟩, ⟨false, 1151217810408641930⟩⟩ 0 supCol3N10To14S07G2B0.lowPanels =
+      [some ⟨⟨1, 1024⟩, ⟨8807, 51200⟩, [(⟨false, 9604850065882198⟩, ⟨false, 129761332673312697⟩), (⟨false, 9917790431212239⟩, ⟨false, 126235167377605841⟩), (⟨false, 10168044912541062⟩, ⟨false, 122917366018852447⟩), (⟨false, 10364162954947275⟩, ⟨false, 119791284086590544⟩), (⟨false, 10513641551422499⟩, ⟨false, 116842681982342589⟩)]⟩] := by
+  prawitz_kernel_eq_rfl
+
+private theorem supCol3N10To14S07G2B0_low1 :
+    evalSupportLowChunk16 [10, 11, 12, 13, 14] ⟨3761, 3200⟩ ⟨947, 800⟩ ⟨3, 1⟩ supCol3N10To14S07G2B0.c
+      ⟨⟨false, 2449899446715518069⟩, ⟨false, 2449899446715518069⟩⟩ ⟨⟨false, 2121375568476598439⟩, ⟨false, 2121375568476598439⟩⟩ ⟨⟨false, 15288156779087597⟩, ⟨false, 15288156779087597⟩⟩ ⟨⟨false, 132763115044846096⟩, ⟨false, 132763115044846096⟩⟩ ⟨⟨false, 1151217810408641917⟩, ⟨false, 1151217810408641930⟩⟩ 1 supCol3N10To14S07G2B0.lowPanels =
+      [some ⟨⟨8807, 51200⟩, ⟨31, 100⟩, [(⟨false, 9490876668555198⟩, ⟨false, 14507599308695491⟩), (⟨false, 8363522826029730⟩, ⟨false, 12001178501713997⟩), (⟨false, 7349107919046249⟩, ⟨false, 9963122680449208⟩), (⟨false, 6446696407146415⟩, ⟨false, 8298495755266969⟩), (⟨false, 5649441579067580⟩, ⟨false, 6933153931432450⟩)]⟩] := by
+  prawitz_kernel_eq_rfl
+
+private theorem supCol3N10To14S07G2B0_high0 :
+    evalSupportHighChunk16 [10, 11, 12, 13, 14] ⟨3761, 3200⟩ ⟨947, 800⟩ ⟨3, 1⟩ supCol3N10To14S07G2B0.c
+      ⟨⟨false, 2449899446715518069⟩, ⟨false, 2449899446715518069⟩⟩ ⟨⟨false, 2121375568476598439⟩, ⟨false, 2121375568476598439⟩⟩ ⟨⟨false, 15288156779087597⟩, ⟨false, 15288156779087597⟩⟩ ⟨⟨false, 1151217810408641917⟩, ⟨false, 1151217810408641930⟩⟩ 0 supCol3N10To14S07G2B0.highPanels =
+      [some ⟨⟨31, 100⟩, ⟨21, 32⟩, [⟨false, 725186808363070⟩, ⟨false, 444061833714500⟩, ⟨false, 274680227135424⟩, ⟨false, 171385482708964⟩, ⟨false, 107735283787168⟩]⟩] := by
+  prawitz_kernel_eq_rfl
+
+private theorem supCol3N10To14S07G2B0_high1 :
+    evalSupportHighChunk16 [10, 11, 12, 13, 14] ⟨3761, 3200⟩ ⟨947, 800⟩ ⟨3, 1⟩ supCol3N10To14S07G2B0.c
+      ⟨⟨false, 2449899446715518069⟩, ⟨false, 2449899446715518069⟩⟩ ⟨⟨false, 2121375568476598439⟩, ⟨false, 2121375568476598439⟩⟩ ⟨⟨false, 15288156779087597⟩, ⟨false, 15288156779087597⟩⟩ ⟨⟨false, 1151217810408641917⟩, ⟨false, 1151217810408641930⟩⟩ 1 supCol3N10To14S07G2B0.highPanels =
+      [some ⟨⟨21, 32⟩, ⟨1023, 1024⟩, [⟨false, 9602522419995221⟩, ⟨false, 8623185022892409⟩, ⟨false, 7806989046192097⟩, ⟨false, 7117729999408505⟩, ⟨false, 6529212809057372⟩]⟩] := by
+  prawitz_kernel_eq_rfl
+
+private theorem supCol3N10To14S07G2B0_fin :
+    checkSupportSubcellHeaderAndFinish [10, 11, 12, 13, 14] ⟨3761, 3200⟩ ⟨947, 800⟩ ⟨3, 1⟩ ⟨941199041, 1000000000⟩
+      ⟨1, 1024⟩ ⟨4097, 10000⟩ ⟨384477, 400000⟩ ⟨1, 1⟩ supCol3N10To14S07G2B0 ⟨false, 1127627015668803⟩ ⟨false, 550880233697⟩
+      [some ⟨⟨1, 1024⟩, ⟨8807, 51200⟩, [(⟨false, 9604850065882198⟩, ⟨false, 129761332673312697⟩), (⟨false, 9917790431212239⟩, ⟨false, 126235167377605841⟩), (⟨false, 10168044912541062⟩, ⟨false, 122917366018852447⟩), (⟨false, 10364162954947275⟩, ⟨false, 119791284086590544⟩), (⟨false, 10513641551422499⟩, ⟨false, 116842681982342589⟩)]⟩,
+      some ⟨⟨8807, 51200⟩, ⟨31, 100⟩, [(⟨false, 9490876668555198⟩, ⟨false, 14507599308695491⟩), (⟨false, 8363522826029730⟩, ⟨false, 12001178501713997⟩), (⟨false, 7349107919046249⟩, ⟨false, 9963122680449208⟩), (⟨false, 6446696407146415⟩, ⟨false, 8298495755266969⟩), (⟨false, 5649441579067580⟩, ⟨false, 6933153931432450⟩)]⟩]
+      [some ⟨⟨31, 100⟩, ⟨21, 32⟩, [⟨false, 725186808363070⟩, ⟨false, 444061833714500⟩, ⟨false, 274680227135424⟩, ⟨false, 171385482708964⟩, ⟨false, 107735283787168⟩]⟩,
+      some ⟨⟨21, 32⟩, ⟨1023, 1024⟩, [⟨false, 9602522419995221⟩, ⟨false, 8623185022892409⟩, ⟨false, 7806989046192097⟩, ⟨false, 7117729999408505⟩, ⟨false, 6529212809057372⟩]⟩] = true := by
+  prawitz_kernel_rfl
+
+private theorem supCol3N10To14S07G2B0_ok :
+    checkSupportSubcellSpec [10, 11, 12, 13, 14] ⟨3761, 3200⟩ ⟨947, 800⟩ ⟨3, 1⟩ ⟨941199041, 1000000000⟩
+      ⟨1, 1024⟩ ⟨4097, 10000⟩ ⟨false, 2449899446715518069⟩ ⟨384477, 400000⟩ ⟨1, 1⟩ supCol3N10To14S07G2B0 = true :=
+  checkSupportSubcellSpec_of_chunks supCol3N10To14S07G2B0_bds supCol3N10To14Sl02_a0_eq supCol3N10To14Sl02_endN_eq supCol3N10To14Sl02_endH_eq
+    (Eq.trans (evalSupportLowChunks_step [10, 11, 12, 13, 14] ⟨3761, 3200⟩ ⟨947, 800⟩ ⟨3, 1⟩ supCol3N10To14S07G2B0.c ⟨⟨false, 2449899446715518069⟩, ⟨false, 2449899446715518069⟩⟩ ⟨⟨false, 2121375568476598439⟩, ⟨false, 2121375568476598439⟩⟩ ⟨⟨false, 15288156779087597⟩, ⟨false, 15288156779087597⟩⟩ ⟨⟨false, 132763115044846096⟩, ⟨false, 132763115044846096⟩⟩ ⟨⟨false, 1151217810408641917⟩, ⟨false, 1151217810408641930⟩⟩ 0 (supCol3N10To14S07G2B0.lowPanels)) (congrArg₂ List.append supCol3N10To14S07G2B0_low0 (Eq.trans (evalSupportLowChunks_step [10, 11, 12, 13, 14] ⟨3761, 3200⟩ ⟨947, 800⟩ ⟨3, 1⟩ supCol3N10To14S07G2B0.c ⟨⟨false, 2449899446715518069⟩, ⟨false, 2449899446715518069⟩⟩ ⟨⟨false, 2121375568476598439⟩, ⟨false, 2121375568476598439⟩⟩ ⟨⟨false, 15288156779087597⟩, ⟨false, 15288156779087597⟩⟩ ⟨⟨false, 132763115044846096⟩, ⟨false, 132763115044846096⟩⟩ ⟨⟨false, 1151217810408641917⟩, ⟨false, 1151217810408641930⟩⟩ 1 (supCol3N10To14S07G2B0.lowPanels)) (congrArg₂ List.append supCol3N10To14S07G2B0_low1 ((rfl : pairReduce4 (combPanelSeg addLowVec) (mapLeafOption (supportLowLeaf [10, 11, 12, 13, 14] ⟨3761, 3200⟩ ⟨947, 800⟩ ⟨3, 1⟩ supCol3N10To14S07G2B0.c ⟨⟨false, 2449899446715518069⟩, ⟨false, 2449899446715518069⟩⟩ ⟨⟨false, 2121375568476598439⟩, ⟨false, 2121375568476598439⟩⟩ ⟨⟨false, 15288156779087597⟩, ⟨false, 15288156779087597⟩⟩ ⟨⟨false, 132763115044846096⟩, ⟨false, 132763115044846096⟩⟩ ⟨⟨false, 1151217810408641917⟩, ⟨false, 1151217810408641930⟩⟩) (iterDrop16 2 (supCol3N10To14S07G2B0.lowPanels))) = []))))))
+    (Eq.trans (evalSupportHighChunks_step [10, 11, 12, 13, 14] ⟨3761, 3200⟩ ⟨947, 800⟩ ⟨3, 1⟩ supCol3N10To14S07G2B0.c ⟨⟨false, 2449899446715518069⟩, ⟨false, 2449899446715518069⟩⟩ ⟨⟨false, 2121375568476598439⟩, ⟨false, 2121375568476598439⟩⟩ ⟨⟨false, 15288156779087597⟩, ⟨false, 15288156779087597⟩⟩ ⟨⟨false, 1151217810408641917⟩, ⟨false, 1151217810408641930⟩⟩ 0 (supCol3N10To14S07G2B0.highPanels)) (congrArg₂ List.append supCol3N10To14S07G2B0_high0 (Eq.trans (evalSupportHighChunks_step [10, 11, 12, 13, 14] ⟨3761, 3200⟩ ⟨947, 800⟩ ⟨3, 1⟩ supCol3N10To14S07G2B0.c ⟨⟨false, 2449899446715518069⟩, ⟨false, 2449899446715518069⟩⟩ ⟨⟨false, 2121375568476598439⟩, ⟨false, 2121375568476598439⟩⟩ ⟨⟨false, 15288156779087597⟩, ⟨false, 15288156779087597⟩⟩ ⟨⟨false, 1151217810408641917⟩, ⟨false, 1151217810408641930⟩⟩ 1 (supCol3N10To14S07G2B0.highPanels)) (congrArg₂ List.append supCol3N10To14S07G2B0_high1 ((rfl : pairReduce4 (combPanelSeg addHighVec) (mapLeafOption (supportHighLeaf [10, 11, 12, 13, 14] ⟨3761, 3200⟩ ⟨947, 800⟩ ⟨3, 1⟩ supCol3N10To14S07G2B0.c ⟨⟨false, 2449899446715518069⟩, ⟨false, 2449899446715518069⟩⟩ ⟨⟨false, 2121375568476598439⟩, ⟨false, 2121375568476598439⟩⟩ ⟨⟨false, 15288156779087597⟩, ⟨false, 15288156779087597⟩⟩ ⟨⟨false, 1151217810408641917⟩, ⟨false, 1151217810408641930⟩⟩) (iterDrop16 2 (supCol3N10To14S07G2B0.highPanels))) = []))))))
+    supCol3N10To14S07G2B0_fin
+
+private theorem supCol3N10To14S07G2_ok :
+    checkSupportHGroupSpec [10, 11, 12, 13, 14] ⟨3761, 3200⟩ ⟨947, 800⟩ ⟨3, 1⟩ ⟨941199041, 1000000000⟩
+      ⟨1, 1024⟩ ⟨4097, 10000⟩ ⟨false, 2449899446715518069⟩ supCol3N10To14S07G2 = true := by
+  refine checkSupportHGroupSpec_of_subcells supCol3N10To14S07G2_head ?_
+  intro sc hsc
+  change sc ∈ [supCol3N10To14S07G2B0] at hsc
+  cases hsc with
+  | head => exact supCol3N10To14S07G2B0_ok
+  | tail _ hsc =>
+    nomatch hsc
+
+theorem supCol3N10To14Strip07_ok :
+    checkSupportStripSpec [10, 11, 12, 13, 14] ⟨1, 1024⟩ ⟨4097, 10000⟩ supCol3N10To14Strip07 = true := by
+  refine checkSupportStripSpec_of_hGroups supCol3N10To14Strip07_head supCol3N10To14Strip07_dbase ?_
+  intro grp hgrp
+  change grp ∈ [supCol3N10To14S07G0, supCol3N10To14S07G1, supCol3N10To14S07G2] at hgrp
+  cases hgrp with
+  | head => exact supCol3N10To14S07G0_ok
+  | tail _ hgrp =>
+    cases hgrp with
+    | head => exact supCol3N10To14S07G1_ok
+    | tail _ hgrp =>
+      cases hgrp with
+      | head => exact supCol3N10To14S07G2_ok
+      | tail _ hgrp =>
+        nomatch hgrp
+
+private theorem supCol3N10To14Strip08_dbase :
+    computeStripDBaseHi supCol3N10To14Strip08.rhoLo supCol3N10To14Strip08.rhoHi supCol3N10To14Strip08.R
+      supCol3N10To14Strip08.bRhoHiHi supCol3N10To14Strip08.bRhoLoHi supCol3N10To14Strip08.sRhoLo = some ⟨false, 2456646827587509273⟩ := by
+  prawitz_kernel_eq_rfl
+
+private theorem supCol3N10To14Strip08_head :
+    checkSupportStripHeader [10, 11, 12, 13, 14] ⟨1, 1024⟩ ⟨4097, 10000⟩ supCol3N10To14Strip08 = true := by
+  prawitz_kernel_rfl
+
+private theorem supCol3N10To14S08G0_head :
+    checkSupportHGroupHeader ⟨763, 640⟩ supCol3N10To14S08G0 = true := by
+  prawitz_kernel_rfl
+
+private theorem supCol3N10To14S08G0B0_bds :
+    computeSubcellBounds ⟨947, 800⟩ ⟨763, 640⟩ ⟨3, 1⟩ ⟨938613961, 1000000000⟩ ⟨false, 2456646827587509273⟩
+      ⟨83879, 100000⟩ ⟨1, 1⟩ supCol3N10To14S08G0B0 =
+      some (⟨⟨false, 2456646827587509273⟩, ⟨false, 2456646827587509273⟩⟩, ⟨⟨false, 2165845397940005397⟩, ⟨false, 2165845397940005397⟩⟩, ⟨⟨false, 17303906384781589⟩, ⟨false, 17303906384781589⟩⟩, ⟨⟨false, 141244630994308650⟩, ⟨false, 141244630994308650⟩⟩) := by
+  prawitz_kernel_eq_rfl
+
+private theorem supCol3N10To14S08G0B0_low0 :
+    evalSupportLowChunk16 [10, 11, 12, 13, 14] ⟨947, 800⟩ ⟨763, 640⟩ ⟨3, 1⟩ supCol3N10To14S08G0B0.c
+      ⟨⟨false, 2456646827587509273⟩, ⟨false, 2456646827587509273⟩⟩ ⟨⟨false, 2165845397940005397⟩, ⟨false, 2165845397940005397⟩⟩ ⟨⟨false, 17303906384781589⟩, ⟨false, 17303906384781589⟩⟩ ⟨⟨false, 141244630994308650⟩, ⟨false, 141244630994308650⟩⟩ ⟨⟨false, 1151217810408641917⟩, ⟨false, 1151217810408641930⟩⟩ 0 supCol3N10To14S08G0B0.lowPanels =
+      [some ⟨⟨1, 1024⟩, ⟨1889, 10240⟩, [(⟨false, 11918644156438573⟩, ⟨false, 131599039947836638⟩), (⟨false, 12191532538667177⟩, ⟨false, 127638183631093003⟩), (⟨false, 12388488099313770⟩, ⟨false, 123943439389552898⟩), (⟨false, 12522125461698251⟩, ⟨false, 120491094165316348⟩), (⟨false, 12603333044345741⟩, ⟨false, 117260191599115119⟩)]⟩] := by
+  prawitz_kernel_eq_rfl
+
+private theorem supCol3N10To14S08G0B0_low1 :
+    evalSupportLowChunk16 [10, 11, 12, 13, 14] ⟨947, 800⟩ ⟨763, 640⟩ ⟨3, 1⟩ supCol3N10To14S08G0B0.c
+      ⟨⟨false, 2456646827587509273⟩, ⟨false, 2456646827587509273⟩⟩ ⟨⟨false, 2165845397940005397⟩, ⟨false, 2165845397940005397⟩⟩ ⟨⟨false, 17303906384781589⟩, ⟨false, 17303906384781589⟩⟩ ⟨⟨false, 141244630994308650⟩, ⟨false, 141244630994308650⟩⟩ ⟨⟨false, 1151217810408641917⟩, ⟨false, 1151217810408641930⟩⟩ 1 supCol3N10To14S08G0B0.lowPanels =
+      [some ⟨⟨1889, 10240⟩, ⟨3, 10⟩, [(⟨false, 8156195043485911⟩, ⟨false, 10314749003655134⟩), (⟨false, 7072057253219338⟩, ⟨false, 8355699063104315⟩), (⟨false, 6108760875217261⟩, ⟨false, 6789507252327178⟩), (⟨false, 5262648479169552⟩, ⟨false, 5532815979808434⟩), (⟨false, 4525451289573182⟩, ⟨false, 4520957727049433⟩)]⟩] := by
+  prawitz_kernel_eq_rfl
+
+private theorem supCol3N10To14S08G0B0_high0 :
+    evalSupportHighChunk16 [10, 11, 12, 13, 14] ⟨947, 800⟩ ⟨763, 640⟩ ⟨3, 1⟩ supCol3N10To14S08G0B0.c
+      ⟨⟨false, 2456646827587509273⟩, ⟨false, 2456646827587509273⟩⟩ ⟨⟨false, 2165845397940005397⟩, ⟨false, 2165845397940005397⟩⟩ ⟨⟨false, 17303906384781589⟩, ⟨false, 17303906384781589⟩⟩ ⟨⟨false, 1151217810408641917⟩, ⟨false, 1151217810408641930⟩⟩ 0 supCol3N10To14S08G0B0.highPanels =
+      [some ⟨⟨3, 10⟩, ⟨321, 512⟩, [⟨false, 777302664860469⟩, ⟨false, 475177678442071⟩, ⟨false, 293261976517641⟩, ⟨false, 182529944856269⟩, ⟨false, 114481757761066⟩]⟩] := by
+  prawitz_kernel_eq_rfl
+
+private theorem supCol3N10To14S08G0B0_high1 :
+    evalSupportHighChunk16 [10, 11, 12, 13, 14] ⟨947, 800⟩ ⟨763, 640⟩ ⟨3, 1⟩ supCol3N10To14S08G0B0.c
+      ⟨⟨false, 2456646827587509273⟩, ⟨false, 2456646827587509273⟩⟩ ⟨⟨false, 2165845397940005397⟩, ⟨false, 2165845397940005397⟩⟩ ⟨⟨false, 17303906384781589⟩, ⟨false, 17303906384781589⟩⟩ ⟨⟨false, 1151217810408641917⟩, ⟨false, 1151217810408641930⟩⟩ 1 supCol3N10To14S08G0B0.highPanels =
+      [some ⟨⟨321, 512⟩, ⟨1023, 1024⟩, [⟨false, 12023807583672287⟩, ⟨false, 10928884341772651⟩, ⟨false, 10012329533076011⟩, ⟨false, 9234068446372977⟩, ⟨false, 8565598522383956⟩]⟩] := by
+  prawitz_kernel_eq_rfl
+
+private theorem supCol3N10To14S08G0B0_fin :
+    checkSupportSubcellHeaderAndFinish [10, 11, 12, 13, 14] ⟨947, 800⟩ ⟨763, 640⟩ ⟨3, 1⟩ ⟨938613961, 1000000000⟩
+      ⟨1, 1024⟩ ⟨4097, 10000⟩ ⟨83879, 100000⟩ ⟨1, 1⟩ supCol3N10To14S08G0B0 ⟨false, 1127627015668803⟩ ⟨false, 550880233697⟩
+      [some ⟨⟨1, 1024⟩, ⟨1889, 10240⟩, [(⟨false, 11918644156438573⟩, ⟨false, 131599039947836638⟩), (⟨false, 12191532538667177⟩, ⟨false, 127638183631093003⟩), (⟨false, 12388488099313770⟩, ⟨false, 123943439389552898⟩), (⟨false, 12522125461698251⟩, ⟨false, 120491094165316348⟩), (⟨false, 12603333044345741⟩, ⟨false, 117260191599115119⟩)]⟩,
+      some ⟨⟨1889, 10240⟩, ⟨3, 10⟩, [(⟨false, 8156195043485911⟩, ⟨false, 10314749003655134⟩), (⟨false, 7072057253219338⟩, ⟨false, 8355699063104315⟩), (⟨false, 6108760875217261⟩, ⟨false, 6789507252327178⟩), (⟨false, 5262648479169552⟩, ⟨false, 5532815979808434⟩), (⟨false, 4525451289573182⟩, ⟨false, 4520957727049433⟩)]⟩]
+      [some ⟨⟨3, 10⟩, ⟨321, 512⟩, [⟨false, 777302664860469⟩, ⟨false, 475177678442071⟩, ⟨false, 293261976517641⟩, ⟨false, 182529944856269⟩, ⟨false, 114481757761066⟩]⟩,
+      some ⟨⟨321, 512⟩, ⟨1023, 1024⟩, [⟨false, 12023807583672287⟩, ⟨false, 10928884341772651⟩, ⟨false, 10012329533076011⟩, ⟨false, 9234068446372977⟩, ⟨false, 8565598522383956⟩]⟩] = true := by
+  prawitz_kernel_rfl
+
+private theorem supCol3N10To14S08G0B0_ok :
+    checkSupportSubcellSpec [10, 11, 12, 13, 14] ⟨947, 800⟩ ⟨763, 640⟩ ⟨3, 1⟩ ⟨938613961, 1000000000⟩
+      ⟨1, 1024⟩ ⟨4097, 10000⟩ ⟨false, 2456646827587509273⟩ ⟨83879, 100000⟩ ⟨1, 1⟩ supCol3N10To14S08G0B0 = true :=
+  checkSupportSubcellSpec_of_chunks supCol3N10To14S08G0B0_bds supCol3N10To14Sl02_a0_eq supCol3N10To14Sl02_endN_eq supCol3N10To14Sl02_endH_eq
+    (Eq.trans (evalSupportLowChunks_step [10, 11, 12, 13, 14] ⟨947, 800⟩ ⟨763, 640⟩ ⟨3, 1⟩ supCol3N10To14S08G0B0.c ⟨⟨false, 2456646827587509273⟩, ⟨false, 2456646827587509273⟩⟩ ⟨⟨false, 2165845397940005397⟩, ⟨false, 2165845397940005397⟩⟩ ⟨⟨false, 17303906384781589⟩, ⟨false, 17303906384781589⟩⟩ ⟨⟨false, 141244630994308650⟩, ⟨false, 141244630994308650⟩⟩ ⟨⟨false, 1151217810408641917⟩, ⟨false, 1151217810408641930⟩⟩ 0 (supCol3N10To14S08G0B0.lowPanels)) (congrArg₂ List.append supCol3N10To14S08G0B0_low0 (Eq.trans (evalSupportLowChunks_step [10, 11, 12, 13, 14] ⟨947, 800⟩ ⟨763, 640⟩ ⟨3, 1⟩ supCol3N10To14S08G0B0.c ⟨⟨false, 2456646827587509273⟩, ⟨false, 2456646827587509273⟩⟩ ⟨⟨false, 2165845397940005397⟩, ⟨false, 2165845397940005397⟩⟩ ⟨⟨false, 17303906384781589⟩, ⟨false, 17303906384781589⟩⟩ ⟨⟨false, 141244630994308650⟩, ⟨false, 141244630994308650⟩⟩ ⟨⟨false, 1151217810408641917⟩, ⟨false, 1151217810408641930⟩⟩ 1 (supCol3N10To14S08G0B0.lowPanels)) (congrArg₂ List.append supCol3N10To14S08G0B0_low1 ((rfl : pairReduce4 (combPanelSeg addLowVec) (mapLeafOption (supportLowLeaf [10, 11, 12, 13, 14] ⟨947, 800⟩ ⟨763, 640⟩ ⟨3, 1⟩ supCol3N10To14S08G0B0.c ⟨⟨false, 2456646827587509273⟩, ⟨false, 2456646827587509273⟩⟩ ⟨⟨false, 2165845397940005397⟩, ⟨false, 2165845397940005397⟩⟩ ⟨⟨false, 17303906384781589⟩, ⟨false, 17303906384781589⟩⟩ ⟨⟨false, 141244630994308650⟩, ⟨false, 141244630994308650⟩⟩ ⟨⟨false, 1151217810408641917⟩, ⟨false, 1151217810408641930⟩⟩) (iterDrop16 2 (supCol3N10To14S08G0B0.lowPanels))) = []))))))
+    (Eq.trans (evalSupportHighChunks_step [10, 11, 12, 13, 14] ⟨947, 800⟩ ⟨763, 640⟩ ⟨3, 1⟩ supCol3N10To14S08G0B0.c ⟨⟨false, 2456646827587509273⟩, ⟨false, 2456646827587509273⟩⟩ ⟨⟨false, 2165845397940005397⟩, ⟨false, 2165845397940005397⟩⟩ ⟨⟨false, 17303906384781589⟩, ⟨false, 17303906384781589⟩⟩ ⟨⟨false, 1151217810408641917⟩, ⟨false, 1151217810408641930⟩⟩ 0 (supCol3N10To14S08G0B0.highPanels)) (congrArg₂ List.append supCol3N10To14S08G0B0_high0 (Eq.trans (evalSupportHighChunks_step [10, 11, 12, 13, 14] ⟨947, 800⟩ ⟨763, 640⟩ ⟨3, 1⟩ supCol3N10To14S08G0B0.c ⟨⟨false, 2456646827587509273⟩, ⟨false, 2456646827587509273⟩⟩ ⟨⟨false, 2165845397940005397⟩, ⟨false, 2165845397940005397⟩⟩ ⟨⟨false, 17303906384781589⟩, ⟨false, 17303906384781589⟩⟩ ⟨⟨false, 1151217810408641917⟩, ⟨false, 1151217810408641930⟩⟩ 1 (supCol3N10To14S08G0B0.highPanels)) (congrArg₂ List.append supCol3N10To14S08G0B0_high1 ((rfl : pairReduce4 (combPanelSeg addHighVec) (mapLeafOption (supportHighLeaf [10, 11, 12, 13, 14] ⟨947, 800⟩ ⟨763, 640⟩ ⟨3, 1⟩ supCol3N10To14S08G0B0.c ⟨⟨false, 2456646827587509273⟩, ⟨false, 2456646827587509273⟩⟩ ⟨⟨false, 2165845397940005397⟩, ⟨false, 2165845397940005397⟩⟩ ⟨⟨false, 17303906384781589⟩, ⟨false, 17303906384781589⟩⟩ ⟨⟨false, 1151217810408641917⟩, ⟨false, 1151217810408641930⟩⟩) (iterDrop16 2 (supCol3N10To14S08G0B0.highPanels))) = []))))))
+    supCol3N10To14S08G0B0_fin
+
+private theorem supCol3N10To14S08G0_ok :
+    checkSupportHGroupSpec [10, 11, 12, 13, 14] ⟨947, 800⟩ ⟨763, 640⟩ ⟨3, 1⟩ ⟨938613961, 1000000000⟩
+      ⟨1, 1024⟩ ⟨4097, 10000⟩ ⟨false, 2456646827587509273⟩ supCol3N10To14S08G0 = true := by
+  refine checkSupportHGroupSpec_of_subcells supCol3N10To14S08G0_head ?_
+  intro sc hsc
+  change sc ∈ [supCol3N10To14S08G0B0] at hsc
+  cases hsc with
+  | head => exact supCol3N10To14S08G0B0_ok
+  | tail _ hsc =>
+    nomatch hsc
+
+theorem supCol3N10To14Strip08_ok :
+    checkSupportStripSpec [10, 11, 12, 13, 14] ⟨1, 1024⟩ ⟨4097, 10000⟩ supCol3N10To14Strip08 = true := by
+  refine checkSupportStripSpec_of_hGroups supCol3N10To14Strip08_head supCol3N10To14Strip08_dbase ?_
+  intro grp hgrp
+  change grp ∈ [supCol3N10To14S08G0] at hgrp
+  cases hgrp with
+  | head => exact supCol3N10To14S08G0_ok
+  | tail _ hgrp =>
+    nomatch hgrp
+
+private theorem supCol3N10To14Strip09_dbase :
+    computeStripDBaseHi supCol3N10To14Strip09.rhoLo supCol3N10To14Strip09.rhoHi supCol3N10To14Strip09.R
+      supCol3N10To14Strip09.bRhoHiHi supCol3N10To14Strip09.bRhoLoHi supCol3N10To14Strip09.sRhoLo = some ⟨false, 2463405561277556340⟩ := by
+  prawitz_kernel_eq_rfl
+
+private theorem supCol3N10To14Strip09_head :
+    checkSupportStripHeader [10, 11, 12, 13, 14] ⟨1, 1024⟩ ⟨4097, 10000⟩ supCol3N10To14Strip09 = true := by
+  prawitz_kernel_rfl
+
+private theorem supCol3N10To14S09G0_head :
+    checkSupportHGroupHeader ⟨1921, 1600⟩ supCol3N10To14S09G0 = true := by
+  prawitz_kernel_rfl
+
+private theorem supCol3N10To14S09G0B0_bds :
+    computeSubcellBounds ⟨763, 640⟩ ⟨1921, 1600⟩ ⟨3, 1⟩ ⟨117004841, 125000000⟩ ⟨false, 2463405561277556340⟩
+      ⟨83289, 100000⟩ ⟨1, 1⟩ supCol3N10To14S09G0B0 =
+      some (⟨⟨false, 2463405561277556340⟩, ⟨false, 2463405561277556340⟩⟩, ⟨⟨false, 2210315227403412350⟩, ⟨false, 2210315227403412350⟩⟩, ⟨⟨false, 18105091488262472⟩, ⟨false, 18105091488262472⟩⟩, ⟨⟨false, 144477504545490360⟩, ⟨false, 144477504545490360⟩⟩) := by
+  prawitz_kernel_eq_rfl
+
+private theorem supCol3N10To14S09G0B0_low0 :
+    evalSupportLowChunk16 [10, 11, 12, 13, 14] ⟨763, 640⟩ ⟨1921, 1600⟩ ⟨3, 1⟩ supCol3N10To14S09G0B0.c
+      ⟨⟨false, 2463405561277556340⟩, ⟨false, 2463405561277556340⟩⟩ ⟨⟨false, 2210315227403412350⟩, ⟨false, 2210315227403412350⟩⟩ ⟨⟨false, 18105091488262472⟩, ⟨false, 18105091488262472⟩⟩ ⟨⟨false, 144477504545490360⟩, ⟨false, 144477504545490360⟩⟩ ⟨⟨false, 1151217810408641917⟩, ⟨false, 1151217810408641930⟩⟩ 0 supCol3N10To14S09G0B0.lowPanels =
+      [some ⟨⟨1, 1024⟩, ⟨99, 512⟩, [(⟨false, 13157390860533525⟩, ⟨false, 133446138023062030⟩), (⟨false, 13388783968519251⟩, ⟨false, 129224907552361072⟩), (⟨false, 13539897585173423⟩, ⟨false, 125306654842848578⟩), (⟨false, 13625760223353187⟩, ⟨false, 121662436195855708⟩), (⟨false, 13659086400119304⟩, ⟨false, 118266807050843765⟩)]⟩] := by
+  prawitz_kernel_eq_rfl
+
+private theorem supCol3N10To14S09G0B0_low1 :
+    evalSupportLowChunk16 [10, 11, 12, 13, 14] ⟨763, 640⟩ ⟨1921, 1600⟩ ⟨3, 1⟩ supCol3N10To14S09G0B0.c
+      ⟨⟨false, 2463405561277556340⟩, ⟨false, 2463405561277556340⟩⟩ ⟨⟨false, 2210315227403412350⟩, ⟨false, 2210315227403412350⟩⟩ ⟨⟨false, 18105091488262472⟩, ⟨false, 18105091488262472⟩⟩ ⟨⟨false, 144477504545490360⟩, ⟨false, 144477504545490360⟩⟩ ⟨⟨false, 1151217810408641917⟩, ⟨false, 1151217810408641930⟩⟩ 1 supCol3N10To14S09G0B0.lowPanels =
+      [some ⟨⟨99, 512⟩, ⟨3, 10⟩, [(⟨false, 7513649237934183⟩, ⟨false, 8478854772442420⟩), (⟨false, 6473283075338493⟩, ⟨false, 6780942374893108⟩), (⟨false, 5557357656358622⟩, ⟨false, 5438847901807533⟩), (⟨false, 4761474456481963⟩, ⟨false, 4374450343057454⟩), (⟨false, 4076826444721084⟩, ⟨false, 3527580952221981⟩)]⟩] := by
+  prawitz_kernel_eq_rfl
+
+private theorem supCol3N10To14S09G0B0_high0 :
+    evalSupportHighChunk16 [10, 11, 12, 13, 14] ⟨763, 640⟩ ⟨1921, 1600⟩ ⟨3, 1⟩ supCol3N10To14S09G0B0.c
+      ⟨⟨false, 2463405561277556340⟩, ⟨false, 2463405561277556340⟩⟩ ⟨⟨false, 2210315227403412350⟩, ⟨false, 2210315227403412350⟩⟩ ⟨⟨false, 18105091488262472⟩, ⟨false, 18105091488262472⟩⟩ ⟨⟨false, 1151217810408641917⟩, ⟨false, 1151217810408641930⟩⟩ 0 supCol3N10To14S09G0B0.highPanels =
+      [some ⟨⟨3, 10⟩, ⟨41, 64⟩, [⟨false, 992025050896146⟩, ⟨false, 627048883014811⟩, ⟨false, 400472647043073⟩, ⟨false, 257980434004176⟩, ⟨false, 167379683339958⟩]⟩] := by
+  prawitz_kernel_eq_rfl
+
+private theorem supCol3N10To14S09G0B0_high1 :
+    evalSupportHighChunk16 [10, 11, 12, 13, 14] ⟨763, 640⟩ ⟨1921, 1600⟩ ⟨3, 1⟩ supCol3N10To14S09G0B0.c
+      ⟨⟨false, 2463405561277556340⟩, ⟨false, 2463405561277556340⟩⟩ ⟨⟨false, 2210315227403412350⟩, ⟨false, 2210315227403412350⟩⟩ ⟨⟨false, 18105091488262472⟩, ⟨false, 18105091488262472⟩⟩ ⟨⟨false, 1151217810408641917⟩, ⟨false, 1151217810408641930⟩⟩ 1 supCol3N10To14S09G0B0.highPanels =
+      [some ⟨⟨41, 64⟩, ⟨1023, 1024⟩, [⟨false, 12481643258601652⟩, ⟨false, 11371674776360384⟩, ⟨false, 10440696466678634⟩, ⟨false, 9652224322855173⟩, ⟨false, 8977555034979800⟩]⟩] := by
+  prawitz_kernel_eq_rfl
+
+private theorem supCol3N10To14S09G0B0_fin :
+    checkSupportSubcellHeaderAndFinish [10, 11, 12, 13, 14] ⟨763, 640⟩ ⟨1921, 1600⟩ ⟨3, 1⟩ ⟨117004841, 125000000⟩
+      ⟨1, 1024⟩ ⟨4097, 10000⟩ ⟨83289, 100000⟩ ⟨1, 1⟩ supCol3N10To14S09G0B0 ⟨false, 1127627015668803⟩ ⟨false, 550880233697⟩
+      [some ⟨⟨1, 1024⟩, ⟨99, 512⟩, [(⟨false, 13157390860533525⟩, ⟨false, 133446138023062030⟩), (⟨false, 13388783968519251⟩, ⟨false, 129224907552361072⟩), (⟨false, 13539897585173423⟩, ⟨false, 125306654842848578⟩), (⟨false, 13625760223353187⟩, ⟨false, 121662436195855708⟩), (⟨false, 13659086400119304⟩, ⟨false, 118266807050843765⟩)]⟩,
+      some ⟨⟨99, 512⟩, ⟨3, 10⟩, [(⟨false, 7513649237934183⟩, ⟨false, 8478854772442420⟩), (⟨false, 6473283075338493⟩, ⟨false, 6780942374893108⟩), (⟨false, 5557357656358622⟩, ⟨false, 5438847901807533⟩), (⟨false, 4761474456481963⟩, ⟨false, 4374450343057454⟩), (⟨false, 4076826444721084⟩, ⟨false, 3527580952221981⟩)]⟩]
+      [some ⟨⟨3, 10⟩, ⟨41, 64⟩, [⟨false, 992025050896146⟩, ⟨false, 627048883014811⟩, ⟨false, 400472647043073⟩, ⟨false, 257980434004176⟩, ⟨false, 167379683339958⟩]⟩,
+      some ⟨⟨41, 64⟩, ⟨1023, 1024⟩, [⟨false, 12481643258601652⟩, ⟨false, 11371674776360384⟩, ⟨false, 10440696466678634⟩, ⟨false, 9652224322855173⟩, ⟨false, 8977555034979800⟩]⟩] = true := by
+  prawitz_kernel_rfl
+
+private theorem supCol3N10To14S09G0B0_ok :
+    checkSupportSubcellSpec [10, 11, 12, 13, 14] ⟨763, 640⟩ ⟨1921, 1600⟩ ⟨3, 1⟩ ⟨117004841, 125000000⟩
+      ⟨1, 1024⟩ ⟨4097, 10000⟩ ⟨false, 2463405561277556340⟩ ⟨83289, 100000⟩ ⟨1, 1⟩ supCol3N10To14S09G0B0 = true :=
+  checkSupportSubcellSpec_of_chunks supCol3N10To14S09G0B0_bds supCol3N10To14Sl02_a0_eq supCol3N10To14Sl02_endN_eq supCol3N10To14Sl02_endH_eq
+    (Eq.trans (evalSupportLowChunks_step [10, 11, 12, 13, 14] ⟨763, 640⟩ ⟨1921, 1600⟩ ⟨3, 1⟩ supCol3N10To14S09G0B0.c ⟨⟨false, 2463405561277556340⟩, ⟨false, 2463405561277556340⟩⟩ ⟨⟨false, 2210315227403412350⟩, ⟨false, 2210315227403412350⟩⟩ ⟨⟨false, 18105091488262472⟩, ⟨false, 18105091488262472⟩⟩ ⟨⟨false, 144477504545490360⟩, ⟨false, 144477504545490360⟩⟩ ⟨⟨false, 1151217810408641917⟩, ⟨false, 1151217810408641930⟩⟩ 0 (supCol3N10To14S09G0B0.lowPanels)) (congrArg₂ List.append supCol3N10To14S09G0B0_low0 (Eq.trans (evalSupportLowChunks_step [10, 11, 12, 13, 14] ⟨763, 640⟩ ⟨1921, 1600⟩ ⟨3, 1⟩ supCol3N10To14S09G0B0.c ⟨⟨false, 2463405561277556340⟩, ⟨false, 2463405561277556340⟩⟩ ⟨⟨false, 2210315227403412350⟩, ⟨false, 2210315227403412350⟩⟩ ⟨⟨false, 18105091488262472⟩, ⟨false, 18105091488262472⟩⟩ ⟨⟨false, 144477504545490360⟩, ⟨false, 144477504545490360⟩⟩ ⟨⟨false, 1151217810408641917⟩, ⟨false, 1151217810408641930⟩⟩ 1 (supCol3N10To14S09G0B0.lowPanels)) (congrArg₂ List.append supCol3N10To14S09G0B0_low1 ((rfl : pairReduce4 (combPanelSeg addLowVec) (mapLeafOption (supportLowLeaf [10, 11, 12, 13, 14] ⟨763, 640⟩ ⟨1921, 1600⟩ ⟨3, 1⟩ supCol3N10To14S09G0B0.c ⟨⟨false, 2463405561277556340⟩, ⟨false, 2463405561277556340⟩⟩ ⟨⟨false, 2210315227403412350⟩, ⟨false, 2210315227403412350⟩⟩ ⟨⟨false, 18105091488262472⟩, ⟨false, 18105091488262472⟩⟩ ⟨⟨false, 144477504545490360⟩, ⟨false, 144477504545490360⟩⟩ ⟨⟨false, 1151217810408641917⟩, ⟨false, 1151217810408641930⟩⟩) (iterDrop16 2 (supCol3N10To14S09G0B0.lowPanels))) = []))))))
+    (Eq.trans (evalSupportHighChunks_step [10, 11, 12, 13, 14] ⟨763, 640⟩ ⟨1921, 1600⟩ ⟨3, 1⟩ supCol3N10To14S09G0B0.c ⟨⟨false, 2463405561277556340⟩, ⟨false, 2463405561277556340⟩⟩ ⟨⟨false, 2210315227403412350⟩, ⟨false, 2210315227403412350⟩⟩ ⟨⟨false, 18105091488262472⟩, ⟨false, 18105091488262472⟩⟩ ⟨⟨false, 1151217810408641917⟩, ⟨false, 1151217810408641930⟩⟩ 0 (supCol3N10To14S09G0B0.highPanels)) (congrArg₂ List.append supCol3N10To14S09G0B0_high0 (Eq.trans (evalSupportHighChunks_step [10, 11, 12, 13, 14] ⟨763, 640⟩ ⟨1921, 1600⟩ ⟨3, 1⟩ supCol3N10To14S09G0B0.c ⟨⟨false, 2463405561277556340⟩, ⟨false, 2463405561277556340⟩⟩ ⟨⟨false, 2210315227403412350⟩, ⟨false, 2210315227403412350⟩⟩ ⟨⟨false, 18105091488262472⟩, ⟨false, 18105091488262472⟩⟩ ⟨⟨false, 1151217810408641917⟩, ⟨false, 1151217810408641930⟩⟩ 1 (supCol3N10To14S09G0B0.highPanels)) (congrArg₂ List.append supCol3N10To14S09G0B0_high1 ((rfl : pairReduce4 (combPanelSeg addHighVec) (mapLeafOption (supportHighLeaf [10, 11, 12, 13, 14] ⟨763, 640⟩ ⟨1921, 1600⟩ ⟨3, 1⟩ supCol3N10To14S09G0B0.c ⟨⟨false, 2463405561277556340⟩, ⟨false, 2463405561277556340⟩⟩ ⟨⟨false, 2210315227403412350⟩, ⟨false, 2210315227403412350⟩⟩ ⟨⟨false, 18105091488262472⟩, ⟨false, 18105091488262472⟩⟩ ⟨⟨false, 1151217810408641917⟩, ⟨false, 1151217810408641930⟩⟩) (iterDrop16 2 (supCol3N10To14S09G0B0.highPanels))) = []))))))
+    supCol3N10To14S09G0B0_fin
+
+private theorem supCol3N10To14S09G0_ok :
+    checkSupportHGroupSpec [10, 11, 12, 13, 14] ⟨763, 640⟩ ⟨1921, 1600⟩ ⟨3, 1⟩ ⟨117004841, 125000000⟩
+      ⟨1, 1024⟩ ⟨4097, 10000⟩ ⟨false, 2463405561277556340⟩ supCol3N10To14S09G0 = true := by
+  refine checkSupportHGroupSpec_of_subcells supCol3N10To14S09G0_head ?_
+  intro sc hsc
+  change sc ∈ [supCol3N10To14S09G0B0] at hsc
+  cases hsc with
+  | head => exact supCol3N10To14S09G0B0_ok
+  | tail _ hsc =>
+    nomatch hsc
+
+theorem supCol3N10To14Strip09_ok :
+    checkSupportStripSpec [10, 11, 12, 13, 14] ⟨1, 1024⟩ ⟨4097, 10000⟩ supCol3N10To14Strip09 = true := by
+  refine checkSupportStripSpec_of_hGroups supCol3N10To14Strip09_head supCol3N10To14Strip09_dbase ?_
+  intro grp hgrp
+  change grp ∈ [supCol3N10To14S09G0] at hgrp
+  cases hgrp with
+  | head => exact supCol3N10To14S09G0_ok
+  | tail _ hgrp =>
+    nomatch hgrp
+
+private theorem supCol3N10To14Strip10_dbase :
+    computeStripDBaseHi supCol3N10To14Strip10.rhoLo supCol3N10To14Strip10.rhoHi supCol3N10To14Strip10.R
+      supCol3N10To14Strip10.bRhoHiHi supCol3N10To14Strip10.bRhoLoHi supCol3N10To14Strip10.sRhoLo = some ⟨false, 2476956944149551494⟩ := by
+  prawitz_kernel_eq_rfl
+
+private theorem supCol3N10To14Strip10_head :
+    checkSupportStripHeader [10, 11, 12, 13, 14] ⟨1, 1024⟩ ⟨4097, 10000⟩ supCol3N10To14Strip10 = true := by
+  prawitz_kernel_rfl
+
+private theorem supCol3N10To14S10G0_head :
+    checkSupportHGroupHeader ⟨487, 400⟩ supCol3N10To14S10G0 = true := by
+  prawitz_kernel_rfl
+
+private theorem supCol3N10To14S10G0B0_bds :
+    computeSubcellBounds ⟨1921, 1600⟩ ⟨487, 400⟩ ⟨3, 1⟩ ⟨930917679, 1000000000⟩ ⟨false, 2476956944149551494⟩
+      ⟨16427, 20000⟩ ⟨1, 1⟩ supCol3N10To14S10G0B0 =
+      some (⟨⟨false, 2476956944149551494⟩, ⟨false, 2476956944149551494⟩⟩, ⟨⟨false, 2299254886330226261⟩, ⟨false, 2299254886330226261⟩⟩, ⟨⟨false, 19718113048362193⟩, ⟨false, 19718113048362193⟩⟩, ⟨⟨false, 150776114035763774⟩, ⟨false, 150776114035763774⟩⟩) := by
+  prawitz_kernel_eq_rfl
+
+private theorem supCol3N10To14S10G0B0_low0 :
+    evalSupportLowChunk16 [10, 11, 12, 13, 14] ⟨1921, 1600⟩ ⟨487, 400⟩ ⟨3, 1⟩ supCol3N10To14S10G0B0.c
+      ⟨⟨false, 2476956944149551494⟩, ⟨false, 2476956944149551494⟩⟩ ⟨⟨false, 2299254886330226261⟩, ⟨false, 2299254886330226261⟩⟩ ⟨⟨false, 19718113048362193⟩, ⟨false, 19718113048362193⟩⟩ ⟨⟨false, 150776114035763774⟩, ⟨false, 150776114035763774⟩⟩ ⟨⟨false, 1151217810408641917⟩, ⟨false, 1151217810408641930⟩⟩ 0 supCol3N10To14S10G0B0.lowPanels =
+      [some ⟨⟨1, 1024⟩, ⟨1613, 12800⟩, [(⟨false, 5428816954731735⟩, ⟨false, 111684570385277675⟩), (⟨false, 5761197948694996⟩, ⟨false, 109752711150559385⟩), (⟨false, 6065343727451149⟩, ⟨false, 107887367780105209⟩), (⟨false, 6343235537681987⟩, ⟨false, 106085789277686883⟩), (⟨false, 6596736587277361⟩, ⟨false, 104345170463858127⟩)]⟩] := by
+  prawitz_kernel_eq_rfl
+
+private theorem supCol3N10To14S10G0B0_low1 :
+    evalSupportLowChunk16 [10, 11, 12, 13, 14] ⟨1921, 1600⟩ ⟨487, 400⟩ ⟨3, 1⟩ supCol3N10To14S10G0B0.c
+      ⟨⟨false, 2476956944149551494⟩, ⟨false, 2476956944149551494⟩⟩ ⟨⟨false, 2299254886330226261⟩, ⟨false, 2299254886330226261⟩⟩ ⟨⟨false, 19718113048362193⟩, ⟨false, 19718113048362193⟩⟩ ⟨⟨false, 150776114035763774⟩, ⟨false, 150776114035763774⟩⟩ ⟨⟨false, 1151217810408641917⟩, ⟨false, 1151217810408641930⟩⟩ 1 supCol3N10To14S10G0B0.lowPanels =
+      [some ⟨⟨1613, 12800⟩, ⟨5501, 20480⟩, [(⟨false, 13848285562963713⟩, ⟨false, 32446657380379783⟩), (⟨false, 13044500049344164⟩, ⟨false, 28662643364589711⟩), (⟨false, 12236740825506029⟩, ⟨false, 25388712058475389⟩), (⟨false, 11444869130020407⟩, ⟨false, 22546228890903128⟩), (⟨false, 10681463970990119⟩, ⟨false, 20070082817826118⟩)]⟩] := by
+  prawitz_kernel_eq_rfl
+
+private theorem supCol3N10To14S10G0B0_low2 :
+    evalSupportLowChunk16 [10, 11, 12, 13, 14] ⟨1921, 1600⟩ ⟨487, 400⟩ ⟨3, 1⟩ supCol3N10To14S10G0B0.c
+      ⟨⟨false, 2476956944149551494⟩, ⟨false, 2476956944149551494⟩⟩ ⟨⟨false, 2299254886330226261⟩, ⟨false, 2299254886330226261⟩⟩ ⟨⟨false, 19718113048362193⟩, ⟨false, 19718113048362193⟩⟩ ⟨⟨false, 150776114035763774⟩, ⟨false, 150776114035763774⟩⟩ ⟨⟨false, 1151217810408641917⟩, ⟨false, 1151217810408641930⟩⟩ 2 supCol3N10To14S10G0B0.lowPanels =
+      [some ⟨⟨5501, 20480⟩, ⟨31, 100⟩, [(⟨false, 1884654815823900⟩, ⟨false, 1237130147046267⟩), (⟨false, 1473622410513236⟩, ⟨false, 888139330748501⟩), (⟨false, 1143770531183298⟩, ⟨false, 638137997806090⟩), (⟨false, 882408791282375⟩, ⟨false, 458897679846015⟩), (⟨false, 677376538656752⟩, ⟨false, 330281712937321⟩)]⟩] := by
+  prawitz_kernel_eq_rfl
+
+private theorem supCol3N10To14S10G0B0_high0 :
+    evalSupportHighChunk16 [10, 11, 12, 13, 14] ⟨1921, 1600⟩ ⟨487, 400⟩ ⟨3, 1⟩ supCol3N10To14S10G0B0.c
+      ⟨⟨false, 2476956944149551494⟩, ⟨false, 2476956944149551494⟩⟩ ⟨⟨false, 2299254886330226261⟩, ⟨false, 2299254886330226261⟩⟩ ⟨⟨false, 19718113048362193⟩, ⟨false, 19718113048362193⟩⟩ ⟨⟨false, 1151217810408641917⟩, ⟨false, 1151217810408641930⟩⟩ 0 supCol3N10To14S10G0B0.highPanels =
+      [some ⟨⟨31, 100⟩, ⟨41, 64⟩, [⟨false, 772270126467964⟩, ⟨false, 474118377772743⟩, ⟨false, 294267943291963⟩, ⟨false, 184426322189115⟩, ⟨false, 116600273916002⟩]⟩] := by
+  prawitz_kernel_eq_rfl
+
+private theorem supCol3N10To14S10G0B0_high1 :
+    evalSupportHighChunk16 [10, 11, 12, 13, 14] ⟨1921, 1600⟩ ⟨487, 400⟩ ⟨3, 1⟩ supCol3N10To14S10G0B0.c
+      ⟨⟨false, 2476956944149551494⟩, ⟨false, 2476956944149551494⟩⟩ ⟨⟨false, 2299254886330226261⟩, ⟨false, 2299254886330226261⟩⟩ ⟨⟨false, 19718113048362193⟩, ⟨false, 19718113048362193⟩⟩ ⟨⟨false, 1151217810408641917⟩, ⟨false, 1151217810408641930⟩⟩ 1 supCol3N10To14S10G0B0.highPanels =
+      [some ⟨⟨41, 64⟩, ⟨16017, 16384⟩, [⟨false, 9825501547835011⟩, ⟨false, 8796578033757420⟩, ⟨false, 7940221081211803⟩, ⟨false, 7217503959518029⟩, ⟨false, 6600792614376372⟩]⟩] := by
+  prawitz_kernel_eq_rfl
+
+private theorem supCol3N10To14S10G0B0_high2 :
+    evalSupportHighChunk16 [10, 11, 12, 13, 14] ⟨1921, 1600⟩ ⟨487, 400⟩ ⟨3, 1⟩ supCol3N10To14S10G0B0.c
+      ⟨⟨false, 2476956944149551494⟩, ⟨false, 2476956944149551494⟩⟩ ⟨⟨false, 2299254886330226261⟩, ⟨false, 2299254886330226261⟩⟩ ⟨⟨false, 19718113048362193⟩, ⟨false, 19718113048362193⟩⟩ ⟨⟨false, 1151217810408641917⟩, ⟨false, 1151217810408641930⟩⟩ 2 supCol3N10To14S10G0B0.highPanels =
+      [some ⟨⟨16017, 16384⟩, ⟨1023, 1024⟩, [⟨false, 272396931136711⟩, ⟨false, 270816800151160⟩, ⟨false, 269245835252469⟩, ⟨false, 267683983269637⟩, ⟨false, 266131191340098⟩]⟩] := by
+  prawitz_kernel_eq_rfl
+
+private theorem supCol3N10To14S10G0B0_fin :
+    checkSupportSubcellHeaderAndFinish [10, 11, 12, 13, 14] ⟨1921, 1600⟩ ⟨487, 400⟩ ⟨3, 1⟩ ⟨930917679, 1000000000⟩
+      ⟨1, 1024⟩ ⟨4097, 10000⟩ ⟨16427, 20000⟩ ⟨1, 1⟩ supCol3N10To14S10G0B0 ⟨false, 1127627015668803⟩ ⟨false, 550880233697⟩
+      [some ⟨⟨1, 1024⟩, ⟨1613, 12800⟩, [(⟨false, 5428816954731735⟩, ⟨false, 111684570385277675⟩), (⟨false, 5761197948694996⟩, ⟨false, 109752711150559385⟩), (⟨false, 6065343727451149⟩, ⟨false, 107887367780105209⟩), (⟨false, 6343235537681987⟩, ⟨false, 106085789277686883⟩), (⟨false, 6596736587277361⟩, ⟨false, 104345170463858127⟩)]⟩,
+      some ⟨⟨1613, 12800⟩, ⟨5501, 20480⟩, [(⟨false, 13848285562963713⟩, ⟨false, 32446657380379783⟩), (⟨false, 13044500049344164⟩, ⟨false, 28662643364589711⟩), (⟨false, 12236740825506029⟩, ⟨false, 25388712058475389⟩), (⟨false, 11444869130020407⟩, ⟨false, 22546228890903128⟩), (⟨false, 10681463970990119⟩, ⟨false, 20070082817826118⟩)]⟩,
+      some ⟨⟨5501, 20480⟩, ⟨31, 100⟩, [(⟨false, 1884654815823900⟩, ⟨false, 1237130147046267⟩), (⟨false, 1473622410513236⟩, ⟨false, 888139330748501⟩), (⟨false, 1143770531183298⟩, ⟨false, 638137997806090⟩), (⟨false, 882408791282375⟩, ⟨false, 458897679846015⟩), (⟨false, 677376538656752⟩, ⟨false, 330281712937321⟩)]⟩]
+      [some ⟨⟨31, 100⟩, ⟨41, 64⟩, [⟨false, 772270126467964⟩, ⟨false, 474118377772743⟩, ⟨false, 294267943291963⟩, ⟨false, 184426322189115⟩, ⟨false, 116600273916002⟩]⟩,
+      some ⟨⟨41, 64⟩, ⟨16017, 16384⟩, [⟨false, 9825501547835011⟩, ⟨false, 8796578033757420⟩, ⟨false, 7940221081211803⟩, ⟨false, 7217503959518029⟩, ⟨false, 6600792614376372⟩]⟩,
+      some ⟨⟨16017, 16384⟩, ⟨1023, 1024⟩, [⟨false, 272396931136711⟩, ⟨false, 270816800151160⟩, ⟨false, 269245835252469⟩, ⟨false, 267683983269637⟩, ⟨false, 266131191340098⟩]⟩] = true := by
+  prawitz_kernel_rfl
+
+private theorem supCol3N10To14S10G0B0_ok :
+    checkSupportSubcellSpec [10, 11, 12, 13, 14] ⟨1921, 1600⟩ ⟨487, 400⟩ ⟨3, 1⟩ ⟨930917679, 1000000000⟩
+      ⟨1, 1024⟩ ⟨4097, 10000⟩ ⟨false, 2476956944149551494⟩ ⟨16427, 20000⟩ ⟨1, 1⟩ supCol3N10To14S10G0B0 = true :=
+  checkSupportSubcellSpec_of_chunks supCol3N10To14S10G0B0_bds supCol3N10To14Sl02_a0_eq supCol3N10To14Sl02_endN_eq supCol3N10To14Sl02_endH_eq
+    (Eq.trans (evalSupportLowChunks_step [10, 11, 12, 13, 14] ⟨1921, 1600⟩ ⟨487, 400⟩ ⟨3, 1⟩ supCol3N10To14S10G0B0.c ⟨⟨false, 2476956944149551494⟩, ⟨false, 2476956944149551494⟩⟩ ⟨⟨false, 2299254886330226261⟩, ⟨false, 2299254886330226261⟩⟩ ⟨⟨false, 19718113048362193⟩, ⟨false, 19718113048362193⟩⟩ ⟨⟨false, 150776114035763774⟩, ⟨false, 150776114035763774⟩⟩ ⟨⟨false, 1151217810408641917⟩, ⟨false, 1151217810408641930⟩⟩ 0 (supCol3N10To14S10G0B0.lowPanels)) (congrArg₂ List.append supCol3N10To14S10G0B0_low0 (Eq.trans (evalSupportLowChunks_step [10, 11, 12, 13, 14] ⟨1921, 1600⟩ ⟨487, 400⟩ ⟨3, 1⟩ supCol3N10To14S10G0B0.c ⟨⟨false, 2476956944149551494⟩, ⟨false, 2476956944149551494⟩⟩ ⟨⟨false, 2299254886330226261⟩, ⟨false, 2299254886330226261⟩⟩ ⟨⟨false, 19718113048362193⟩, ⟨false, 19718113048362193⟩⟩ ⟨⟨false, 150776114035763774⟩, ⟨false, 150776114035763774⟩⟩ ⟨⟨false, 1151217810408641917⟩, ⟨false, 1151217810408641930⟩⟩ 1 (supCol3N10To14S10G0B0.lowPanels)) (congrArg₂ List.append supCol3N10To14S10G0B0_low1 (Eq.trans (evalSupportLowChunks_step [10, 11, 12, 13, 14] ⟨1921, 1600⟩ ⟨487, 400⟩ ⟨3, 1⟩ supCol3N10To14S10G0B0.c ⟨⟨false, 2476956944149551494⟩, ⟨false, 2476956944149551494⟩⟩ ⟨⟨false, 2299254886330226261⟩, ⟨false, 2299254886330226261⟩⟩ ⟨⟨false, 19718113048362193⟩, ⟨false, 19718113048362193⟩⟩ ⟨⟨false, 150776114035763774⟩, ⟨false, 150776114035763774⟩⟩ ⟨⟨false, 1151217810408641917⟩, ⟨false, 1151217810408641930⟩⟩ 2 (supCol3N10To14S10G0B0.lowPanels)) (congrArg₂ List.append supCol3N10To14S10G0B0_low2 ((rfl : pairReduce4 (combPanelSeg addLowVec) (mapLeafOption (supportLowLeaf [10, 11, 12, 13, 14] ⟨1921, 1600⟩ ⟨487, 400⟩ ⟨3, 1⟩ supCol3N10To14S10G0B0.c ⟨⟨false, 2476956944149551494⟩, ⟨false, 2476956944149551494⟩⟩ ⟨⟨false, 2299254886330226261⟩, ⟨false, 2299254886330226261⟩⟩ ⟨⟨false, 19718113048362193⟩, ⟨false, 19718113048362193⟩⟩ ⟨⟨false, 150776114035763774⟩, ⟨false, 150776114035763774⟩⟩ ⟨⟨false, 1151217810408641917⟩, ⟨false, 1151217810408641930⟩⟩) (iterDrop16 3 (supCol3N10To14S10G0B0.lowPanels))) = []))))))))
+    (Eq.trans (evalSupportHighChunks_step [10, 11, 12, 13, 14] ⟨1921, 1600⟩ ⟨487, 400⟩ ⟨3, 1⟩ supCol3N10To14S10G0B0.c ⟨⟨false, 2476956944149551494⟩, ⟨false, 2476956944149551494⟩⟩ ⟨⟨false, 2299254886330226261⟩, ⟨false, 2299254886330226261⟩⟩ ⟨⟨false, 19718113048362193⟩, ⟨false, 19718113048362193⟩⟩ ⟨⟨false, 1151217810408641917⟩, ⟨false, 1151217810408641930⟩⟩ 0 (supCol3N10To14S10G0B0.highPanels)) (congrArg₂ List.append supCol3N10To14S10G0B0_high0 (Eq.trans (evalSupportHighChunks_step [10, 11, 12, 13, 14] ⟨1921, 1600⟩ ⟨487, 400⟩ ⟨3, 1⟩ supCol3N10To14S10G0B0.c ⟨⟨false, 2476956944149551494⟩, ⟨false, 2476956944149551494⟩⟩ ⟨⟨false, 2299254886330226261⟩, ⟨false, 2299254886330226261⟩⟩ ⟨⟨false, 19718113048362193⟩, ⟨false, 19718113048362193⟩⟩ ⟨⟨false, 1151217810408641917⟩, ⟨false, 1151217810408641930⟩⟩ 1 (supCol3N10To14S10G0B0.highPanels)) (congrArg₂ List.append supCol3N10To14S10G0B0_high1 (Eq.trans (evalSupportHighChunks_step [10, 11, 12, 13, 14] ⟨1921, 1600⟩ ⟨487, 400⟩ ⟨3, 1⟩ supCol3N10To14S10G0B0.c ⟨⟨false, 2476956944149551494⟩, ⟨false, 2476956944149551494⟩⟩ ⟨⟨false, 2299254886330226261⟩, ⟨false, 2299254886330226261⟩⟩ ⟨⟨false, 19718113048362193⟩, ⟨false, 19718113048362193⟩⟩ ⟨⟨false, 1151217810408641917⟩, ⟨false, 1151217810408641930⟩⟩ 2 (supCol3N10To14S10G0B0.highPanels)) (congrArg₂ List.append supCol3N10To14S10G0B0_high2 ((rfl : pairReduce4 (combPanelSeg addHighVec) (mapLeafOption (supportHighLeaf [10, 11, 12, 13, 14] ⟨1921, 1600⟩ ⟨487, 400⟩ ⟨3, 1⟩ supCol3N10To14S10G0B0.c ⟨⟨false, 2476956944149551494⟩, ⟨false, 2476956944149551494⟩⟩ ⟨⟨false, 2299254886330226261⟩, ⟨false, 2299254886330226261⟩⟩ ⟨⟨false, 19718113048362193⟩, ⟨false, 19718113048362193⟩⟩ ⟨⟨false, 1151217810408641917⟩, ⟨false, 1151217810408641930⟩⟩) (iterDrop16 3 (supCol3N10To14S10G0B0.highPanels))) = []))))))))
+    supCol3N10To14S10G0B0_fin
+
+private theorem supCol3N10To14S10G0_ok :
+    checkSupportHGroupSpec [10, 11, 12, 13, 14] ⟨1921, 1600⟩ ⟨487, 400⟩ ⟨3, 1⟩ ⟨930917679, 1000000000⟩
+      ⟨1, 1024⟩ ⟨4097, 10000⟩ ⟨false, 2476956944149551494⟩ supCol3N10To14S10G0 = true := by
+  refine checkSupportHGroupSpec_of_subcells supCol3N10To14S10G0_head ?_
+  intro sc hsc
+  change sc ∈ [supCol3N10To14S10G0B0] at hsc
+  cases hsc with
+  | head => exact supCol3N10To14S10G0B0_ok
+  | tail _ hsc =>
+    nomatch hsc
+
+theorem supCol3N10To14Strip10_ok :
+    checkSupportStripSpec [10, 11, 12, 13, 14] ⟨1, 1024⟩ ⟨4097, 10000⟩ supCol3N10To14Strip10 = true := by
+  refine checkSupportStripSpec_of_hGroups supCol3N10To14Strip10_head supCol3N10To14Strip10_dbase ?_
+  intro grp hgrp
+  change grp ∈ [supCol3N10To14S10G0] at hgrp
+  cases hgrp with
+  | head => exact supCol3N10To14S10G0_ok
+  | tail _ hgrp =>
+    nomatch hgrp
+
+end BerryEsseen

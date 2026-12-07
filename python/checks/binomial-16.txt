@@ -1,0 +1,12 @@
+PASS for n = 16 and rho <= 7361/4000.
+Probability strips: 840
+  excluded enclosures: 2109
+  inconsistent moment boxes: 7389
+  initial moment boxes: 10752
+  moment regroupings: 3042
+  nonempty probability strips: 328
+  projected moment boxes: 3363
+  threshold bisections: 907
+  verified binomial enclosures: 2168
+Phase cells: 15869 by majorant: {'Hermite': 3517, 'outgoing square': 2649, 'incoming square': 115, 'no integer count': 4259, 'measured moment: outgoing square': 4037, 'measured moment: Hermite': 1168, 'measured moment: incoming square': 82, 'central tangency': 42}
+Minimum surplus per unit variance >= 1011/10000000

@@ -1,0 +1,11 @@
+PASS for n = 8 and rho <= 237/200.
+Probability strips: 420
+  excluded enclosures: 69
+  initial moment boxes: 1536
+  moment regroupings: 643
+  nonempty probability strips: 160
+  projected moment boxes: 1536
+  threshold bisections: 309
+  verified binomial enclosures: 1043
+Phase cells: 9827 by majorant: {'no integer count': 2312, 'joint moments: outgoing square': 2113, 'joint moments: central tangency': 176, 'joint moments: Hermite': 3336, 'outgoing square': 1411, 'Hermite': 396, 'incompatible moments': 1, 'joint moments: incoming square': 20, 'central tangency': 10, 'incoming square': 52}
+Minimum surplus per unit variance >= 517/5000000

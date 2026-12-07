@@ -1,0 +1,21 @@
+{
+  "jump_intervals_from_one": {
+    "8": "237/200", "9": "237/200", "10": "23/20",
+    "11": "71/50", "12": "71/50", "13": "71/50"
+  },
+  "ten_with_bounded_support": "71/50",
+  "full_fixed_comparison_from": 13,
+  "uniform_comparison": {
+    "probability_strips": 840,
+    "counts": {
+      "initial moment boxes": 10752,
+      "moment bisections": 0,
+      "projected moment boxes": 2744,
+      "nonempty probability strips": 308,
+      "threshold bisections": 1311,
+      "moment regroupings": 3312,
+      "verified binomial enclosures": 3872,
+      "Phase cells": 19070
+    }
+  }
+}

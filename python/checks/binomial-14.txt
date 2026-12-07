@@ -1,0 +1,13 @@
+PASS for n = 14 and rho <= 7361/4000.
+Probability strips: 840
+  excluded enclosures: 7943
+  inconsistent moment boxes: 6933
+  initial moment boxes: 10752
+  moment bisections: 28
+  moment regroupings: 10107
+  nonempty probability strips: 598
+  projected moment boxes: 3847
+  threshold bisections: 3153
+  verified binomial enclosures: 5915
+Phase cells: 39000 by majorant: {'no integer count': 12793, 'Hermite': 1256, 'outgoing square': 1303, 'incoming square': 121, 'joint moments: Hermite': 4779, 'joint moments: outgoing square': 14613, 'joint moments: central tangency': 56, 'incompatible moments': 622, 'joint moments: incoming square': 204, 'measured moment: outgoing square': 3061, 'measured moment: Hermite': 152, 'measured moment: incoming square': 18, 'central tangency': 22}
+Minimum surplus per unit variance >= 633/6250000

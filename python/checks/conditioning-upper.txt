@@ -1,0 +1,9 @@
+PASS n 2 rho in 237/200 8 rectangles 126 covered/excluded 860 215 minimum raw slack 736289/25000000
+PASS n 3 rho in 237/200 8 rectangles 126 covered/excluded 860 215 minimum raw slack 426989/25000000
+PASS n 4 rho in 237/200 8 rectangles 126 covered/excluded 860 215 minimum raw slack 420111/100000000
+PASS n 5 rho in 237/200 8 rectangles 126 covered/excluded 860 215 minimum raw slack 287181/50000000
+PASS n 6 rho in 237/200 8 rectangles 126 covered/excluded 860 215 minimum raw slack 421429/100000000
+PASS n 7 rho in 237/200 8 rectangles 126 covered/excluded 860 215 minimum raw slack 3869/25000000
+PASS n 8 rho in 237/200 8 rectangles 126 covered/excluded 860 215 minimum raw slack 13933/100000000
+PASS n 9 rho in 237/200 8 rectangles 126 covered/excluded 860 215 minimum raw slack 49/12500000
+Stored cubics: 1431060 in 125 tables.

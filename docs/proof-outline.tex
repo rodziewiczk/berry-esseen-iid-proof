@@ -1,0 +1,307 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[margin=26mm,top=22mm,bottom=22mm]{geometry}
+\usepackage{amsmath,amssymb,booktabs,tabularx,xcolor}
+\usepackage[hidelinks,pdftitle={The sharp iid Berry--Esseen inequality: a mathematical outline}]{hyperref}
+\definecolor{ink}{HTML}{19384D}
+\newcommand{\head}[1]{\par\vspace{.55em}{\large\bfseries\color{ink}#1}\par\nobreak\vspace{.23em}}
+\newcommand{\pagehead}[2]{\newpage{\small\scshape The sharp iid Berry--Esseen inequality \hfill Mathematical outline}\par\vspace{.6em}{\LARGE\bfseries\color{ink}#1}\par\smallskip\emph{#2}\par\medskip}
+\newcommand{\src}[2]{\href{https://github.com/rodziewiczk/berry-esseen-iid-proof/blob/v2026.12.07/lean/#1}{\textcolor{ink}{\underline{#2}}}}
+\newcommand{\CE}{C_{\mathrm E}}
+\newcommand{\E}{\mathbb E}
+\newcommand{\Prob}{\mathbb P}
+\newcommand{\ind}{\mathbf 1}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt}
+\raggedbottom
+\begin{document}
+{\small\scshape Probability \hfill Guide to the Lean formalization}\\[6pt]
+{\LARGE\bfseries\color{ink} The sharp iid Berry--Esseen inequality}\\[3pt]
+{\large A mathematical outline}\\[4pt]
+{\small Mathematical result by Bartosz Kołodziejek and Kacper Rodziewicz.}\\
+{\small This guide to the Lean code was drafted with AI assistance.}\\
+{\small Lean snapshot \texttt{ea54cab3}, compiled 7 December 2026}
+
+\head{The four conclusions}
+Let $X_1,\ldots,X_n$ be independent with common real law $P$. For $X\sim P$
+assume $\E X=0$, $\E X^2=1$ and $\rho(P)=\E|X|^3<\infty$.
+Write $S_n=X_1+\cdots+X_n$ and let $\Phi$ denote the standard normal CDF. Set
+\[
+  \Delta_n(P)=\sup_{H\in\mathbb R}
+      \big|\Prob(S_n\le H)-\Phi(H/\sqrt n)\big|,\qquad
+  C_n=\sup_P\frac{\sqrt n\,\Delta_n(P)}{\rho(P)} .
+\]
+The bound holds for every admissible law and every integer $n\ge1$:
+\[
+ C_n\le \CE,\qquad \CE=\frac{3+\sqrt{10}}{6\sqrt{2\pi}}=0.409732\ldots .
+\]
+Moreover $\sup_{n\ge1}C_n=\CE$, $C_n\to\CE$, and the scores of a
+\emph{single fixed law} tend to $\CE$. These are the four results
+assembled in \src{SharpResult.lean}{SharpResult}.
+
+\head{Where the constant comes from}
+Take $B\sim\mathrm{Bernoulli}(p)$ and $X=(B-p)/\sqrt{pq}$, $q=1-p$.
+A direct calculation gives $\rho=(p^2+q^2)/\sqrt{pq}$. At the central
+binomial jump $k=\lfloor np\rfloor$, the leading positive CDF error contains
+both the lattice jump and the signed third-moment correction. For
+$p_*=(4-\sqrt{10})/2$, the central binomial expansion gives the limiting
+normalized score at this threshold:
+\[
+  \frac{1}{\sqrt{2\pi}}\,
+  \frac{\tfrac12+(q_*-p_*)/6}{p_*^2+q_*^2}=\CE,\qquad q_*=1-p_* .
+\]
+Thus any smaller universal coefficient fails for this fixed law at
+sufficiently large $n$. Once the upper bound is proved, its normalized
+score is squeezed between this threshold score and $\CE$; the same
+squeeze proves convergence of $C_n$. See
+\src{BerryEsseen/Probability/BernoulliSharpness.lean}{the formal lower witness}.
+
+\head{How to read the upper bound}
+Suppose some $C_n$ exceeds $\CE$, and take the first such $n$. At an
+extremizer a variational identity constrains the one-draw law. A gap in
+its support then permits comparison with a binomial sum at an actual
+jump. This yields one induction step for every $n\ge19$. Small indices
+also admit a direct recursion for distribution functions. Pages 2--4
+explain the geometric argument. Page 5 works through a certificate;
+page 6 follows the actual induction in the December Lean build.
+
+\pagehead{An extremal law touches its own bound}{Vary the law at a fixed raw threshold, so atoms can be handled exactly.}
+Suppose $n\ge2$ and $C_n>\CE$. A negative discrepancy can be reflected:
+\[
+ \Prob(-S_n\le-H)-\Phi(-H/\sqrt n)
+ =\Phi(H/\sqrt n)-\Prob(S_n<H).
+\]
+The strict inequality inside the last probability matters if $H$ is an atom.
+We may seek a maximizing \emph{positive} closed-event score. To see the
+compactness issue, consider an approximating sequence with scores at least
+$C_n/2$. Its third absolute moments are at most $2\sqrt n/C_n$ and its
+thresholds stay bounded by the tail bounds. On a convergent subsequence
+the moment bound preserves the mean and variance. If $P_j\Rightarrow P$ and
+$H_j\to H$, the closed-event inequality gives
+$\limsup_j\Prob_{P_j}(S_n\le H_j)\le\Prob_P(S_n\le H)$. Together with
+$\rho(P)\le\liminf_j\rho(P_j)$ this gives a maximizing pair $(P,H)$.
+
+Set $c=C_n$, $z=H/\sqrt n$, $\phi=\Phi'$, $F=\Prob(S_n\le H)$ and
+$h(y)=\Prob(S_{n-1}\le H-y)$. Contaminate $P$ by a point mass at $y$,
+forming $P_\epsilon=(1-\epsilon)P+\epsilon\delta_y$, and standardize again.
+Before standardization its mean and variance are
+\[
+ m_\epsilon=\epsilon y,\qquad v_\epsilon=1+\epsilon(y^2-1)-\epsilon^2 y^2 .
+\]
+Evaluate at the image of the same event $S_n\le H$. Its derivative in
+$\epsilon$ at zero is $n(h(y)-F)$: exactly one of the $n$ draws changes
+to first order. The derivative of the normal argument is
+$-\sqrt n\,y-H(y^2-1)/(2\sqrt n)$. The centered absolute third moment
+has derivative $|y|^3-\rho-3y\beta$, where $\beta=\E[X|X|]$.
+
+Putting the derivatives into the score gives a piecewise cubic majorant.
+Specifically, with $g(y)=3\beta y+\tfrac32\rho y^2-|y|^3$, define
+\[
+ Q(y)=F-\frac{n\phi(z)y+\tfrac12 H\phi(z)(y^2-1)
+                         +c\{g(y)-\rho/2\}}{n^{3/2}} .
+\]
+The one-sided derivative times $\rho$ is $n^{3/2}(h(y)-Q(y))$. At a maximum
+it is nonpositive. Its $P$-average is zero, since
+$\E h(X)=F$ and $\E g(X)=\rho/2$. Upper semicontinuity of $h$ therefore gives
+\[
+             h(y)\le Q(y)\quad(y\in\mathbb R),\qquad
+             h(y)=Q(y)\quad(y\in\operatorname{supp}P).
+\]
+A strict deficit at a support point would persist on a neighbourhood of
+positive mass. This contact identity is how the distribution of $n-1$
+draws constrains the support of a single draw. He and Cheng's
+\href{https://arxiv.org/abs/2609.06358}{\textcolor{ink}{\underline{eventual bound}}}
+developed the extremizer analysis and two-cluster comparison used here.
+The formal variation is in \src{BerryEsseen/Probability/Contact.lean}{Contact}.
+
+\pagehead{A gap separates the two clusters}{The same nonnegative defect controls both geometry and proximity to the sharp coefficient.}
+Let $\gamma=\E X^3$, $m=\E X_+=\E X_-$. The zero-biased variable $T$ has
+density $\tau(t)=\E[X\ind_{\{X\ge t\}}]$. Integrating from $0$ to $X$
+gives $\E f'(T)=\E[Xf(X)]$. In particular $\int\tau=1$ and
+$2\E|T|=\rho$. Its density is constant on each bounded gap $(u,v)$ of
+the closed support. Define
+\[
+ J=\sum_{(u,v)}\tau_{u,v}(v-u)^2,\qquad D=(3+\sqrt{10})\rho-\gamma-3J .
+\]
+Fix a support point $z_0$. Every gap lies on one side of it. The integral
+over that gap of the distance to the endpoint towards $z_0$ is
+$(v-u)^2/2$, and the distance itself is at most $|t-z_0|$. Hence
+\[
+ J\le 2\E|T-z_0|=\E[X(X-z_0)|X-z_0|]
+       \le \rho-2\beta z_0+2mz_0^2 .
+\]
+Put $G=\sqrt{10}\rho-\gamma-D$. Then $6mz_0^2-6\beta z_0\ge G$.
+If $G>0$ the two roots surround zero, and no support point lies between
+them. For the fair coin $J=2$, $\beta=\gamma=0$, $m=1/2$ and $\rho=1$;
+the inequality reads $3z_0^2\ge3$, excluding exactly $(-1,1)$.
+
+Why is $D$ nonnegative? If zero is in the support, the cut at zero gives
+$J\le\rho$. Otherwise average the cuts at the endpoints $-A,B$ of the
+central gap, with weights cancelling the linear term. This gives
+$J\le\rho+2mAB\le\rho+2m$, since $\E[(X+A)(X-B)]=1-AB\ge0$.
+Cauchy--Schwarz on the two half-lines gives $\gamma^2+4m^2\le\rho^2$.
+Consequently
+\[
+ \gamma+3J\le3\rho+\gamma+6m
+ \le 3\rho+\sqrt{10}\sqrt{\gamma^2+4m^2}\le(3+\sqrt{10})\rho .
+\]
+
+At an extremizer one also needs an \emph{upper} bound on $D$. Round $T$
+to the right endpoint $Y$ of its gap, leaving support points fixed.
+Then $2\E(Y-T)=J$. For $V=H-S_{n-1}$ independent of $T$, put
+$L=\Prob(T\le V<Y)$. Contact gives $\E Q(Y)=\E h(T)-L$.
+Averaging the contact formula yields a remainder of the form
+\[
+ n(C_n-\CE)\rho + n\CE\rho(1-e^{-H^2/(2n)})
+       + n\phi(H/\sqrt n)D/6 + n^{3/2}L .
+\]
+At a first violation every term is nonnegative. Estimating the same
+remainder using a smoothed payoff and Fourier bounds restricts $D$ and
+$H$. This analytic estimate is needed to justify the gap and the
+quantitative bounds on fluctuations used in the next comparison.
+\src{BerryEsseen/Probability/SupportGapDefect.lean}{SupportGapDefect}
+proves the sign of $D$; \src{BerryEsseen/Probability/OptimizerConservation.lean}{OptimizerConservation}
+proves the displayed identity at an attaining law.
+
+\pagehead{What crosses a binomial jump?}{Keeping the sign of a crossing gives more information than bounding its absolute size.}
+Move the cluster means to 0 and 1 by an affine transformation. A draw
+now has the form $B+U$ with $\Prob(B=1)=p$ and $\E[U\mid B]=0$.
+Write $U_0,U_1$ for the conditional noises, $v=p(1-p)$ and
+$w=v+\E U^2$. The transformed threshold is $k+u$,
+where $k$ is a nearest integer and $|u|\le1/2$. Put $\delta=k-np$,
+$\pi_j=\binom njp^j(1-p)^{n-j}$ and $F_B(k)=\sum_{j\le k}\pi_j$.
+
+Condition on $j$ upper-cluster draws. Couple the resulting fluctuations
+by taking independent pairs of noises and defining
+\[
+ W_j=\sum_{i\le j}U_{1,i}+\sum_{i>j}U_{0,i}.
+\]
+Suppose the clusters are separated by at least $a>0$ in this scale. Then
+$(j+1+W_{j+1})-(j+W_j)\ge a$. Along each realization the counts reaching
+the closed event form an initial segment. Let
+$M=\Prob(\sum_i(B_i+U_i)\le k+u)-F_B(k)$. If $W_k>u$, count $k$ is
+lost, together with all larger counts as potential gains. If $W_k\le u$,
+at most $\lfloor(u-W_k)/a\rfloor$ additional counts can be gained. With
+$R\ge\max_{j>k}\pi_j/\pi_k$ this proves
+\[
+ \frac M{\pi_k}\le
+ \E\!\left[-\ind_{\{W_k>u\}}+
+       R\max\!\left(0,\left\lfloor\frac{u-W_k}{a}\right\rfloor\right)\right].
+\]
+The convention at $W_k=u$ retains the mass at the threshold. In particular
+there is no spurious loss when all noise vanishes and $u=0$.
+
+Write $C$ for the original one-sided score, $C_B$ for the one-sided
+binomial score at $k$, and $\rho_B=(1-2v)/\sqrt v$. Direct subtraction gives
+\begin{align*}
+ \rho(\CE-C)={}&\rho_B(\CE-C_B)-\sqrt n\,M+\CE(\rho-\rho_B)\\
+ &+\sqrt n\left[\Phi\!\left(\frac{\delta+u}{\sqrt{nw}}\right)
+                  -\Phi\!\left(\frac{\delta}{\sqrt{nv}}\right)\right].
+\end{align*}
+This identity says exactly which errors a certificate must compare.
+Polynomial majorants bound the staircase inside the expectation. Their
+expectations can be bounded from conditional moments; for example, a
+centered noise in $[-b,d]$ has variance at most $bd$ by averaging
+$(W+b)(d-W)\ge0$. At fixed $n$ the binomial mass and CDF at the actual
+count are available. For $n\ge19$, uniform estimates on mass ratios
+and interval bounds rule out positive within-cluster variance at a first
+violation. The remaining zero-variance case is a Bernoulli jump.
+\src{UniformTail/StepFromNineteen.lean}{The uniform step} closes this case
+at $19$--$50$, $51$--$274$, and all $n\ge275$.
+
+\pagehead{What one finite certificate proves}{A row proposes a polynomial. Its verified inequalities cover an interval of laws and thresholds.}
+Write $F_j(t)=\Prob(S_j\le t)$. Choose a charge $b\ge0$ and let
+$V_j(t)=F_j(t)-jb\rho$. Conditioning on the last draw gives the identity
+\[
+ V_j(t)=\E[V_{j-1}(t-X)-b|X|^3],\qquad V_0(t)=\ind_{\{t\ge0\}} .
+\]
+For a rectangle $\gamma\in G$, $\rho\in J_0$ use
+$q(x)=a_1x+a_2x^2+a_3x^3+a_4|x|^3$. Its expected value is at most
+$e(q)=a_2+\max_{\gamma\in G}a_3\gamma+\max_{\rho\in J_0}a_4\rho$.
+On each interval $I$ in a cover choose $v_I\ge V_{j-1}(t-x)$ and
+$\ell_I\le q(x)+b|x|^3$ for all $x\in I$. Integrating gives
+\[
+                      V_j(t)\le e(q)+\max_I(v_I-\ell_I).
+\]
+For instance, $\ind_{\{x\le-2\}}\le x_-^3/8$ gives
+$F_1(-2)\le(\rho-\gamma)/16$. With $\gamma=3/2$, $\rho=17/10$, this
+is $1/80$, valid for every law with these moments. The bound includes
+a possible atom at $-2$. The next recursion integrates an upper staircase
+for the preceding CDF by the same reasoning.
+
+How is $\ell_I$ obtained? On $[l,r]$ lying on one side of zero the
+function $f(x)=q(x)+b|x|^3$ is cubic. Its four Bernstein coefficients are
+\[
+ f(l),\quad f(l)+(r-l)f'(l)/3,\quad f(r)-(r-l)f'(r)/3,\quad f(r).
+\]
+The minimum bounds $f$ from below throughout $[l,r]$, since its Bernstein
+basis is nonnegative and sums to one. In
+\src{SmallMoments/E4/Rect018/Bounds.lean}{rectangle 018}, twelve such
+conditioning stages supply bounds at indices 10, 11 and 12. The
+\src{SmallMoments/E4/Coverage.lean}{coverage lemma} accounts for the feasible
+moment parameters; comparison with the normal CDF then excludes the
+one-sided violation on this branch.
+
+Why does this say something about the unknown extremizer? At $n=10,11,12$,
+\src{SmallMoments/E4/HighMoment.lean}{the moment ceiling} confines a first
+violation to $\rho<7361/4000$. Below $71/50$ the proof uses separate
+Fourier and finite-count bounds. In the remaining band the coverage theorem
+puts the actual $(\gamma,\rho)$ in one of 29 closed rectangles, and a support
+lemma gives the hypotheses of its table. The bound is evaluated at the
+actual $H$. Across this band the resulting one-sided estimate is
+\[
+ F_n(H)-\Phi(H/\sqrt n)\le r_n\rho,\qquad
+ \sqrt n\,r_n\le 4097/10000 < \CE .
+\]
+The strict slack contradicts the purported violating score.
+\src{SmallMoments/E4/Assembly.lean}{The assembly lemma} shows each of
+these quantifiers explicitly.
+
+\pagehead{Putting the pieces together}{There is one unconditional base and one uniform induction. Here are the interfaces between them.}
+Write $A(n)$ for $C_n\le\CE$. The December proof assembles the base as
+\[
+ \underbrace{A(1),\ldots,A(9)}_{\text{starting cases}},
+ \qquad A(9)\ \Longrightarrow\ A(10)\ \Longrightarrow\ A(11)\
+ \Longrightarrow\ A(12)\ \Longrightarrow\ A(13)\ \Longrightarrow\ A(14).
+\]
+The three implications ending at 10, 11 and 12 use the shared
+conditioning bounds from page 5 alongside their lower-moment branches.
+The next two implications use the finite panels for 13 and 14.
+\src{BaseThroughFourteen.lean}{BaseThroughFourteen} discharges every
+predecessor hypothesis within this chain.
+
+For 15 through 18, the proofs have the same external shape, but each can
+price the comparison at its particular binomial count.
+\src{ThroughEighteen.lean}{ThroughEighteen} composes these four implications.
+The change at 19 is that a single theorem applies to an arbitrary $n$:
+\[
+             n\ge19,\quad C_{n-1}\le\CE \quad\Longrightarrow\quad C_n\le\CE .
+\]
+In more detail, suppose $A(n-1)$ holds and $A(n)$ fails. The attained
+law is placed in a checked probability strip.
+\src{UniformTail/StationaryCounterexample.lean}{The noise comparison}
+forces the sum of its two nonnegative within-cluster noise amounts to be
+at most zero. With both amounts zero, the two clusters give a standardized
+Bernoulli law.
+\src{UniformTail/QuietContact.lean}{QuietContact} identifies an interior
+binomial jump at which its one-sided score equals $C_n$.
+The finite count bounds and the large-index stationary bound on page 4
+exclude this last possibility. Thus the implication holds, with no upper
+cutoff on $n$. \src{SharpAll.lean}{SharpAll} supplies this theorem to
+the induction in \src{SharpChain.lean}{SharpChain}.
+
+\head{Why the upper bound also gives the limit}
+Let $a_n$ be the signed score at the central jump of the fixed law $P_*$
+from page 1. For all $n\ge1$ we now have
+\[
+ a_n\le \sqrt n\,\Delta_n(P_*)/\rho(P_*)\le C_n\le\CE,
+ \qquad a_n\longrightarrow\CE .
+\]
+Both middle quantities converge to $\CE$, and taking the supremum gives
+optimality. This step requires neither monotonicity of $C_n$ nor the
+identification of a maximizing law at each finite $n$.
+
+\src{SharpResult.lean}{SharpResult} exports the four conclusions.
+\src{Audit.lean}{Audit} checks their statements and transitive axioms.
+The authors' clean project build and audit passed on 7 December 2026.
+The companion Python programs replay numerical checks separately.
+\end{document}

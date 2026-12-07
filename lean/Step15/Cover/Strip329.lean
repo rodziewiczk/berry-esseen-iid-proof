@@ -1,0 +1,19 @@
+module
+
+public import Sharp.PhaseFile
+
+@[expose] public section
+
+namespace Sharp.Step15.Cover
+
+set_option maxHeartbeats 0
+
+set_option maxRecDepth 65536
+
+def strip329From0 : VerifiedPhaseBatch where
+  rows := phase_chunk% "../cover-data/strip-329.txt" 0 6
+  checked := by apply List.all_eq_true.mp; decide +kernel
+
+def strip329 : List VerifiedPhaseBatch := [strip329From0]
+
+end Sharp.Step15.Cover

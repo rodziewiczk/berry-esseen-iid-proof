@@ -1,0 +1,35 @@
+module
+
+public import SmallMoments.E4.Rect002.Rows01
+public import SmallMoments.E4.Rect002.Rows02
+public import SmallMoments.PackedRows
+meta import SmallMoments.E4.Rect002.Rows01
+meta import SmallMoments.PackedHeights
+meta import Mathlib.Tactic.Eval
+
+@[expose] public section
+namespace Sharp.SmallMoments.Compact.Rect002
+
+set_option maxHeartbeats 0
+set_option maxRecDepth 16384
+set_option Elab.async false
+
+private def code : HeightCode :=
+  ⟨1933, 5709, eval% encode height1 1 (1933) 5709⟩
+
+private theorem heights_valid : code.Valid height1 1 := by
+  apply HeightCode.valid_of_checkRange (k:=13) (by decide +kernel)
+  iterate 7 all_goals apply HeightCode.joinRange
+  all_goals as_aux_lemma => decide +kernel
+
+private theorem rows_valid : grid2.pass (packedRow code box height1 charge mesh) = true := by
+  iterate 6
+    all_goals
+      apply join_checks
+      · as_aux_lemma => decide +kernel
+  all_goals as_aux_lemma => decide +kernel
+
+theorem checked2 : grid2.pass (pointCheck box height1 1 12 charge mesh) = true :=
+  packedStage heights_valid (by decide) (by decide) rows_valid
+
+end Sharp.SmallMoments.Compact.Rect002

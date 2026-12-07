@@ -1,0 +1,54 @@
+module
+
+public import Seventeen.CountPlacement.Strip406
+
+public import Sharp.CountCoverBound
+
+public import Sharp.CountLeafInput
+
+@[expose] public section
+
+namespace Sharp.Seventeen.Leaves.Strip406
+
+open Sharp.Seventeen.CountPlacement
+
+set_option maxHeartbeats 0
+
+set_option maxRecDepth 65536
+
+def input0 : CountLeafInput :=
+  ⟨(61/64),
+   [],
+   [⟨8, (29/60), (407/840), (-1/2), (-504078493/1000000000), (2060565041/1000000000), (-154750000000000000000000/432718658569277114553057), 3⟩],
+   [⟨8, (29/60), (271/560), 0, 0, (20604875773/10000000000), (-1984375000000000000000/18029266299927042066907), 2⟩, ⟨8, (271/560), (407/840), 0, 0, (2060565041/1000000000), (-49750000000000000000000/432718658569277114553057), 2⟩],
+   (-8382183147308541930584882757380007/24483659560748621080017089843750000)⟩
+
+theorem checked0 : input0.check 17 strip406Cell0 strip406Box0.domain := by decide +kernel
+
+def input1 : CountLeafInput :=
+  ⟨(61/64),
+   [],
+   [⟨8, (29/60), (271/560), 0, 0, (20604875773/10000000000), (-1984375000000000000000/18029266299927042066907), 2⟩, ⟨8, (271/560), (407/840), 0, 0, (2060565041/1000000000), (-49750000000000000000000/432718658569277114553057), 2⟩],
+   [⟨8, (29/60), (407/840), (1/2), (998517921/2000000000), (2060565041/1000000000), (13812500000000000000000/108179664663991820595339), 2⟩],
+   (4760558061279882183/11231255208875000000)⟩
+
+theorem checked1 : input1.check 17 strip406Cell1 strip406Box0.domain := by decide +kernel
+
+def input2 : CountLeafInput :=
+  ⟨(49/64),
+   [1],
+   [⟨9, (2058707119225747/4250000000000000), (407/840), (-1/2), (-4482355549/10000000000), (2060565041/1000000000), (13812500000000000000000/108179664663991820595339), 2⟩],
+   [⟨9, (2058707119225747/4250000000000000), (407/840), 0, (24034379/312500000), (2060565041/1000000000), (40062500000000000000000/108179664663991820595339), 3⟩],
+   (56201032667887497993750000000000000000/132618661318006481384842684127938530959)⟩
+
+theorem checked2 : input2.check 17 strip406Cell2 strip406Box0.domain := by decide +kernel
+
+def lookup0 : ℕ → Option (CertifiedRectangle strip406Box0.domain 17)
+  | 0 => some ⟨strip406Cell0, input0.certify checked0⟩
+  | 1 => some ⟨strip406Cell1, input1.certify checked1⟩
+  | 2 => some ⟨strip406Cell2, input2.certify checked2⟩
+  | _ => none
+
+theorem covers0 : strip406Box0.checkLeaves lookup0 := by decide +kernel
+
+end Sharp.Seventeen.Leaves.Strip406

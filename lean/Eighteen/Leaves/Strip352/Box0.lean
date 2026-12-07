@@ -1,0 +1,44 @@
+module
+
+public import Eighteen.CountPlacement.Strip352
+
+public import Sharp.CountCoverBound
+
+public import Sharp.CountLeafInput
+
+@[expose] public section
+
+namespace Sharp.Eighteen.Leaves.Strip352
+
+open Sharp.Eighteen.CountPlacement
+
+set_option maxHeartbeats 0
+
+set_option maxRecDepth 65536
+
+def input0 : CountLeafInput :=
+  ⟨1,
+   [],
+   [⟨7, (44/105), (939/2240), 0, 0, (4186871907/2000000000), (-19093750000000000000000/73270258367566316075523), 2⟩, ⟨7, (939/2240), (1409/3360), 0, 0, (20935392447/10000000000), (-38375000000000000000000/146547747098545949283393), 2⟩, ⟨7, (1409/3360), (47/112), 0, 0, (20937452407/10000000000), (-38750000000000000000000/146562166841463545978547), 2⟩, ⟨7, (47/112), (1411/3360), 0, 0, (418790091/200000000), (-39125000000000000000000/146576531820375153341649), 2⟩, ⟨7, (1411/3360), (353/840), 0, 0, (10470774439/5000000000), (-19750000000000000000000/73295421062188112901099), 2⟩],
+   [⟨7, (44/105), (353/840), (1/2), (123734033/250000000), (10470774439/5000000000), (-250000000000000000000/8143935673576456989011), 2⟩],
+   (-16247076528131515883351256716776887/240124862710754960000000000000000000)⟩
+
+theorem checked0 : input0.check 18 strip352Cell0 strip352Box0.domain := by decide +kernel
+
+def input1 : CountLeafInput :=
+  ⟨(13/16),
+   [],
+   [⟨8, (44/105), (353/840), (-1/2), (-1252433717/2500000000), (10470774439/5000000000), (-250000000000000000000/8143935673576456989011), 2⟩],
+   [⟨8, (44/105), (353/840), 0, (184689749/10000000000), (10470774439/5000000000), (381250000000000000000/1832385526926365780061), 3⟩],
+   (353268602144946568143/529717669185760000000)⟩
+
+theorem checked1 : input1.check 18 strip352Cell1 strip352Box0.domain := by decide +kernel
+
+def lookup0 : ℕ → Option (CertifiedRectangle strip352Box0.domain 18)
+  | 0 => some ⟨strip352Cell0, input0.certify checked0⟩
+  | 1 => some ⟨strip352Cell1, input1.certify checked1⟩
+  | _ => none
+
+theorem covers0 : strip352Box0.checkLeaves lookup0 := by decide +kernel
+
+end Sharp.Eighteen.Leaves.Strip352

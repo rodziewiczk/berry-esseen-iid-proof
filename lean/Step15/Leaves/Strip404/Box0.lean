@@ -1,0 +1,54 @@
+module
+
+public import Step15.CountPlacement.Strip404
+
+public import Sharp.CountCoverBound
+
+public import Sharp.CountLeafInput
+
+@[expose] public section
+
+namespace Sharp.Step15.Leaves.Strip404
+
+open Sharp.Step15.CountPlacement
+
+set_option maxHeartbeats 0
+
+set_option maxRecDepth 65536
+
+def input0 : CountLeafInput :=
+  ⟨(15/16),
+   [],
+   [⟨7, (101/210), (27/56), (-1/2), (-1002636631/2000000000), (4838140679/2500000000), (-51250000000000000000000/135467939011077066343943), 3⟩],
+   [⟨7, (101/210), (809/1680), 0, 0, (19351725103/10000000000), (-976562500000000000000/8466379732075512100329), 2⟩, ⟨7, (809/1680), (27/56), 0, 0, (4838140679/2500000000), (-16250000000000000000000/135467939011077066343943), 2⟩],
+   (-348028902208880335423331382172125453/1032447022008836093500000000000000000)⟩
+
+theorem checked0 : input0.check 15 strip404Cell0 strip404Box0.domain := by decide +kernel
+
+def input1 : CountLeafInput :=
+  ⟨(15/16),
+   [],
+   [⟨7, (101/210), (809/1680), 0, 0, (19351725103/10000000000), (-976562500000000000000/8466379732075512100329), 2⟩, ⟨7, (809/1680), (27/56), 0, 0, (4838140679/2500000000), (-16250000000000000000000/135467939011077066343943), 2⟩],
+   [⟨7, (101/210), (27/56), (1/2), (5024091643/10000000000), (4838140679/2500000000), (6103515625000000000/44097636405671525859), 2⟩],
+   (2445588574836532083/5446043914760000000)⟩
+
+theorem checked1 : input1.check 15 strip404Cell1 strip404Box0.domain := by decide +kernel
+
+def input2 : CountLeafInput :=
+  ⟨(47/64),
+   [1],
+   [⟨8, (1804803135140603/3750000000000000), (27/56), (-1/2), (-4528957789/10000000000), (4838140679/2500000000), (6103515625000000000/44097636405671525859), 2⟩],
+   [⟨8, (1804803135140603/3750000000000000), (27/56), 0, (768173919/10000000000), (4838140679/2500000000), (52490234375000000000/132292909217014577577), 3⟩],
+   (78764172850283718234375000000000000000/175411809532227632138247666322374106277)⟩
+
+theorem checked2 : input2.check 15 strip404Cell2 strip404Box0.domain := by decide +kernel
+
+def lookup0 : ℕ → Option (CertifiedRectangle strip404Box0.domain 15)
+  | 0 => some ⟨strip404Cell0, input0.certify checked0⟩
+  | 1 => some ⟨strip404Cell1, input1.certify checked1⟩
+  | 2 => some ⟨strip404Cell2, input2.certify checked2⟩
+  | _ => none
+
+theorem covers0 : strip404Box0.checkLeaves lookup0 := by decide +kernel
+
+end Sharp.Step15.Leaves.Strip404

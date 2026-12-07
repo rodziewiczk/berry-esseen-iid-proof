@@ -1,0 +1,44 @@
+module
+
+public import Eighteen.CountPlacement.Strip372
+
+public import Sharp.CountCoverBound
+
+public import Sharp.CountLeafInput
+
+@[expose] public section
+
+namespace Sharp.Eighteen.Leaves.Strip372
+
+open Sharp.Eighteen.CountPlacement
+
+set_option maxHeartbeats 0
+
+set_option maxRecDepth 65536
+
+def input0 : CountLeafInput :=
+  ⟨(57/64),
+   [],
+   [⟨8, (31/70), (373/840), (-1/2), (-2571461429/5000000000), (21079961953/10000000000), (-11500000000000000000000/49186577886631846766091), 2⟩],
+   [⟨8, (31/70), (1489/3360), 0, 0, (5268915413/2500000000), (20312500000000000000/1844120394658898934193), 2⟩, ⟨8, (1489/3360), (149/336), 0, 0, (21077102747/10000000000), (15625000000000000000/1844246490713090913603), 2⟩, ⟨8, (149/336), (71/160), 0, 0, (21078536181/10000000000), (24414062500000000/4116901598108833149), 2⟩, ⟨8, (71/160), (373/840), 0, 0, (21079961953/10000000000), (3125000000000000000/922248335560180032943), 2⟩],
+   (139632500000/3002696346663)⟩
+
+theorem checked0 : input0.check 18 strip372Cell0 strip372Box0.domain := by decide +kernel
+
+def input1 : CountLeafInput :=
+  ⟨(57/64),
+   [],
+   [⟨8, (31/70), (1489/3360), 0, 0, (5268915413/2500000000), (20312500000000000000/1844120394658898934193), 2⟩, ⟨8, (1489/3360), (149/336), 0, 0, (21077102747/10000000000), (15625000000000000000/1844246490713090913603), 2⟩, ⟨8, (149/336), (71/160), 0, 0, (21078536181/10000000000), (24414062500000000/4116901598108833149), 2⟩, ⟨8, (71/160), (373/840), 0, 0, (21079961953/10000000000), (3125000000000000000/922248335560180032943), 2⟩],
+   [⟨8, (31/70), (373/840), (1/2), (4906246661/10000000000), (21079961953/10000000000), (221875000000000000000/922248335560180032943), 3⟩],
+   (28528097341638251/49672396140000000)⟩
+
+theorem checked1 : input1.check 18 strip372Cell1 strip372Box0.domain := by decide +kernel
+
+def lookup0 : ℕ → Option (CertifiedRectangle strip372Box0.domain 18)
+  | 0 => some ⟨strip372Cell0, input0.certify checked0⟩
+  | 1 => some ⟨strip372Cell1, input1.certify checked1⟩
+  | _ => none
+
+theorem covers0 : strip372Box0.checkLeaves lookup0 := by decide +kernel
+
+end Sharp.Eighteen.Leaves.Strip372
